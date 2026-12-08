@@ -93,6 +93,7 @@
 <a href="#stat1-endterm-guide">📊 Stat 1 &middot; end term guide</a>
 <a href="#stat1-crib">📊 Stat 1 &middot; crib sheet</a>
 <a href="#stat1-mustknow">📊 Stat 1 &middot; must-know</a>
+<a href="#python-endterm-plan">🐍 Python &middot; end term plan</a>
 <a href="#python-crib">🐍 Python &middot; crib sheet</a>
 <a href="#python-mustknow">🐍 Python &middot; must-know</a>
 <span class="sp"></span>
@@ -932,6 +933,178 @@ at least one (indep.) = 1 − Π(1 − pi)  exactly one of two = p1(1−p2) + (1
 <li>Weeks 1–4 can come back: n−1 for sample variance, and Q1/Q3 by the percentile rule.</li>
 </ul>
 <p>You've done 60 on Quiz 1 with less. Go get the 80.</p>
+</div>
+</section>
+<section class="sheet s-python" id="python-endterm-plan">
+<div class="sheeth">
+<h2>🐍 Python</h2>
+<span class="kind">End Term plan</span>
+<span class="sp"></span>
+<span class="src">notes/python-endterm-plan.md</span>
+<span class="blurb">Grade maths (OPPE 2, End Term), where the marks are, schedule to Jan 10</span>
+</div>
+<div class="md">
+<h1>Python End Term: plan (Sun 10 Jan 2027)</h1>
+<h2>Where you stand</h2>
+<p>Quiz 1 = 40, OPPE 1 = 30, no Quiz 2. OPPE 2 is on <strong>Sun 3 Jan 2027</strong> and must be <strong>40 or more</strong>, or there is no final grade.</p>
+<p><code>T = 12 + 0.4·F + 0.25·OPPE2</code> (when OPPE2 is 30 or more). The best possible T is 77, so <strong>an A is out and B is the ceiling</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>OPPE 2</th>
+<th>End Term (F) for B (70)</th>
+<th>for C (60)</th>
+<th>to pass (40)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>40</td>
+<td>not possible</td>
+<td>95</td>
+<td>45</td>
+</tr>
+<tr>
+<td>60</td>
+<td>not possible</td>
+<td>83</td>
+<td>33</td>
+</tr>
+<tr>
+<td>80</td>
+<td>95</td>
+<td><strong>70</strong></td>
+<td>20</td>
+</tr>
+<tr>
+<td>100</td>
+<td>83</td>
+<td>58</td>
+<td>8</td>
+</tr>
+</tbody>
+</table>
+<p>Every 20 OPPE marks saves about 12 End Term marks, so OPPE 2 is the cheapest lever. <strong>Realistic goal: C</strong> (OPPE 2 at 80 and End Term 70). Bands are estimates.</p>
+<h2>Where the marks are (11 End Term papers, 213 questions, 600 marks)</h2>
+<table>
+<thead>
+<tr>
+<th>Week</th>
+<th>Topic</th>
+<th>Marks</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W6</td>
+<td>lists, dicts, tuples, strings</td>
+<td>159</td>
+<td>26%</td>
+</tr>
+<tr>
+<td>W8</td>
+<td>recursion, classes, dict counting</td>
+<td>140</td>
+<td>23%</td>
+</tr>
+<tr>
+<td>W9</td>
+<td>try/except, file read/write/seek</td>
+<td>81</td>
+<td>14%</td>
+</tr>
+<tr>
+<td>W7</td>
+<td>nested lists, sets, mutability</td>
+<td>70</td>
+<td>12%</td>
+</tr>
+<tr>
+<td>W11</td>
+<td>classes, inheritance, super</td>
+<td>46</td>
+<td>8%</td>
+</tr>
+<tr>
+<td>W5</td>
+<td>loops, recursion tracing</td>
+<td>39</td>
+<td>6%</td>
+</tr>
+<tr>
+<td>W3</td>
+<td>boolean and if/elif</td>
+<td>32</td>
+<td>5%</td>
+</tr>
+<tr>
+<td>W4</td>
+<td>while loops, digit loops</td>
+<td>21</td>
+<td>4%</td>
+</tr>
+<tr>
+<td>W10</td>
+<td>csv and file parsing</td>
+<td>12</td>
+<td>2%</td>
+</tr>
+</tbody>
+</table>
+<p>W6 to W9 carry 75% of the marks. No past End Term question was tagged W12 (pandas/NumPy) or W1 and W2, so skip them until the rest is solid. Type split: MCQ 113, SA 59, MSQ 41. Almost all of it is tracing code by hand.</p>
+<h2>Patterns that repeat</h2>
+<ul>
+<li>W8: recursive function tracing (9 questions), class inheritance tracing, dict frequency counting.</li>
+<li>W6: dict frequency, nested loop with break, tuple unpacking errors, list comprehension with a condition.</li>
+<li>W7: nested list transpose tracing (4), set length, mutability of tuple, set and list.</li>
+<li>W9: try/except/finally output order, file write formatting, file seek then read.</li>
+<li>W11: class variable vs instance variable, super() calls.</li>
+</ul>
+<h2>Schedule (4 h/week cap, about 6 h in exam weeks)</h2>
+<table>
+<thead>
+<tr>
+<th>Dates</th>
+<th>Do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 8-14</td>
+<td>W6 patterns on paper. Past OPPE set in the portal compiler (1 problem a day)</td>
+</tr>
+<tr>
+<td>Dec 15-21</td>
+<td>W8: recursion tracing and classes. 1 OPPE set</td>
+</tr>
+<tr>
+<td>Dec 22-28</td>
+<td>W9 try/except and files, W7 nested lists and sets. 2 OPPE sets, aim 80 or more</td>
+</tr>
+<tr>
+<td>Dec 29-Jan 3</td>
+<td>OPPE only: stand + GMeet test, clear desk, submit after each answer. <strong>Jan 3 = OPPE 2</strong></td>
+</tr>
+<tr>
+<td>Jan 4-9</td>
+<td>End Term papers, timed: 2026 Sep, 2026 May, 2025 Dec, 2025 Aug. W11 classes, W5 and W3 tracing. Redo every miss</td>
+</tr>
+<tr>
+<td>Jan 10</td>
+<td>End Term. Trace every snippet on paper, one line at a time</td>
+</tr>
+</tbody>
+</table>
+<p>Reference solutions to the OPPE sets unlock on the portal on Dec 31, so review those the day they unlock.</p>
+<h2>Rules that save marks</h2>
+<ol>
+<li>Trace on paper with a variable table. Do not run it in your head.</li>
+<li>For recursion, write the call stack down, then the returns going back up.</li>
+<li>A tuple cannot be changed; a list or dict can. Check what a name points to after <code>b = a</code>.</li>
+<li><code>try/except/finally</code>: finally always runs, even after a return.</li>
+<li>Class variable is shared by all instances; <code>self.x</code> belongs to one.</li>
+</ol>
 </div>
 </section>
 <section class="sheet s-python" id="python-crib">
