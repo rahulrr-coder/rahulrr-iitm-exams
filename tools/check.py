@@ -78,7 +78,7 @@ def main():
         want = {}
         for r in rows:
             want.setdefault(r["pk"], {})[r["q"]] = r
-        by_token = {pk[4:]: pk for pk in want}
+        by_token = {pk[4:]: pk for pk in sorted(want, reverse=True)}  # end-term pk wins over a same-month Quiz 2 pk
         outdir = os.path.join(ROOT, "questions", subject)
 
         # coverage: files on disk vs qids in the data

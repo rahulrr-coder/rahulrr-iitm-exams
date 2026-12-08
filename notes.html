@@ -80,7 +80,7 @@
 <a class="tab" href="python.html">Python</a>
 <a class="tab active" href="notes.html">Notes</a>
 <div class="spacer"></div>
-<div class="daysleft" id="navDays">&mdash; days to Quiz 2</div>
+<div class="daysleft" id="navDays">&mdash; days to End Term</div>
 </div></nav>
 <div class="wrap notes">
 <header class="noteshead">
@@ -89,6 +89,8 @@
 <p class="lede">The four revision sheets, rendered from the markdown in <code>notes/</code>. Read the crib sheet while you revise; read the <strong>must-know</strong> sheet last, right before you walk in.</p>
 </header>
 <div class="notesctl">
+<a href="#stat1-endterm-plan">📊 Stat 1 &middot; end term plan</a>
+<a href="#stat1-endterm-guide">📊 Stat 1 &middot; end term guide</a>
 <a href="#stat1-crib">📊 Stat 1 &middot; crib sheet</a>
 <a href="#stat1-mustknow">📊 Stat 1 &middot; must-know</a>
 <a href="#python-crib">🐍 Python &middot; crib sheet</a>
@@ -96,13 +98,525 @@
 <span class="sp"></span>
 <button id="tPrint">Print</button>
 </div>
+<section class="sheet s-stat1" id="stat1-endterm-plan">
+<div class="sheeth">
+<h2>📊 Stat 1</h2>
+<span class="kind">End Term plan</span>
+<span class="sp"></span>
+<span class="src">notes/stat1-endterm-plan.md</span>
+<span class="blurb">Grade maths for Quiz 2 = 23, where the marks are, 5-week schedule</span>
+</div>
+<div class="md">
+<h1>Stat 1 End Term: plan (Sun 10 Jan 2027)</h1>
+<h2>Where you stand</h2>
+<p>Quiz 1 = 60. Quiz 2 = about 23 (unofficial, from the score checker; update when the portal shows it). Quiz 2 can no longer help: the formula uses the better of <code>0.6F + 0.3·max(Qz1,Qz2)</code> and <code>0.45F + 0.25·Qz1 + 0.3·Qz2</code>, and with Qz2 = 23 the first one always wins, so the End Term (F) carries nearly everything.</p>
+<p><code>T = 0.6·F + 18</code> (+ bonus up to 5, only if you pass)</p>
+<table>
+<thead>
+<tr>
+<th>Target</th>
+<th>F needed (no bonus)</th>
+<th>F needed (bonus 5)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pass (E, 40)</td>
+<td>37</td>
+<td>29</td>
+</tr>
+<tr>
+<td>D/C border (50)</td>
+<td>54</td>
+<td>45</td>
+</tr>
+<tr>
+<td>C (60)</td>
+<td>70</td>
+<td>62</td>
+</tr>
+<tr>
+<td>B (70)</td>
+<td>87</td>
+<td>79</td>
+</tr>
+<tr>
+<td>A (80)</td>
+<td>not possible</td>
+<td>95</td>
+</tr>
+</tbody>
+</table>
+<p>Grade bands are estimates; real cutoffs are set per term. <strong>Realistic goal: C, stretch B.</strong> Find out what the bonus needs, since it is worth about 8 marks of F.</p>
+<h2>Where the marks are (11 End Term papers, 172 questions, 470 marks)</h2>
+<table>
+<thead>
+<tr>
+<th>Order</th>
+<th>Week</th>
+<th>Marks</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>W12 uniform + exponential</td>
+<td>93</td>
+<td>two formulas each, lowest difficulty</td>
+</tr>
+<tr>
+<td>2</td>
+<td>W11 binomial + Poisson</td>
+<td>71</td>
+<td>rate scaling and at-least-one are the traps</td>
+</tr>
+<tr>
+<td>3</td>
+<td>W10 E[X] and Var(X)</td>
+<td>59</td>
+<td>table method, linear transforms</td>
+</tr>
+<tr>
+<td>4</td>
+<td>W9 PMF and CDF</td>
+<td>50</td>
+<td>jump = P(X=k)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>W8 conditional probability, Bayes</td>
+<td>42</td>
+<td>you lost marks here on Quiz 2</td>
+</tr>
+<tr>
+<td>6</td>
+<td>W6 + W7</td>
+<td>58</td>
+<td>counting inside probability</td>
+</tr>
+<tr>
+<td>7</td>
+<td>W3 + W1</td>
+<td>62</td>
+<td>free marks: combined mean, scales</td>
+</tr>
+<tr>
+<td>8</td>
+<td>W4 + W2 + W5</td>
+<td>35</td>
+<td>correlation, pie charts</td>
+</tr>
+</tbody>
+</table>
+<p>W10 to W12 are 223 marks (47%) and none of it was on Quiz 2, so none of it was tested against you yet. That is the cheapest place to gain.</p>
+<h2>Schedule (about 5 h/week; Dec 8 to Jan 9 is 5 weeks)</h2>
+<table>
+<thead>
+<tr>
+<th>Week</th>
+<th>Do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 8-14</td>
+<td>W12: cram, then every archetype W12-A1 to A7 (must-solves first). W11: A1, A2, A4</td>
+</tr>
+<tr>
+<td>Dec 15-21</td>
+<td>W11 rest (A3, A5, A6). W10 all five archetypes. Redo every miss</td>
+</tr>
+<tr>
+<td>Dec 22-28</td>
+<td>W9 (PMF/CDF) and W8 (A4 total probability + Bayes first). One full paper, timed (45 min)</td>
+</tr>
+<tr>
+<td>Dec 29-Jan 4</td>
+<td>W6/W7 must-solves, W3 and W1 free marks, W4 correlation. Two full papers, timed</td>
+</tr>
+<tr>
+<td>Jan 5-9</td>
+<td>Full papers only: 2026 May, 2025 Dec, 2025 Aug. Must-know sheet. Hall ticket and centre route</td>
+</tr>
+<tr>
+<td>Jan 10</td>
+<td>Read the "Useful data" box first. Obey the rounding rule. Scale Poisson rates</td>
+</tr>
+</tbody>
+</table>
+<p>Python OPPE 2 is on Jan 3, so keep the Python hours separate from this.</p>
+<h2>Rules that save marks</h2>
+<ol>
+<li>Over half the paper is exact-number short answer: write the arithmetic down.</li>
+<li>At least one = 1 - P(none).</li>
+<li>Poisson: scale the rate to the window first.</li>
+<li>Exponential mean m means lambda = 1/m.</li>
+<li>Var(aX+b) = a^2 Var(X); variances of independent RVs add.</li>
+</ol>
+</div>
+</section>
+<section class="sheet s-stat1" id="stat1-endterm-guide">
+<div class="sheeth">
+<h2>📊 Stat 1</h2>
+<span class="kind">End Term guide</span>
+<span class="sp"></span>
+<span class="src">notes/stat1-endterm-guide.md</span>
+<span class="blurb">Weeks 1-12: formula sheet, worked examples from the May 2026 paper, tactics</span>
+</div>
+<div class="md">
+<h1>Stat 1 — End Term Guide (Weeks 1–12)</h1>
+<p><strong>The one document to read.</strong> Built from the Weeks 1–12 lectures + all 11 end-term papers, worked examples hand-verified against the official keys.</p>
+<p>Companion: <code>Stat1_PYQ_INDEX_by_week.md</code>.</p>
+<hr />
+<h2>0 · What this exam actually is</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Questions</td>
+<td>15–25 scored</td>
+</tr>
+<tr>
+<td>Marks</td>
+<td>40–50</td>
+</tr>
+<tr>
+<td>Types</td>
+<td><strong>SA 88 (52%)</strong> · MCQ 58 (34%) · MSQ 23 (14%)</td>
+</tr>
+</tbody>
+</table>
+<h3>🔴 Over half the paper is exact-numeric short answer</h3>
+<p>Stat 1 is a <strong>calculation exam</strong>, not a recognition exam. You can't pattern-match through it.</p>
+<ul>
+<li><strong>Formula recall must be automatic</strong> — no time to reconstruct</li>
+<li><strong>Arithmetic accuracy is worth as much as method.</strong> Right approach, slipped decimal → zero</li>
+<li>Answers are marked <code>Equal</code> (exact) or <code>Range</code>. <strong>The rounding instruction is part of the question</strong> — "correct to two decimal places" is not advice</li>
+</ul>
+<p><strong>Read the "Useful data" box at the top first.</strong> It supplies z-values and constants — and tells you which distributions the paper will use before you've read a single question.</p>
+<hr />
+<h2>1 · Formula sheet — memorise cold</h2>
+<h3>Descriptive statistics (W3–4)</h3>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mean</td>
+<td>x̄ = Σxᵢ / n</td>
+</tr>
+<tr>
+<td><strong>Weighted / combined mean</strong></td>
+<td><strong>x̄ = (n₁x̄₁ + n₂x̄₂) / (n₁ + n₂)</strong></td>
+</tr>
+<tr>
+<td>Variance (population)</td>
+<td>σ² = Σ(xᵢ − x̄)² / n</td>
+</tr>
+<tr>
+<td>Variance (sample)</td>
+<td>s² = Σ(xᵢ − x̄)² / (n − 1)</td>
+</tr>
+<tr>
+<td>Relative frequency</td>
+<td>count in category / total count</td>
+</tr>
+<tr>
+<td>IQR</td>
+<td>Q₃ − Q₁</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Pearson correlation:</strong> r = Σ(xᵢ−x̄)(yᵢ−ȳ) / √( Σ(xᵢ−x̄)² · Σ(yᵢ−ȳ)² )
+r ∈ [−1, 1]. |r| near 1 = strong linear relationship; sign = direction.</p>
+<h3>Counting (W5–6)</h3>
+<ul>
+<li>Permutations (order matters): ⁿPᵣ = n!/(n−r)!</li>
+<li>Combinations (order doesn't): ⁿCᵣ = n!/(r!(n−r)!)</li>
+<li><strong>Digit problems:</strong> first digit usually can't be 0 — that's the whole difficulty</li>
+</ul>
+<h3>Probability (W7–8)</h3>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Addition</td>
+<td>P(A ∪ B) = P(A) + P(B) − P(A ∩ B)</td>
+</tr>
+<tr>
+<td>Mutually exclusive</td>
+<td>P(A ∩ B) = 0</td>
+</tr>
+<tr>
+<td>Independent</td>
+<td>P(A ∩ B) = P(A)·P(B)</td>
+</tr>
+<tr>
+<td>Complement</td>
+<td>P(Aᶜ) = 1 − P(A)</td>
+</tr>
+<tr>
+<td>Conditional</td>
+<td>P(A|B) = P(A ∩ B) / P(B)</td>
+</tr>
+<tr>
+<td>Bayes</td>
+<td>P(A|B) = P(B|A)P(A) / P(B)</td>
+</tr>
+<tr>
+<td><strong>At least one</strong></td>
+<td><strong>P(≥1) = 1 − P(none)</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>Expectation &amp; variance (W9–10)</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Expectation</td>
+<td>E[X] = Σ xᵢ·P(xᵢ)</td>
+</tr>
+<tr>
+<td><strong>Variance</strong></td>
+<td><strong>Var(X) = E[X²] − (E[X])²</strong></td>
+</tr>
+<tr>
+<td>Linear transform</td>
+<td><strong>Var(aX + b) = a²·Var(X)</strong> — the <code>+b</code> vanishes</td>
+</tr>
+<tr>
+<td>Sum</td>
+<td>Var(X+Y) = Var(X) + Var(Y) <strong>only if independent</strong></td>
+</tr>
+<tr>
+<td>E linear</td>
+<td>E[aX + b] = a·E[X] + b</td>
+</tr>
+</tbody>
+</table>
+<h3>CDF ↔ PMF (discrete)</h3>
+<ul>
+<li><strong>P(X = k) = F(k) − F(k⁻)</strong> — the <strong>jump</strong> at k</li>
+<li><strong>P(X ≥ k) = 1 − F(k⁻)</strong></li>
+<li>Jumps happen at the <strong>left endpoint</strong> of each interval</li>
+</ul>
+<h3>Distributions (W10–12)</h3>
+<table>
+<thead>
+<tr>
+<th>Distribution</th>
+<th>PMF/PDF</th>
+<th>Mean</th>
+<th>Variance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Bernoulli(p)</strong></td>
+<td>P(1)=p, P(0)=1−p</td>
+<td>p</td>
+<td><strong>p(1−p)</strong> — max at p = 0.5</td>
+</tr>
+<tr>
+<td><strong>Binomial(n,p)</strong></td>
+<td>C(n,k)pᵏ(1−p)ⁿ⁻ᵏ</td>
+<td>np</td>
+<td>np(1−p)</td>
+</tr>
+<tr>
+<td><strong>Poisson(λ)</strong></td>
+<td>e^(−λ)λᵏ/k!</td>
+<td>λ</td>
+<td>λ</td>
+</tr>
+<tr>
+<td><strong>Uniform(a,b)</strong></td>
+<td>1/(b−a)</td>
+<td>(a+b)/2</td>
+<td>(b−a)²/12</td>
+</tr>
+<tr>
+<td><strong>Exponential(λ)</strong></td>
+<td>λe^(−λx)</td>
+<td><strong>1/λ</strong></td>
+<td>1/λ²</td>
+</tr>
+<tr>
+<td><strong>Normal(μ,σ²)</strong></td>
+<td>—</td>
+<td>μ</td>
+<td>σ²</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Exponential CDF:</strong> P(X ≤ t) = 1 − e^(−λt) ← used constantly
+<strong>Standard normal:</strong> Z = (X − μ)/σ · <strong>P(Z &lt; 1.645) = 0.95</strong> · <strong>P(Z &lt; 1.96) = 0.975</strong> · <strong>P(Z &lt; −1.645) = 0.05</strong></p>
+<hr />
+<h2>2 · Worked examples from the anchor paper</h2>
+<p>All hand-verified against the official keys.</p>
+<h3>Combined mean (Q11, 3 marks)</h3>
+<p>Sales: 30 employees at ₹50,000. Marketing: 20 at ₹60,000. Overall average?
+(30×50000 + 20×60000)/50 = 2,700,000/50 = <strong>₹54,000</strong></p>
+<blockquote>
+<p>✗ Trap: averaging 50,000 and 60,000 → 55,000. <strong>Weight by group size.</strong></p>
+</blockquote>
+<h3>Relative frequency (Q10, 2 marks)</h3>
+<p>Walk 5, Bus 10, Cycle 6, Van 9. Cycle? → 6/30 = <strong>0.2</strong></p>
+<h3>Counting (Q12, 3 marks)</h3>
+<p>Three-digit numbers with no digit 4?
+First digit: 1–9 minus {4} = 8. Others: 0–9 minus {4} = 9 each. → 8×9×9 = <strong>648</strong></p>
+<h3>Probability of a union (Q13, 3 marks)</h3>
+<p>Every student is Foundation, Diploma <strong>or</strong> Degree. P(F∪D)=0.8, P(D∪Deg)=0.6. Find P(D).
+P(F)+P(D)+P(Deg)=1 · P(F)+P(D)=0.8 ⟹ P(Deg)=0.2 · P(D)+P(Deg)=0.6 ⟹ <strong>P(D)=0.4</strong></p>
+<h3>"At least one" + Binomial (Q3, 3 marks)</h3>
+<p>9% no polished shoes, 14% no tie, independent. 5 students; exactly three punished for <strong>at least one</strong> violation?
+P(at least one) = 1 − (0.91)(0.86) = <strong>0.2174</strong>, then <strong>C(5,3)(0.2174)³(0.7826)²</strong></p>
+<blockquote>
+<p>Two-stage: per-person probability <em>first</em>, then binomial. Adding the violations separately double-counts the overlap.</p>
+</blockquote>
+<h3>Exponential (Q4, 3 marks)</h3>
+<p>Mean wait 12 min ⟹ λ = 1/12. 75% chance of waiting <strong>at most</strong> t?
+1 − e^(−t/12) = 0.75 ⟹ e^(−t/12) = 0.25 ⟹ <strong>t = 12 ln 4</strong></p>
+<blockquote>
+<p><code>mean = 1/λ</code>, so mean 12 ⟹ λ = 1/12, <strong>not 12</strong>. And −ln(0.25) = ln 4.</p>
+</blockquote>
+<h3>Normal (Q5, 3 marks)</h3>
+<p>X ~ Normal(μ,σ²), P(X &lt; μ+c) = 0.95 ⟹ c/σ = 1.645 ⟹ <strong>c = 1.645σ</strong></p>
+<blockquote>
+<p>σ, not σ². That's the trap option.</p>
+</blockquote>
+<h3>Poisson with rate scaling (Q7, 4 marks) 🔴</h3>
+<p>1.2 failures/day. P(no failures in a <strong>12-hour</strong> shift)?
+<strong>λ = 1.2 × (12/24) = 0.6</strong> · P(0) = e^(−0.6) = <strong>0.5488</strong></p>
+<blockquote>
+<p><strong>Rate scaling is the whole question.</strong> Using λ = 1.2 gives 0.30 and scores zero.</p>
+</blockquote>
+<h3>Expected trials without replacement (Q6, 4 marks)</h3>
+<p>5 keys, 1 works, unsuccessful keys eliminated. E = (n+1)/2 = <strong>3</strong></p>
+<blockquote>
+<p>"Eliminated from further selection" = <strong>without replacement</strong>. With replacement it'd be 1/p = 5.</p>
+</blockquote>
+<h3>Variance properties (Q9, MSQ, 2 marks)</h3>
+<ul>
+<li>✅ Var(100X + 36) = 100²·Var(X) = <strong>10000 Var(X)</strong></li>
+<li>✅ Bernoulli variance p(1−p) is maximum at <strong>p = 0.5</strong></li>
+<li>❌ Var(X) = E(X²) <strong>+</strong> (E(X))² — sign is minus</li>
+<li>❌ Var(X+Y) = Var(X)+Var(Y) for <strong>any</strong> X,Y — needs independence</li>
+</ul>
+<h3>Correlation (Q8, MSQ, 4 marks)</h3>
+<p>(3,46), (7,55), (6,53), (4,50) · x̄=5, ȳ=51
+dx = −2,2,1,−1 · dy = −5,4,2,−1 · Σdxdy = 21 · Σdx² = 10 · Σdy² = 46
+r = 21/√460 = <strong>0.979 ≈ 0.98</strong> ✅ strong positive</p>
+<h3>CDF (Q14–15, 2 marks each)</h3>
+<p>F(x) = 0 (x&lt;0), 0.25 (0≤x&lt;1), 0.60 (1≤x&lt;2), 0.85 (2≤x&lt;3), 1 (x≥3)</p>
+<ul>
+<li>P(X = 2) = F(2) − F(1⁻) = 0.85 − 0.60 = <strong>0.25</strong></li>
+<li>P(X ≥ 1) = 1 − P(X = 0) = 1 − 0.25 = <strong>0.75</strong></li>
+</ul>
+<h3>Data type classification (Q2, 2 marks)</h3>
+<p>Hourly temperature → <strong>Time Series</strong> · Household income in 2025 → <strong>Cross-Sectional</strong> · Student IDs → <strong>Nominal</strong> · Song lyrics → <strong>Unstructured</strong></p>
+<blockquote>
+<p>Recurring free marks. Time series = one subject over time · cross-sectional = many subjects at one time · nominal = labels without order · unstructured = text/audio/image.</p>
+</blockquote>
+<hr />
+<h2>3 · Week-by-week map</h2>
+<table>
+<thead>
+<tr>
+<th>Week</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1–2</td>
+<td>Data types, scales of measurement, structured vs unstructured, frequency tables</td>
+</tr>
+<tr>
+<td>3–4</td>
+<td>Descriptive statistics: mean, median, quartiles, variance, correlation, contingency tables</td>
+</tr>
+<tr>
+<td>5–6</td>
+<td><strong>Counting</strong>: multiplication/addition rule, permutations, combinations</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Probability</strong>: sample space, addition rule, at-least-one</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Conditional probability</strong>, independence, total probability, Bayes</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>Random variables</strong>: support, PMF, CDF</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Expectation and variance</strong> of a discrete RV, linear transforms</td>
+</tr>
+<tr>
+<td>11</td>
+<td><strong>Binomial, Poisson</strong> (Bernoulli)</td>
+</tr>
+<tr>
+<td>12</td>
+<td><strong>Continuous RVs</strong>: pdf, Uniform, Exponential, Normal</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>4 · Exam tactics</h2>
+<ol>
+<li><strong>Read the "Useful data" box first.</strong> Z-values mean a Normal question is coming.</li>
+<li><strong>Obey rounding instructions exactly.</strong> SA is auto-marked on exact value.</li>
+<li><strong>Scale rates to the window</strong> in Poisson (per day → per 12 hours). Most-missed step on the paper.</li>
+<li><strong>Check "with or without replacement"</strong> in counting and expectation. Changes the formula entirely.</li>
+<li><strong>"At least one" ⟹ 1 − P(none).</strong> Almost never compute directly.</li>
+<li><strong>Weight your averages</strong> by group size.</li>
+<li><strong>Var(aX+b) = a²Var(X)</strong> — the constant disappears. Guaranteed MSQ material.</li>
+<li><strong>Independence is a precondition, not a default.</strong> Any option saying Var(X+Y)=Var(X)+Var(Y) "for any X and Y" is false.</li>
+<li><strong>Write the arithmetic on paper.</strong> With 52% SA and exact marking, mental arithmetic is where marks quietly vanish.</li>
+<li><strong>Papers are short</strong> (15–25 questions) — you can do a full one in ~45 min. <strong>Do more full papers here than in any other subject.</strong></li>
+</ol>
+<hr />
+<h2>5 · Honest limits</h2>
+<ul>
+<li>Index percentages come from <strong>question stems</strong>; formulas are images, so distribution and Bayes questions are undercounted. Probability + random variables + distributions genuinely dominate.</li>
+<li>Worked examples are from <strong>06 May 2026</strong>, all hand-verified.</li>
+<li><strong>Normal distribution</strong> appears on the papers but didn't surface by name in the W9–12 slide scan — it may sit in the W12 transcripts under different phrasing. Worth confirming you've seen it taught.</li>
+</ul>
+</div>
+</section>
 <section class="sheet s-stat1" id="stat1-crib">
 <div class="sheeth">
 <h2>📊 Stat 1</h2>
 <span class="kind">Crib sheet</span>
 <span class="sp"></span>
 <span class="src">notes/stat1-crib.md</span>
-<span class="blurb">Quiz 2: weeks 5-9 concept map, formula page, curated practice</span>
+<span class="blurb">Quiz 2 sheet (weeks 5-9): concept map, formula page, practice</span>
 </div>
 <div class="md">
 <h1>Stat 1 (IITM BS Foundation) — Quiz 2 Crib Sheet</h1>
@@ -907,7 +1421,7 @@ while n &gt; 0:            # input 0 -&gt; body never runs
   if(b) b.addEventListener("click",function(){window.print();});
   var d=new Date("2026-12-05T09:00:00"), n=new Date();
   var dl=Math.ceil((d-n)/864e5), el=document.getElementById("navDays");
-  if(el) el.innerHTML = dl>0 ? ("<b>"+dl+"</b> days to Quiz 2") : "Quiz day";
+  if(el) el.innerHTML = dl>0 ? ("<b>"+dl+"</b> days to End Term") : "End Term day";
 })();
 </script>
 </body>

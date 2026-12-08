@@ -245,7 +245,7 @@ def main():
         want = {}
         for r in rows:
             want.setdefault(r["pk"], set()).add(r["q"])
-        by_token = {pk[4:]: pk for pk in want}
+        by_token = {pk[4:]: pk for pk in sorted(want, reverse=True)}  # end-term pk (S01-S11) wins over a same-month Quiz 2 pk
         outdir = os.path.join(ROOT, "questions", subject)
         os.makedirs(outdir, exist_ok=True)
         src = os.path.join(PDF_ROOT, folder)

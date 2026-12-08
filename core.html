@@ -65,7 +65,7 @@
 <a class="tab" href="python.html">Python</a>
 <a class="tab" href="notes.html">Notes</a>
 <div class="spacer"></div>
-<div class="daysleft" id="navDays">— days to Quiz 2</div>
+<div class="daysleft" id="navDays">— days to End Term</div>
 </div></nav>
 
 <div class="wrap">
@@ -101,7 +101,7 @@
   var tailOpen = {};
 
   var dl = E.daysLeft();
-  document.getElementById("navDays").innerHTML = dl > 0 ? ("<b>" + dl + "</b> days to Quiz 2") : "Quiz 2 week";
+  document.getElementById("navDays").innerHTML = dl > 0 ? ("<b>" + dl + "</b> days to End Term") : "End Term week";
 
   function esc(s){ return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 

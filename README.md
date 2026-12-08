@@ -1,4 +1,4 @@
-# IITM Quiz 2 trainer — Stat 1 (Sat 5 Dec 2026, weeks 5–8 + review) and Python weeks 1–4
+# IITM End Term trainer — Stat 1 (Sun 10 Jan 2027, weeks 1–12) and Python weeks 1–4
 
 Static site (no build step). Every past question that falls inside Quiz 1 scope is clustered into **archetypes**
 (solving techniques), split into **must-solve** and **good-to-solve**, and shown as the real question image with the

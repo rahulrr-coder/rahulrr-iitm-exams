@@ -12,7 +12,9 @@ OUT = os.path.join(ROOT, "notes.html")
 
 # order on the page: read the must-know sheet last, so the crib sheet comes first
 SHEETS = [
-    ("stat1-crib",      "stat1",  "📊 Stat 1",  "Crib sheet",  "Quiz 2: weeks 5-9 concept map, formula page, curated practice"),
+    ("stat1-endterm-plan",  "stat1",  "📊 Stat 1",  "End Term plan",  "Grade maths for Quiz 2 = 23, where the marks are, 5-week schedule"),
+    ("stat1-endterm-guide", "stat1",  "📊 Stat 1",  "End Term guide", "Weeks 1-12: formula sheet, worked examples from the May 2026 paper, tactics"),
+    ("stat1-crib",      "stat1",  "📊 Stat 1",  "Crib sheet",  "Quiz 2 sheet (weeks 5-9): concept map, formula page, practice"),
     ("stat1-mustknow",  "stat1",  "📊 Stat 1",  "Must-know",   "The 8 Quiz 2 traps - read this one last"),
     ("python-crib",     "python", "🐍 Python",  "Crib sheet",  "Pattern, weeks 1-4 concept map, formula page, curated practice"),
     ("python-mustknow", "python", "🐍 Python",  "Must-know",   "The 10 traps - read this one last"),
@@ -27,7 +29,7 @@ NAV = """<nav class="topnav"><div class="inner">
 <a class="tab" href="python.html">Python</a>
 <a class="tab active" href="notes.html">Notes</a>
 <div class="spacer"></div>
-<div class="daysleft" id="navDays">&mdash; days to Quiz 2</div>
+<div class="daysleft" id="navDays">&mdash; days to End Term</div>
 </div></nav>"""
 
 # page-local: long-form prose, read top to bottom and on a phone. The rest of the
@@ -181,7 +183,7 @@ def main():
         '  if(b) b.addEventListener("click",function(){window.print();});',
         '  var d=new Date("2026-12-05T09:00:00"), n=new Date();',
         '  var dl=Math.ceil((d-n)/864e5), el=document.getElementById("navDays");',
-        '  if(el) el.innerHTML = dl>0 ? ("<b>"+dl+"</b> days to Quiz 2") : "Quiz day";',
+        '  if(el) el.innerHTML = dl>0 ? ("<b>"+dl+"</b> days to End Term") : "End Term day";',
         "})();",
         "</script>",
         "</body>", "</html>",
