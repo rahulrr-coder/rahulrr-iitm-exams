@@ -523,7 +523,25 @@
     // one place that ticks a question, so the table and the question page agree
     function setDone(qid, done) {
       E.markDone(state, subKey, qid, done);
+      if (done) autoLearn(qid);
       setDoneUI(qid, done);
+    }
+
+    /* Clearing an archetype's last must-solve question marks the archetype learned,
+       same as pressing "Mark learned". Set-only, like markLearned: unticking a
+       question later doesn't un-learn it. */
+    function autoLearn(qid) {
+      var id = data.archByQid[qid], a = id && archById[id];
+      if (!a || state.archetypesLearned[subKey][id]) return;
+      var must = a.must && a.must.length ? a.must : [a.target];
+      if (!must.every(function (q) { return state.doneQids[subKey][q]; })) return;
+      E.markLearned(state, subKey, id, true, a.target);
+      var card = document.getElementById("arch-" + id);
+      if (card) {
+        card.classList.add("learned");
+        var btn = card.querySelector(".learntgl");
+        if (btn) btn.textContent = "✓ Learned";
+      }
     }
 
     // the DOM half of setDone, reused when state changes underneath us
