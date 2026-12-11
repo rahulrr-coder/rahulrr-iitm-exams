@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/style.css?v=10">
+<link rel="stylesheet" href="assets/css/style.css?v=12">
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <style>
 
@@ -217,13 +217,13 @@ body.gapsonly .lesson>:not(.recap){display:none}
 <a class="tab" href="stat1.html">Stat 1</a>
 <a class="tab" href="python.html">Python</a>
 <a class="tab" href="notes.html">Notes</a>
-<div class="daysleft" id="navDays">&mdash; days to Quiz 2</div>
+<div class="daysleft" id="navDays">&mdash; days to End Term</div>
 </div></nav>
 
 <div class="wrap cram">
 <header class="cramhead">
-<h1>Quiz 2 Cram Sheet</h1>
-<p class="lede">Stat 1 Quiz 2 on Sat 5 Dec 2026. <b>Weeks 5&ndash;8 are new:</b> counting, permutations and combinations, probability, and conditional probability with Bayes. W9 (random variables) is included in case the syllabus lists it. Weeks 1&ndash;4 stay as review, and the Python weeks 1&ndash;4 stay for OPPE 2. Each week opens with an overview, teaches each concept with a worked example, then gives a recap, the traps, practice problems, and the past-paper patterns from every End Term PYQ since 2022.</p>
+<h1>Cram Sheet</h1>
+<p class="lede">Lessons for <b>Stat 1 weeks 1&ndash;9</b> and <b>Python weeks 1&ndash;4</b>, written for Quiz 2 and still the quickest way to relearn those weeks. There are no lessons yet for Stat 1 W10&ndash;12 or Python W5&ndash;12 &mdash; use the <b>Notes</b> tab (End Term guide, daily sheets) and the roadmap pages for those. Each week opens with an overview, teaches each concept with a worked example, then gives a recap, the traps, practice problems, and the past-paper patterns from every End Term PYQ since 2022.</p>
 <div class="howto"><b>How to use it (1&ndash;2 hours).</b> Per week: read the overview, then each numbered concept and its worked example. Do the practice problems <b>on paper</b> before opening the answers. Night before the exam, read only the recaps and traps. In the past-paper rows, <b>&check;</b> is a pattern you have ticked and <b>&times;</b> is a gap; <b>Gaps only</b> strips the sheet down to recaps and unticked patterns.</div>
 </header>
 <div class="cramctl">
@@ -240,7 +240,7 @@ body.gapsonly .lesson>:not(.recap){display:none}
 <section class="sub s-stat1" id="s-stat1">
 <div class="subband">
 <h2>📊 Stat 1</h2>
-<span class="slot">Quiz 2 · wk 5–8 (+ 1–4, 9)</span>
+<span class="slot">Lessons for wk 1–9</span>
 <span class="cov">92 questions &middot; 40 archetypes</span>
 </div>
 <div class="wk" id="w-stat1-1">
@@ -701,7 +701,7 @@ body.gapsonly .lesson>:not(.recap){display:none}
 <section class="sub s-python" id="s-python">
 <div class="subband">
 <h2>🐍 Python</h2>
-<span class="slot">Quiz 1 · wk 1–4</span>
+<span class="slot">Lessons for wk 1–4</span>
 <span class="cov">70 questions &middot; 12 archetypes</span>
 </div>
 <div class="wk" id="w-python-1">
@@ -1032,9 +1032,9 @@ return None</pre></div><details><summary>Show answer</summary><div class="ans"><
     if(keep){ keep.scrollIntoView(); } else { window.scrollTo(0,0); }
   });
   document.getElementById("tPrint").addEventListener("click",function(){window.print();});
-  var d=new Date("2026-12-05T09:00:00"), n=new Date();
+  var d=new Date("2027-01-10T09:00:00"), n=new Date();
   var dl=Math.ceil((d-n)/864e5), el=document.getElementById("navDays");
-  if(el) el.innerHTML = dl>0 ? ("<b>"+dl+"</b> days to Quiz 2") : "Quiz day";
+  if(el) el.innerHTML = dl>0 ? ("<b>"+dl+"</b> days to End Term") : "End Term day";
 })();
 
 /* The sheet is generated as a static snapshot — every row ships as a gap with a

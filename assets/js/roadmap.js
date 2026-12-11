@@ -22,7 +22,7 @@
       var st = E.subjectStats(sub, data, state);
       document.getElementById("overallStats").innerHTML =
         '<div class="stat"><b>' + st.mustDone + '/' + st.mustQ + '</b><span>must-solve cleared</span></div>' +
-        '<div class="stat"><b>' + st.pctMust + '%</b><span>must-solve progress</span></div>' +
+        '<div class="stat"><b>' + st.pctMust + '%</b><span>must-solve done</span></div>' +
         '<div class="stat"><b>' + st.goodLeft + '</b><span>good backlog</span></div>' +
         '<div class="stat"><b>' + st.doneQ + '/' + st.totalQ + '</b><span>solved overall</span></div>' +
         '<div class="stat"><b>' + (data.arch.length || 0) + '</b><span>archetypes</span></div>';
@@ -30,13 +30,8 @@
     renderStats();
 
     // week badges -- a week goes green once its must-solve set is cleared
-    function renderBadges() {
-      document.getElementById("badgeRow").innerHTML =
-        E.weekBadges(sub, data, state).map(function (b) {
-          return '<span class="badge' + (b.complete ? "" : " locked") + '">' +
-            (b.complete ? "✓ " : "") + "W" + b.week + "</span>";
-        }).join("");
-    }
+    // (the badge row duplicated the week chips; those now show must-solve progress and go green)
+    function renderBadges() { document.getElementById("badgeRow").innerHTML = ""; }
     renderBadges();
 
     // keep an archetype's cover chips in step with the ladder (v1 left this
@@ -270,13 +265,22 @@
 
     // interactions
     function prog() {
+      var allM = 0, allD = 0;
       document.querySelectorAll("section.week").forEach(function (s) {
         var rs = s.querySelectorAll("tr.q"), d = s.querySelectorAll("tr.q.done").length;
         var bar = s.querySelector("[data-prog]");
         if (bar) bar.style.width = (rs.length ? 100 * d / rs.length : 0) + "%";
-        var chip = document.querySelector('.chip[data-w="' + s.dataset.week + '"]');
-        if (chip) chip.classList.toggle("done-all", rs.length > 0 && d === rs.length);
+        var ms = s.querySelectorAll('tr.q[data-tier="must"]').length;
+        var md = s.querySelectorAll('tr.q[data-tier="must"].done').length;
+        allM += ms; allD += md;
+        var chip = document.querySelector('#chips .chip[data-w="' + s.dataset.week + '"]');
+        if (chip) {
+          chip.classList.toggle("done-all", ms > 0 && md === ms);   // green = must-solve cleared
+          chip.innerHTML = "W" + s.dataset.week + '<span class="cp">' + md + "/" + ms + "</span>";
+        }
       });
+      var allChip = document.querySelector('#chips .chip[data-w="all"]');
+      if (allChip) allChip.innerHTML = 'All weeks<span class="cp">' + allD + "/" + allM + "</span>";
     }
 
     document.querySelectorAll("tr.q").forEach(function (tr) {
@@ -372,16 +376,20 @@
       });
       applyDone();
     });
+    // one place that changes the week filter; remembers it for next visit
+    function setWeek(w) {
+      cur = String(w);
+      document.querySelectorAll("#chips .chip").forEach(function (c) {
+        c.setAttribute("aria-pressed", String(c.dataset.w === cur));
+      });
+      try { localStorage.setItem("endterm.week." + subKey, cur); } catch (e) {}
+      filterWeek();
+    }
     document.getElementById("chips").addEventListener("click", function (e) {
       var b = e.target.closest(".chip");
       if (!b) return;
-      cur = b.dataset.w;
-      document.querySelectorAll(".chip").forEach(function (c) { c.setAttribute("aria-pressed", String(c === b)); });
-      filterWeek();
-      if (cur !== "all") {
-        var s = document.getElementById("w" + cur);
-        if (s) s.scrollIntoView({ behavior: "smooth", block: "start" });
-      }
+      setWeek(b.dataset.w);
+      window.scrollTo({ top: 0, behavior: "smooth" });
     });
 
     /* ---- single-question view ------------------------------------------
@@ -404,7 +412,7 @@
     qview.hidden = true;
     document.getElementById("ladderRoot").before(qview);
 
-    var pageFurniture = [".toolbar", ".note", ".badges", "h2.sec"];
+    var pageFurniture = [".mast", ".streakbar", ".toolbar", ".note", ".badges", "h2.sec"];
 
     function setBrowseVisible(on) {
       document.getElementById("ladderRoot").hidden = !on;
@@ -460,13 +468,31 @@
       return sibs.length >= 3 ? { family: family, rows: sibs } : null;
     }
 
+    // concept tag and one-line summary are often the same words; show them once
+    function testsText(r) {
+      var c = String(r.c || ""), t = String(r.s || "");
+      if (!t) return c;
+      if (!c) return t;
+      if (t.toLowerCase().indexOf(c.toLowerCase()) >= 0) return t;
+      if (c.toLowerCase().indexOf(t.toLowerCase()) >= 0) return c;
+      return c + " \u2014 " + t;
+    }
+
     function renderQuestion(qid) {
       var r = rowByQid[qid];
       if (!r) { location.hash = ""; return; }
-      var order = weekOrder[r.w] || [];
-      var i = order.indexOf(qid);
-      var prev = i > 0 ? order[i - 1] : null;
-      var next = i >= 0 && i < order.length - 1 ? order[i + 1] : null;
+      // the queue follows the tier filter on the ladder (Must-solve by default), and
+      // Next jumps to the next UNSOLVED question in it
+      var queue = (weekOrder[r.w] || []).filter(function (id) {
+        return id === qid || curTier === "all" || rowByQid[id].tier === curTier;
+      });
+      var i = queue.indexOf(qid);
+      var prev = i > 0 ? queue[i - 1] : null;
+      var next = null;
+      for (var k = i + 1; k < queue.length; k++) {
+        if (!state.doneQids[subKey][queue[k]]) { next = queue[k]; break; }
+      }
+      var left = queue.filter(function (id) { return id !== qid && !state.doneQids[subKey][id]; }).length;
       var archId = data.archByQid[qid];
       var isDone = !!state.doneQids[subKey][qid];
 
@@ -475,10 +501,11 @@
           '<div class="qnav">' +
             '<a class="back" href="#w' + r.w + '">&larr; Week ' + r.w + ' ladder</a>' +
             '<span class="spacer"></span>' +
-            (prev ? '<a class="pn" href="#q/' + esc(prev) + '">&larr; Prev</a>'
+            '<span class="qpos">' + (i + 1) + ' of ' + queue.length + ' &middot; ' + left + ' unsolved left</span>' +
+            (prev ? '<a class="pn" data-nav="prev" href="#q/' + esc(prev) + '">&larr; Prev</a>'
                   : '<span class="pn off">&larr; Prev</span>') +
-            (next ? '<a class="pn" href="#q/' + esc(next) + '">Next &rarr;</a>'
-                  : '<span class="pn off">Next &rarr;</span>') +
+            (next ? '<a class="pn" data-nav="next" href="#q/' + esc(next) + '">Next unsolved &rarr;</a>'
+                  : '<a class="pn" data-nav="next" href="#w' + r.w + '">Week done &#10003;</a>') +
           '</div>' +
           '<div class="qhead">' +
             '<span class="tier t-' + r.tier + '">' + r.tier + '</span>' +
@@ -493,12 +520,17 @@
             'alt="' + esc(r.p + " " + r.q) + ' as printed in the question paper">' +
             '<figcaption>Cropped from the original paper. The answer is redacted in the image.</figcaption>' +
           '</figure>' +
-          '<div class="qtests"><b>What it tests:</b> ' + esc(r.c) + ' &mdash; ' + esc(r.s) + '</div>' +
+          '<div class="qtests"><b>What it tests:</b> ' + esc(testsText(r)) + '</div>' +
           '<div class="qans"><button class="reveal" type="button">Reveal answer</button>' +
             '<span class="ansval" hidden>' + esc(r.a) + '</span></div>' +
+          '<div class="qactions" hidden>' +
+            '<button class="reveal got" type="button" data-act="got">&#10003; Got it &mdash; next</button>' +
+            '<button class="reveal alt" type="button" data-act="miss">Missed it &mdash; next</button>' +
+          '</div>' +
           setHtml(r, qid) +
           '<label class="qdone"><input type="checkbox"' + (isDone ? " checked" : "") + '> ' +
             'Solved this one' + '</label>' +
+          '<p class="khint">Keys: <kbd>R</kbd> reveal &middot; <kbd>G</kbd> got it &middot; <kbd>S</kbd> toggle solved &middot; <kbd>&larr;</kbd> <kbd>&rarr;</kbd> prev / next</p>' +
         '</div>';
 
       qview.querySelector(".reveal").addEventListener("click", function () {
@@ -506,6 +538,14 @@
         qview.querySelector(".ansval").hidden = false;
         var set = qview.querySelector(".qset");
         if (set) set.hidden = false;
+        qview.querySelector(".qactions").hidden = false;
+      });
+      qview.querySelectorAll(".qactions button").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          if (btn.dataset.act === "got") setDone(qid, true);
+          var nx = qview.querySelector('[data-nav="next"]');
+          location.hash = nx ? nx.getAttribute("href") : "#w" + r.w;
+        });
       });
       qview.querySelector(".qdone input").addEventListener("change", function () {
         setDone(qid, this.checked);
@@ -566,6 +606,20 @@
       prog(); applyDone(); renderStreak(); renderBadges(); renderStats();
     }
 
+    document.addEventListener("keydown", function (e) {
+      if (location.hash.indexOf("#q/") !== 0 || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (/^(INPUT|TEXTAREA|SELECT)$/.test((e.target && e.target.tagName) || "")) return;
+      var key = e.key.toLowerCase(), el = null;
+      if (key === "r") el = qview.querySelector(".reveal:not([hidden]):not(.got):not(.alt)");
+      else if (key === "g") el = qview.querySelector(".qactions:not([hidden]) .got");
+      else if (key === "s") el = qview.querySelector(".qdone input");
+      else if (key === "arrowright" || key === "n") el = qview.querySelector('[data-nav="next"]');
+      else if (key === "arrowleft" || key === "p") el = qview.querySelector('[data-nav="prev"]');
+      if (!el) return;
+      e.preventDefault();
+      el.click();
+    });
+
     function route() {
       var h = location.hash;
       if (h.indexOf("#q/") === 0) { renderQuestion(decodeURIComponent(h.slice(3))); return; }
@@ -587,6 +641,7 @@
           }, 150);
         }
       } else if (/^#w\d+$/.test(h)) {
+        setWeek(h.slice(2));
         var sec = document.getElementById(h.slice(1));
         if (sec) setTimeout(function () { sec.scrollIntoView({ block: "start" }); }, 50);
       }
@@ -618,6 +673,28 @@
 
     window.addEventListener("hashchange", route);
 
+    // "How to run this" is long: open on the first visit, folded afterwards
+    var note = document.querySelector(".note");
+    if (note && note.querySelector("h3")) {
+      var seen = false;
+      try { seen = localStorage.getItem("endterm.howto") === "1"; localStorage.setItem("endterm.howto", "1"); } catch (e) {}
+      var det = document.createElement("details");
+      det.className = "howto";
+      det.open = !seen;
+      var sm = document.createElement("summary");
+      sm.textContent = note.querySelector("h3").textContent;
+      note.querySelector("h3").remove();
+      det.appendChild(sm);
+      while (note.firstChild) det.appendChild(note.firstChild);
+      note.appendChild(det);
+    }
+
+    // open on the week the plan says to start with (manifest focusWeeks), or the last one used
+    var saved = null;
+    try { saved = localStorage.getItem("endterm.week." + subKey); } catch (e) {}
+    var focus = sub.focusWeeks && sub.focusWeeks.length ? String(sub.focusWeeks[0]) : null;
+    var start = saved && (saved === "all" || byWeek[saved]) ? saved : (focus && byWeek[focus] ? focus : "all");
+    setWeek(start);
     syncCovers(); prog(); applyDone(); applySort(); route();
   }
 

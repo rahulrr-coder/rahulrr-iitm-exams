@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/style.css?v=10">
+<link rel="stylesheet" href="assets/css/style.css?v=12">
 </head>
 <body>
 <nav class="topnav"><div class="inner">
@@ -44,8 +44,8 @@
 <p class="sub">Every tick is saved in this browser first, so the site works with no network at all, and then mirrored to MongoDB. Opening any page pulls whatever the other machine did. Syncing <strong>merges</strong> &mdash; it adds ticks, it never removes them &mdash; so it runs safely in either direction. The file export below is the offline fallback and the backup.</p>
 <div class="note" id="syncBox">
   <p style="margin:0 0 10px"><span id="syncCount" class="mono">&mdash;</span></p>
-  <p style="margin:0 0 12px"><span id="cloudState" class="mono" style="color:var(--ink-3)">checking sync&hellip;</span></p>
-  <button class="chip" id="syncBtn">Sync now</button>
+  <p style="margin:0 0 12px"><span id="cloudState" class="mono" style="color:var(--ink-3)"></span></p>
+  <button class="chip" id="syncBtn">Turn on sync &amp; sync now</button>
   <button class="chip" id="exportBtn">Export progress</button>
   <label class="chip" for="importFile" style="cursor:pointer">Import progress&hellip;</label>
   <input type="file" id="importFile" accept="application/json,.json" hidden>
@@ -55,7 +55,7 @@
 <footer>Countdown set to the End Term (Sun 10 Jan 2027); "today's plan" recomputes from your device's real clock on every load.</footer>
 </div>
 
-<script src="assets/js/app.js?v=12"></script>
+<script src="assets/js/app.js?v=13"></script>
 <script>
 (async function () {
   var E = window.EndTerm;
@@ -215,7 +215,11 @@
       : "synced " + stamp(info.at) + " \u2014 up to date";
     showCount();
   });
+  if (!E.syncOn()) {
+    cloudEl.textContent = "cloud sync is off \u2014 progress stays in this browser (use Export / Import to move it)";
+  }
   document.getElementById("syncBtn").addEventListener("click", function () {
+    E.enableSync();                       // opt in: this browser now syncs on every page
     cloudEl.textContent = "syncing\u2026";
     E.push().then(E.pull).then(showCount);
   });

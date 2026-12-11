@@ -13,6 +13,9 @@
   var EXAM_DATE = null, STATE_KEY = null, CARRY_KEY = null, EXAM = "", SUBJECTS = [];
 
   async function load() {
+    // on narrow screens the nav scrolls sideways: keep the current tab in view
+    var cur = document.querySelector("nav.topnav a.tab.active");
+    if (cur && cur.scrollIntoView) cur.scrollIntoView({ inline: "center", block: "nearest" });
     if (SUBJECTS.length) return EXAM;
     var m = await fetchJSON("data/manifest.json");
     EXAM = m.exam;
@@ -160,8 +163,19 @@
     return added;
   }
 
+  /* Cloud sync is opt-in. The 2026-11-11 decision was localStorage only, but every page
+     load still called the Netlify function, and every tick pushed to it: wasted
+     invocations (credits) and a 404 in the console. It now runs only after "Sync now"
+     on the dashboard sets this flag in this browser. */
+  function syncOn() {
+    try { return localStorage.getItem("endterm.sync") === "1"; } catch (e) { return false; }
+  }
+  function enableSync() {
+    try { localStorage.setItem("endterm.sync", "1"); } catch (e) {}
+  }
+
   function syncable() {
-    return typeof fetch === "function" && location.protocol !== "file:" && STATE_KEY;
+    return typeof fetch === "function" && location.protocol !== "file:" && STATE_KEY && syncOn();
   }
 
   function endpoint() { return SYNC_PATH + "?exam=" + encodeURIComponent(EXAM); }
@@ -419,7 +433,7 @@
     EXAM_DATE: EXAM_DATE, SUBJECTS: SUBJECTS, EXAM: EXAM, load: load,
     daysLeft: daysLeft, loadState: loadState, saveState: saveState,
     markDone: markDone, markLearned: markLearned, onExternalChange: onExternalChange,
-    mergeState: mergeState, pull: pull, push: push, onSync: onSync, syncStatus: syncStatus,
+    mergeState: mergeState, pull: pull, push: push, syncOn: syncOn, enableSync: enableSync, onSync: onSync, syncStatus: syncStatus,
     loadSubjectData: loadSubjectData, subjectStats: subjectStats,
     rankArchetypes: rankArchetypes, coreCut: coreCut,
     buildTodaysPlan: buildTodaysPlan, weekBadges: weekBadges, todayStr: todayStr
