@@ -370,7 +370,9 @@
 "t": "MSQ",
 "m": 3.0,
 "w": 3,
-"aw": [],
+"aw": [
+2
+],
 "c": "independent if else pitfall",
 "d": 2,
 "a": "B,C",
@@ -656,7 +658,9 @@
 "t": "MCQ",
 "m": 3.0,
 "w": 3,
-"aw": [],
+"aw": [
+1
+],
 "c": "boolean and type conversion expressions",
 "d": 3,
 "a": "C",
@@ -908,5 +912,4620 @@
 "d": 2,
 "a": "5",
 "s": "Count iterations of while loop halving evens and decrementing odds"
+},
+{
+"p": "Q1 2023 Feb",
+"pk": "P01_2023_feb",
+"q": "Q12",
+"t": "SA",
+"m": 5.0,
+"w": 5,
+"aw": [
+4
+],
+"c": "nested loop prime tracing",
+"d": 4,
+"a": "42",
+"s": "Trace prime scanning loop accumulating alternate primes"
+},
+{
+"p": "Q1 2023 Jul",
+"pk": "P03_2023_jul",
+"q": "Q8",
+"t": "MCQ",
+"m": 3.0,
+"w": 5,
+"aw": [],
+"c": "nested loop pattern output",
+"d": 3,
+"a": "B",
+"s": "Trace nested loops printing descending number pattern"
+},
+{
+"p": "Q1 2023 Jul",
+"pk": "P03_2023_jul",
+"q": "Q12",
+"t": "MCQ",
+"m": 4.0,
+"w": 5,
+"aw": [
+4
+],
+"c": "loop with flag break selection",
+"d": 3,
+"a": "B",
+"s": "Select code testing remainders with flag and break"
+},
+{
+"p": "Q1 2023 Jul",
+"pk": "P03_2023_jul",
+"q": "Q14",
+"t": "MSQ",
+"m": 4.0,
+"w": 5,
+"aw": [
+4
+],
+"c": "prime checking nested loops",
+"d": 4,
+"a": "A,B,C",
+"s": "Select correct programs printing first ten primes"
+},
+{
+"p": "Q1 2023 Oct",
+"pk": "P05_2023_oct",
+"q": "Q14",
+"t": "SA",
+"m": 3.0,
+"w": 5,
+"aw": [
+4
+],
+"c": "nested loop counting pairs",
+"d": 3,
+"a": "5000",
+"s": "Compute ratio of counters in nested loop pair counting"
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q12",
+"t": "SA",
+"m": 3.0,
+"w": 5,
+"aw": [],
+"c": "recursion output tracing",
+"d": 3,
+"a": "8",
+"s": "Trace recursive function counting repeated integer division steps."
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q14",
+"t": "SA",
+"m": 3.0,
+"w": 5,
+"aw": [
+4
+],
+"c": "nested loops prime counting tracing",
+"d": 4,
+"a": "41",
+"s": "Trace nested loops accumulating numbers with exactly two divisors."
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q17",
+"t": "MCQ",
+"m": 3.0,
+"w": 5,
+"aw": [
+4
+],
+"c": "while loop simulation tracing",
+"d": 3,
+"a": "A",
+"s": "Trace lift movement simulation and report printed result."
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q18",
+"t": "SA",
+"m": 2.0,
+"w": 5,
+"aw": [
+4
+],
+"c": "while loop simulation tracing",
+"d": 3,
+"a": "9",
+"s": "Trace lift movement simulation and report numeric output."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q4",
+"t": "MCQ",
+"m": 4.0,
+"w": 5,
+"aw": [
+3
+],
+"c": "compare code snippets correctness",
+"d": 3,
+"a": "A",
+"s": "Decide which snippet prints the given nested-loop pattern."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q12",
+"t": "SA",
+"m": 3.0,
+"w": 5,
+"aw": [],
+"c": "recursion output tracing",
+"d": 3,
+"a": "38",
+"s": "Trace recursive multiplication-by-addition function and sum results."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q13",
+"t": "SA",
+"m": 3.0,
+"w": 5,
+"aw": [
+4
+],
+"c": "list monotonic flag tracing",
+"d": 3,
+"a": "2",
+"s": "Trace flags checking list ordering and print resulting code."
+},
+{
+"p": "Q1 2024 Jul",
+"pk": "P09_2024_jul",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 5,
+"aw": [
+3
+],
+"c": "compare code snippets correctness",
+"d": 3,
+"a": "A",
+"s": "Decide which snippet prints the given pattern."
+},
+{
+"p": "Q1 2024 Jul",
+"pk": "P09_2024_jul",
+"q": "Q10",
+"t": "SA",
+"m": 3.0,
+"w": 5,
+"aw": [
+4
+],
+"c": "list accumulator loop tracing",
+"d": 2,
+"a": "22",
+"s": "Compute product of even count and odd sum from list."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q19",
+"t": "MCQ",
+"m": 1.5,
+"w": 5,
+"aw": [
+7
+],
+"c": "recursion list pop tracing",
+"d": 4,
+"a": "B",
+"s": "Trace recursive function printing countdown with list modification."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q20",
+"t": "MCQ",
+"m": 1.5,
+"w": 5,
+"aw": [
+7
+],
+"c": "recursion list pop tracing",
+"d": 4,
+"a": "D",
+"s": "Determine list contents after recursive function execution."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q21",
+"t": "MCQ",
+"m": 1.0,
+"w": 5,
+"aw": [
+7
+],
+"c": "recursion list pop tracing",
+"d": 3,
+"a": "C",
+"s": "Identify argument values that cause recursive function error."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q11",
+"t": "SA",
+"m": 3.0,
+"w": 5,
+"aw": [],
+"c": "for loop break continue tracing",
+"d": 2,
+"a": "4",
+"s": "Trace loop with continue and break accumulating result."
+},
+{
+"p": "Q1 2025 Feb",
+"pk": "P13_2025_feb",
+"q": "Q3",
+"t": "MCQ",
+"m": 3.0,
+"w": 5,
+"aw": [],
+"c": "while loop list removal tracing",
+"d": 3,
+"a": "A",
+"s": "Trace repeated shortest-city removal from list and output"
+},
+{
+"p": "Q1 2025 Feb",
+"pk": "P13_2025_feb",
+"q": "Q7",
+"t": "MSQ",
+"m": 4.0,
+"w": 5,
+"aw": [],
+"c": "for loop char comparison counting",
+"d": 3,
+"a": "A,C,D",
+"s": "Select inputs where lowercase count exceeds uppercase count"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q6",
+"t": "MCQ",
+"m": 3.0,
+"w": 5,
+"aw": [],
+"c": "nested loops pair selection",
+"d": 3,
+"a": "C",
+"s": "Trace nested loop selecting pair minimizing expression, return product"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q9",
+"t": "SA",
+"m": 3.0,
+"w": 5,
+"aw": [],
+"c": "nested loops matrix update sum",
+"d": 3,
+"a": "32",
+"s": "Compute total after row-parity based matrix updates"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q10",
+"t": "SA",
+"m": 3.0,
+"w": 5,
+"aw": [],
+"c": "nested loops iteration counting",
+"d": 3,
+"a": "10",
+"s": "Count prints in triple nested loops with dependent ranges"
+},
+{
+"p": "Q1 2025 Jul",
+"pk": "P15_2025_jul",
+"q": "Q6",
+"t": "MCQ",
+"m": 4.0,
+"w": 5,
+"aw": [],
+"c": "nested loop pattern printing",
+"d": 4,
+"a": "D",
+"s": "Decide which snippets print given border-and-diagonal pattern"
+},
+{
+"p": "Q1 2025 Jul",
+"pk": "P15_2025_jul",
+"q": "Q9",
+"t": "SA",
+"m": 3.0,
+"w": 5,
+"aw": [],
+"c": "nested loop break continue tracing",
+"d": 3,
+"a": "14",
+"s": "Compute accumulated result in nested loops with continue and break"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q13",
+"t": "SA",
+"m": 3.0,
+"w": 5,
+"aw": [],
+"c": "nested loop 2D list diagonal sum",
+"d": 3,
+"a": "55",
+"s": "Compute diagonal sum of triangular list of lists"
+},
+{
+"p": "Q1 2025 Oct",
+"pk": "P17_2025_oct",
+"q": "Q10",
+"t": "SA",
+"m": 4.0,
+"w": 5,
+"aw": [],
+"c": "nested loops output line counting",
+"d": 4,
+"a": "10",
+"s": "Count lines printed by triple nested loop with conditional"
+},
+{
+"p": "Q1 2025 Oct",
+"pk": "P17_2025_oct",
+"q": "Q11",
+"t": "SA",
+"m": 3.0,
+"w": 5,
+"aw": [],
+"c": "nested loop break continue tracing",
+"d": 3,
+"a": "6",
+"s": "Count lines printed with break and continue in nested loops"
+},
+{
+"p": "Q1 2025 Oct",
+"pk": "P17_2025_oct",
+"q": "Q14",
+"t": "SA",
+"m": 4.0,
+"w": 5,
+"aw": [],
+"c": "nested loops iteration counting",
+"d": 4,
+"a": "8",
+"s": "Count inner loop executions over tuples in sample data"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q12",
+"t": "SA",
+"m": 3.0,
+"w": 5,
+"aw": [
+4
+],
+"c": "nested loops prime counting",
+"d": 4,
+"a": "60",
+"s": "Trace while loop with inner loop counting divisors to sum primes"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q3",
+"t": "MCQ",
+"m": 3.0,
+"w": 5,
+"aw": [],
+"c": "loop break continue tracing",
+"d": 2,
+"a": "B",
+"s": "Trace string loop with continue and break building result string"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 5,
+"aw": [],
+"c": "loop break continue tracing",
+"d": 2,
+"a": "B",
+"s": "Trace string loop with continue and break building result string"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q11",
+"t": "MSQ",
+"m": 4.0,
+"w": 5,
+"aw": [
+3
+],
+"c": "function default arguments and return",
+"d": 3,
+"a": "A,D,E",
+"s": "Evaluate function with default parameter and conditional returning two values"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q12",
+"t": "MSQ",
+"m": 4.0,
+"w": 5,
+"aw": [
+3
+],
+"c": "function default arguments and return",
+"d": 3,
+"a": "A,D,E",
+"s": "Evaluate function with default parameter and conditional returning two values"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 5,
+"aw": [
+4
+],
+"c": "function composition and filtering",
+"d": 3,
+"a": "C",
+"s": "Compute result of composed functions selecting and summing values with conditions"
+},
+{
+"p": "Q1 2026 Jul",
+"pk": "P21_2026_jul",
+"q": "Q5",
+"t": "MCQ",
+"m": 4.0,
+"w": 5,
+"aw": [],
+"c": "loop break continue tracing",
+"d": 3,
+"a": "A",
+"s": "Trace string loop skipping vowels and breaking at letter"
+},
+{
+"p": "Q1 2026 Jul",
+"pk": "P21_2026_jul",
+"q": "Q11",
+"t": "SA",
+"m": 3.0,
+"w": 5,
+"aw": [
+4
+],
+"c": "nested loops break tracing",
+"d": 3,
+"a": "7",
+"s": "Count iterations of nested loops with break condition"
+},
+{
+"p": "Q1 2023 Feb",
+"pk": "P01_2023_feb",
+"q": "Q4",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "list building loop tracing",
+"d": 3,
+"a": "B",
+"s": "Trace loop appending values to list based on list length"
+},
+{
+"p": "Q1 2023 Feb",
+"pk": "P01_2023_feb",
+"q": "Q5",
+"t": "MSQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+3
+],
+"c": "string count with nested conditions",
+"d": 3,
+"a": "A,B,C",
+"s": "Find inputs where bracket counts match in nested ifs"
+},
+{
+"p": "Q1 2023 Feb",
+"pk": "P01_2023_feb",
+"q": "Q7",
+"t": "MSQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "string index loop flag",
+"d": 3,
+"a": "B,C",
+"s": "Infer word properties when index-based vowel check prints True"
+},
+{
+"p": "Q1 2023 Feb",
+"pk": "P01_2023_feb",
+"q": "Q8",
+"t": "MSQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "list filter loop implementation",
+"d": 2,
+"a": "A,D",
+"s": "Choose correct code copying even numbers from list in order"
+},
+{
+"p": "Q1 2023 Feb",
+"pk": "P01_2023_feb",
+"q": "Q9",
+"t": "MSQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "list loop with flag and break",
+"d": 4,
+"a": "A,D",
+"s": "Deduce meaning of element found when product condition holds"
+},
+{
+"p": "Q1 2023 Feb",
+"pk": "P01_2023_feb",
+"q": "Q10",
+"t": "MSQ",
+"m": 5.0,
+"w": 6,
+"aw": [],
+"c": "list index swap",
+"d": 3,
+"a": "B,C,D",
+"s": "Select snippets that correctly swap first and last list elements"
+},
+{
+"p": "Q1 2023 Feb",
+"pk": "P01_2023_feb",
+"q": "Q11",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "nested list matrix traversal tracing",
+"d": 5,
+"a": "-1",
+"s": "Trace nested loops with break over character matrix"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "nested loop string match break",
+"d": 3,
+"a": "C",
+"s": "Trace nested loops collecting matching characters with break"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q6",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "2D list nested loop output",
+"d": 3,
+"a": "D",
+"s": "Trace matrix subtraction printed row by row"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q9",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "list selection sort tracing",
+"d": 4,
+"a": "A",
+"s": "Trace function repeatedly removing largest element from list"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q11",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "2D list initialization equivalence",
+"d": 3,
+"a": "A",
+"s": "Pick code equivalent to nested comprehension building matrix"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q12",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "list scan implementation selection",
+"d": 4,
+"a": "A",
+"s": "Choose function checking seating plan sandwiched condition"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q13",
+"t": "MCQ",
+"m": 5.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "digit power sum equivalence",
+"d": 4,
+"a": "B",
+"s": "Select code equivalent to digit power sum check"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q14",
+"t": "MSQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "set creation syntax",
+"d": 1,
+"a": "A,C,D",
+"s": "Identify which snippets create a set"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q15",
+"t": "MSQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+2
+],
+"c": "string comparison input",
+"d": 2,
+"a": "A,C,E",
+"s": "Choose code printing order of two input strings"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q16",
+"t": "MSQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+8
+],
+"c": "list dedupe function implementation",
+"d": 3,
+"a": "A,C",
+"s": "Select correct function removing duplicates keeping first occurrence"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q17",
+"t": "MSQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+8
+],
+"c": "dict building function",
+"d": 2,
+"a": "A,B",
+"s": "Select functions mapping words to their lengths in dictionary"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q19",
+"t": "MSQ",
+"m": 5.0,
+"w": 6,
+"aw": [
+8
+],
+"c": "dict frequency reasoning",
+"d": 4,
+"a": "A,C,D",
+"s": "Deduce word properties from frequency dictionary function output"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q21",
+"t": "MSQ",
+"m": 5.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "matrix row sums implementation",
+"d": 4,
+"a": "C,E",
+"s": "Select correct while-loop code computing row sums of matrix"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q23",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "list set accumulation while loop",
+"d": 3,
+"a": "225",
+"s": "Trace while loop building set and summing values"
+},
+{
+"p": "Q1 2023 Jul",
+"pk": "P03_2023_jul",
+"q": "Q4",
+"t": "MCQ",
+"m": 2.0,
+"w": 6,
+"aw": [
+1
+],
+"c": "string slicing length",
+"d": 1,
+"a": "A",
+"s": "Compute length of concatenated sliced strings"
+},
+{
+"p": "Q1 2023 Jul",
+"pk": "P03_2023_jul",
+"q": "Q9",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "string index shift selection",
+"d": 4,
+"a": "D",
+"s": "Choose code shifting letters by two with wraparound"
+},
+{
+"p": "Q1 2023 Jul",
+"pk": "P03_2023_jul",
+"q": "Q13",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "list append recurrence tracing",
+"d": 3,
+"a": "B",
+"s": "Trace list built from sum of last two elements"
+},
+{
+"p": "Q1 2023 Jul",
+"pk": "P03_2023_jul",
+"q": "Q15",
+"t": "MSQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "matrix property nested loop",
+"d": 3,
+"a": "A,D",
+"s": "Find matrices passing identity-matrix check code"
+},
+{
+"p": "Q1 2023 Jul",
+"pk": "P03_2023_jul",
+"q": "Q16",
+"t": "MSQ",
+"m": 5.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "string split reverse words",
+"d": 3,
+"a": "A,D",
+"s": "Select code printing sentence words in reverse order"
+},
+{
+"p": "Q1 2023 Jul",
+"pk": "P03_2023_jul",
+"q": "Q17",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "list mutation while loop tracing",
+"d": 5,
+"a": "25",
+"s": "Determine output after loop removing and appending list items"
+},
+{
+"p": "ET 2023 Sep",
+"pk": "P04_2023_sep",
+"q": "Q5",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "nested loop string match break",
+"d": 3,
+"a": "C",
+"s": "Trace nested loops collecting matching characters with break"
+},
+{
+"p": "ET 2023 Sep",
+"pk": "P04_2023_sep",
+"q": "Q9",
+"t": "MSQ",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "tuple unpacking errors",
+"d": 2,
+"a": "A,B",
+"s": "Select snippets running without error using tuple unpacking"
+},
+{
+"p": "ET 2023 Sep",
+"pk": "P04_2023_sep",
+"q": "Q10",
+"t": "MSQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+8
+],
+"c": "dict frequency reasoning",
+"d": 4,
+"a": "A,C,D",
+"s": "Deduce word properties from frequency dictionary function output"
+},
+{
+"p": "ET 2023 Sep",
+"pk": "P04_2023_sep",
+"q": "Q12",
+"t": "SA",
+"m": 2.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "list set accumulation while loop",
+"d": 3,
+"a": "25",
+"s": "Find set size after while loop over list"
+},
+{
+"p": "Q1 2023 Oct",
+"pk": "P05_2023_oct",
+"q": "Q3",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+4,
+5
+],
+"c": "list selection sort tracing",
+"d": 3,
+"a": "A",
+"s": "Trace loop moving shortest word from list into output"
+},
+{
+"p": "Q1 2023 Oct",
+"pk": "P05_2023_oct",
+"q": "Q4",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "list index filter conditions",
+"d": 3,
+"a": "C",
+"s": "Interpret what length of filtered list from index conditions means"
+},
+{
+"p": "Q1 2023 Oct",
+"pk": "P05_2023_oct",
+"q": "Q5",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+1
+],
+"c": "expression evaluation with strings",
+"d": 3,
+"a": "D",
+"s": "Find which print statement gives different output"
+},
+{
+"p": "Q1 2023 Oct",
+"pk": "P05_2023_oct",
+"q": "Q6",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "2D list nested loop output",
+"d": 3,
+"a": "A",
+"s": "Trace nested loops comparing two matrices into result matrix"
+},
+{
+"p": "Q1 2023 Oct",
+"pk": "P05_2023_oct",
+"q": "Q7",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "string character counting loop",
+"d": 2,
+"a": "B",
+"s": "Interpret what vowel and consonant counter computes"
+},
+{
+"p": "Q1 2023 Oct",
+"pk": "P05_2023_oct",
+"q": "Q10",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "string index loop count",
+"d": 2,
+"a": "3",
+"s": "Trace counting vowels at even indices in word"
+},
+{
+"p": "Q1 2023 Oct",
+"pk": "P05_2023_oct",
+"q": "Q11",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "2D list nested loop output",
+"d": 2,
+"a": "288",
+"s": "Trace product accumulated over matrix column entries"
+},
+{
+"p": "Q1 2023 Oct",
+"pk": "P05_2023_oct",
+"q": "Q12",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "negative index while loop",
+"d": 3,
+"a": "54321",
+"s": "Trace while loop reading list with negative indices"
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q3",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+8
+],
+"c": "dict frequency reasoning",
+"d": 4,
+"a": "A",
+"s": "Trace character frequency dict and find most frequent character"
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "list comprehension sum",
+"d": 3,
+"a": "B",
+"s": "Determine sum expression produced by comprehension filter"
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q5",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "mutability method errors",
+"d": 2,
+"a": "D",
+"s": "Identify which snippets error by using wrong method on type"
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q8",
+"t": "MSQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "list of tuples filtering",
+"d": 2,
+"a": "A,B",
+"s": "Select snippets building list of names meeting age condition"
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q11",
+"t": "MSQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "string loop character filtering",
+"d": 3,
+"a": "A,B",
+"s": "Find inputs making the character filter output an empty string."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q3",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "compare code snippets correctness",
+"d": 3,
+"a": "C",
+"s": "Decide which snippet correctly counts vowels in a word."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q7",
+"t": "MSQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "string membership loop checking",
+"d": 3,
+"a": "A,B",
+"s": "Select inputs for which the pangram check prints True."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q9",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "string reverse while loop",
+"d": 2,
+"a": "49721",
+"s": "Trace loop building reversed digit string, print integer."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q10",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [
+2
+],
+"c": "substring membership conditionals tracing",
+"d": 3,
+"a": "2301",
+"s": "Compute level counter from chained substring checks on inputs."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q11",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "nested loop digit power tracing",
+"d": 4,
+"a": "3",
+"s": "Count numbers equal to sum of digits raised to length."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q12",
+"t": "SA",
+"m": 1.0,
+"w": 6,
+"aw": [],
+"c": "string slicing inference",
+"d": 2,
+"a": "5",
+"s": "Find start index of slice yielding given substring."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q13",
+"t": "SA",
+"m": 1.0,
+"w": 6,
+"aw": [],
+"c": "string slicing inference",
+"d": 2,
+"a": "11",
+"s": "Find end index of slice yielding given substring."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q16",
+"t": "SA",
+"m": 2.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "string loop with break tracing",
+"d": 3,
+"a": "8",
+"s": "Trace loop counter on numeric string with break; first line."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q17",
+"t": "MCQ",
+"m": 2.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "string loop with break tracing",
+"d": 3,
+"a": "A",
+"s": "Trace truncation loop on numeric string; second line float."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q16",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "string parsing while loop tracing",
+"d": 4,
+"a": "9",
+"s": "Trace comma-split parsing with dictionary lookup and break."
+},
+{
+"p": "Q1 2024 Jul",
+"pk": "P09_2024_jul",
+"q": "Q3",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "compare code snippets correctness",
+"d": 3,
+"a": "C",
+"s": "Decide which snippet correctly counts punctuation marks in a word."
+},
+{
+"p": "Q1 2024 Jul",
+"pk": "P09_2024_jul",
+"q": "Q7",
+"t": "MSQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "string membership loop checking",
+"d": 3,
+"a": "C,D",
+"s": "Select inputs for which vowel-presence check prints True."
+},
+{
+"p": "Q1 2024 Jul",
+"pk": "P09_2024_jul",
+"q": "Q8",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "string slicing and concatenation length",
+"d": 2,
+"a": "14",
+"s": "Compute length of concatenated string with slice."
+},
+{
+"p": "Q1 2024 Jul",
+"pk": "P09_2024_jul",
+"q": "Q16",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "string slicing inference",
+"d": 2,
+"a": "5",
+"s": "Find start index of slice yielding given substring."
+},
+{
+"p": "Q1 2024 Jul",
+"pk": "P09_2024_jul",
+"q": "Q17",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "string slicing inference",
+"d": 3,
+"a": "-5",
+"s": "Find negative end index of slice yielding given substring."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "nested loop break continue tracing",
+"d": 4,
+"a": "A",
+"s": "Trace nested loops with break matching characters between strings."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q10",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "string parsing while loop tracing",
+"d": 3,
+"a": "4517",
+"s": "Extract integer between braces using while loop and flag."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q3",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "string slicing with step",
+"d": 2,
+"a": "C",
+"s": "Evaluate string slices with step and concatenation."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "string membership loop checking",
+"d": 3,
+"a": "D",
+"s": "Determine when set-containment check prints True."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q5",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "compare code snippets correctness",
+"d": 3,
+"a": "D",
+"s": "Choose snippet correctly counting vowels per word of sentence."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q8",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "string split loop tracing",
+"d": 2,
+"a": "32",
+"s": "Compute sum of clamped word lengths for input sentence."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q10",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "string join and strip tracing",
+"d": 3,
+"a": "22",
+"s": "Compute length of joined string after unused strip."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q16",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "string while loop escape tracing",
+"d": 4,
+"a": "B",
+"s": "Trace string-scanning loop stopping at newline marker; first line."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q17",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "string while loop escape tracing",
+"d": 4,
+"a": "11",
+"s": "Trace string-scanning loop stopping at newline marker; length line."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q19",
+"t": "SA",
+"m": 2.0,
+"w": 6,
+"aw": [],
+"c": "for loop list max tracking",
+"d": 3,
+"a": "5",
+"s": "Trace loop tracking longest animal name; give length of final list"
+},
+{
+"p": "ET 2024 Dec",
+"pk": "P12_2024_dec",
+"q": "Q6",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "nested loop string word counting",
+"d": 3,
+"a": "B",
+"s": "Find sentence with most even-length words using nested loops"
+},
+{
+"p": "ET 2024 Dec",
+"pk": "P12_2024_dec",
+"q": "Q9",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "string slicing with step",
+"d": 3,
+"a": "8",
+"s": "Compute length of concatenated result from stepped string slice"
+},
+{
+"p": "ET 2024 Dec",
+"pk": "P12_2024_dec",
+"q": "Q12",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "while loop list indexing and slicing",
+"d": 4,
+"a": "5",
+"s": "Evaluate last element of accumulated list built with slices"
+},
+{
+"p": "ET 2024 Dec",
+"pk": "P12_2024_dec",
+"q": "Q14",
+"t": "MSQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "list comprehension with condition",
+"d": 2,
+"a": "A,B,E",
+"s": "Select snippets producing list of squares of even numbers"
+},
+{
+"p": "ET 2024 Dec",
+"pk": "P12_2024_dec",
+"q": "Q15",
+"t": "MSQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "tuple unpacking errors",
+"d": 2,
+"a": "A,B",
+"s": "Select tuple unpacking statements that run without error"
+},
+{
+"p": "ET 2024 Dec",
+"pk": "P12_2024_dec",
+"q": "Q16",
+"t": "MSQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "string indexing in loop function",
+"d": 4,
+"a": "A,B",
+"s": "Deduce properties of string from function output of vowel check"
+},
+{
+"p": "Q1 2025 Feb",
+"pk": "P13_2025_feb",
+"q": "Q10",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "for loop list odd even accumulation",
+"d": 2,
+"a": "18",
+"s": "Compute product of odd count and sum of even numbers"
+},
+{
+"p": "Q1 2025 Feb",
+"pk": "P13_2025_feb",
+"q": "Q14",
+"t": "SA",
+"m": 2.0,
+"w": 6,
+"aw": [],
+"c": "string slicing positive negative indices",
+"d": 3,
+"a": "4",
+"s": "Find first slice index so slice yields given substring"
+},
+{
+"p": "Q1 2025 Feb",
+"pk": "P13_2025_feb",
+"q": "Q15",
+"t": "SA",
+"m": 2.0,
+"w": 6,
+"aw": [],
+"c": "string slicing positive negative indices",
+"d": 3,
+"a": "-12",
+"s": "Find negative second slice index so slice yields given substring"
+},
+{
+"p": "Q1 2025 Feb",
+"pk": "P13_2025_feb",
+"q": "Q16",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "list aliasing and mutation",
+"d": 3,
+"a": "A",
+"s": "Trace first printed list after item assignment on list"
+},
+{
+"p": "Q1 2025 Feb",
+"pk": "P13_2025_feb",
+"q": "Q17",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "list aliasing and mutation",
+"d": 4,
+"a": "D",
+"s": "Trace second printed list after aliased assignments on list"
+},
+{
+"p": "Q1 2025 Feb",
+"pk": "P13_2025_feb",
+"q": "Q18",
+"t": "MCQ",
+"m": 1.0,
+"w": 6,
+"aw": [],
+"c": "dict items loop with break",
+"d": 3,
+"a": "A",
+"s": "Output of sorted dict loop when break replaces pass"
+},
+{
+"p": "Q1 2025 Feb",
+"pk": "P13_2025_feb",
+"q": "Q19",
+"t": "MCQ",
+"m": 1.0,
+"w": 6,
+"aw": [],
+"c": "dict items loop with continue",
+"d": 3,
+"a": "B",
+"s": "Output of sorted dict loop when continue replaces pass"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q12",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "while loop list slice concatenation",
+"d": 3,
+"a": "20",
+"s": "Compute length of list built from slices in while loop"
+},
+{
+"p": "Q1 2025 Jul",
+"pk": "P15_2025_jul",
+"q": "Q3",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "string strip methods",
+"d": 3,
+"a": "B",
+"s": "Determine output of strip, lstrip, rstrip with given characters"
+},
+{
+"p": "Q1 2025 Jul",
+"pk": "P15_2025_jul",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "string iteration vowel counting",
+"d": 3,
+"a": "C",
+"s": "Decide which snippets correctly count vowels in sentence"
+},
+{
+"p": "Q1 2025 Jul",
+"pk": "P15_2025_jul",
+"q": "Q5",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "string replace and reverse slicing",
+"d": 3,
+"a": "A",
+"s": "Trace list strings modified by replace and reversed slicing"
+},
+{
+"p": "Q1 2025 Jul",
+"pk": "P15_2025_jul",
+"q": "Q7",
+"t": "MSQ",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "list sort and negation reasoning",
+"d": 4,
+"a": "B,C,D",
+"s": "Reason about properties of lists built by negating and sorting"
+},
+{
+"p": "Q1 2025 Jul",
+"pk": "P15_2025_jul",
+"q": "Q10",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "nested list indexing and len",
+"d": 2,
+"a": "11",
+"s": "Sum lengths of elements from nested list indexing"
+},
+{
+"p": "Q1 2025 Jul",
+"pk": "P15_2025_jul",
+"q": "Q11",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "for loop list elif accumulation",
+"d": 3,
+"a": "18",
+"s": "Accumulate result through if-elif chain over list values"
+},
+{
+"p": "Q1 2025 Jul",
+"pk": "P15_2025_jul",
+"q": "Q12",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "for loop string length conditions",
+"d": 3,
+"a": "6",
+"s": "Compute combined count from list and counter over names"
+},
+{
+"p": "Q1 2025 Jul",
+"pk": "P15_2025_jul",
+"q": "Q13",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "list type check transform function",
+"d": 3,
+"a": "C",
+"s": "Find output of function filtering list by type and parity"
+},
+{
+"p": "Q1 2025 Jul",
+"pk": "P15_2025_jul",
+"q": "Q14",
+"t": "MSQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "list type check transform function",
+"d": 3,
+"a": "A,B",
+"s": "Select modifications making function output include given element"
+},
+{
+"p": "Q1 2025 Jul",
+"pk": "P15_2025_jul",
+"q": "Q15",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "while loop nested list traversal",
+"d": 3,
+"a": "B",
+"s": "Find output of function doubling odd elements in nested list"
+},
+{
+"p": "Q1 2025 Jul",
+"pk": "P15_2025_jul",
+"q": "Q16",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "while loop nested list traversal",
+"d": 3,
+"a": "A",
+"s": "Find output after changing odd condition to even condition"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q5",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "tuple concatenation and slicing",
+"d": 3,
+"a": "C",
+"s": "Trace tuple concatenation and slices to find final tuple"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q6",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "list comprehension nested matrix",
+"d": 3,
+"a": "D",
+"s": "Choose snippet generating given column-major number grid"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q9",
+"t": "MSQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "tuple operations and immutability",
+"d": 3,
+"a": "B,C,D",
+"s": "Select true statements about tuple outputs and immutability"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q12",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "list slice assignment sum",
+"d": 3,
+"a": "199",
+"s": "Compute sum after slice assignment on list"
+},
+{
+"p": "Q1 2025 Oct",
+"pk": "P17_2025_oct",
+"q": "Q3",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "string reverse and replace",
+"d": 2,
+"a": "B",
+"s": "Determine output of reversed string with character replaced"
+},
+{
+"p": "Q1 2025 Oct",
+"pk": "P17_2025_oct",
+"q": "Q6",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "nested loop versus while sum conditions",
+"d": 4,
+"a": "C",
+"s": "Select conditions summing even numbers above threshold in nested loops"
+},
+{
+"p": "Q1 2025 Oct",
+"pk": "P17_2025_oct",
+"q": "Q7",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "string method chaining result type",
+"d": 3,
+"a": "E",
+"s": "Identify type of join, sorted and set string expression"
+},
+{
+"p": "Q1 2025 Oct",
+"pk": "P17_2025_oct",
+"q": "Q8",
+"t": "MSQ",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "tuple list mutability validity",
+"d": 4,
+"a": "A,E",
+"s": "Select valid statements modifying nested tuple and list"
+},
+{
+"p": "Q1 2025 Oct",
+"pk": "P17_2025_oct",
+"q": "Q13",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "tuple type check loop output",
+"d": 4,
+"a": "C",
+"s": "Find output list from function processing tuples and integers"
+},
+{
+"p": "Q1 2025 Oct",
+"pk": "P17_2025_oct",
+"q": "Q15",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "nested list transformation tracing",
+"d": 3,
+"a": "B",
+"s": "Trace function transforming nested list elements by sign and parity, then filtering"
+},
+{
+"p": "Q1 2025 Oct",
+"pk": "P17_2025_oct",
+"q": "Q16",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "nested list transformation tracing",
+"d": 3,
+"a": "B",
+"s": "Trace function transforming nested list elements by sign and parity, then filtering"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q3",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "nested loops string matching",
+"d": 3,
+"a": "A",
+"s": "Trace nested loops with break finding common characters of two strings"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q5",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "list comprehension with condition",
+"d": 2,
+"a": "B",
+"s": "Compute what sum of list comprehension of multiples of 3 equals"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q13",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "while loop list slicing accumulation",
+"d": 3,
+"a": "54",
+"s": "Compute final sum after repeated list slicing concatenation inside while loop"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q15",
+"t": "MCQ",
+"m": 2.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "string traversal with while loop",
+"d": 2,
+"a": "A",
+"s": "Simulate lift button presses over string with floor limits"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q16",
+"t": "SA",
+"m": 2.0,
+"w": 6,
+"aw": [
+4
+],
+"c": "string traversal with while loop",
+"d": 2,
+"a": "6",
+"s": "Simulate lift button presses over string with floor limits"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q17",
+"t": "MCQ",
+"m": 2.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "matrix diagonal swap tracing",
+"d": 3,
+"a": "A",
+"s": "Trace in-place swap of diagonal elements in a 3x3 matrix"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q18",
+"t": "SA",
+"m": 2.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "matrix diagonal swap tracing",
+"d": 3,
+"a": "840",
+"s": "Trace in-place swap of diagonal elements in a 3x3 matrix"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q7",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "list copy and sort aliasing",
+"d": 3,
+"a": "B",
+"s": "Show lists after copy, sort and element assignment"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q8",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "list copy and sort aliasing",
+"d": 3,
+"a": "B",
+"s": "Show lists after copy, sort and element assignment"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q9",
+"t": "MSQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+3
+],
+"c": "string loop elif chain counting",
+"d": 3,
+"a": "A,B,D",
+"s": "Reason about counter increments per letter through if-elif chain over string"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q10",
+"t": "MSQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+3
+],
+"c": "string loop elif chain counting",
+"d": 3,
+"a": "A,B,D",
+"s": "Reason about counter increments per letter through if-elif chain over string"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q13",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "nested list indexing and strings",
+"d": 3,
+"a": "21",
+"s": "Evaluate expression mixing lengths and digit sum of nested list items"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q14",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "nested list indexing and strings",
+"d": 3,
+"a": "21",
+"s": "Evaluate expression mixing lengths and digit sum of nested list items"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q15",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [
+3
+],
+"c": "for loop list index conditionals",
+"d": 3,
+"a": "10",
+"s": "Trace loop over word list counting short words and scored others"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q16",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [
+3
+],
+"c": "for loop list index conditionals",
+"d": 3,
+"a": "10",
+"s": "Trace loop over word list counting short words and scored others"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q19",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "list comprehension with condition",
+"d": 2,
+"a": "30",
+"s": "Sum list built by conditional expression comprehension"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q20",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "list comprehension with condition",
+"d": 2,
+"a": "30",
+"s": "Sum list built by conditional expression comprehension"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q25",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "string slicing and comparison",
+"d": 3,
+"a": "B",
+"s": "Slice a string, compare substrings lexicographically and identify results"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q26",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "string slicing and comparison",
+"d": 3,
+"a": "B",
+"s": "Slice a string, compare substrings lexicographically and identify results"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q27",
+"t": "MSQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "string slicing and comparison",
+"d": 3,
+"a": "A,D",
+"s": "Slice a string, compare substrings lexicographically and identify results"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q28",
+"t": "MSQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "string slicing and comparison",
+"d": 3,
+"a": "A,D",
+"s": "Slice a string, compare substrings lexicographically and identify results"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q2",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "nested loops string lengths",
+"d": 3,
+"a": "A",
+"s": "Trace nested loops with break comparing word lengths"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q13",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "while loop list slicing accumulation",
+"d": 3,
+"a": "30",
+"s": "Compute sum after repeatedly extending list with prefix slices"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q15",
+"t": "MCQ",
+"m": 2.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "string traversal with enumerate",
+"d": 2,
+"a": "B",
+"s": "Trace move string updating floor, counting moves, stopping at target"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q16",
+"t": "MCQ",
+"m": 2.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "string traversal with enumerate",
+"d": 2,
+"a": "C",
+"s": "Trace move string updating floor, counting moves, stopping at target"
+},
+{
+"p": "Q1 2026 Jul",
+"pk": "P21_2026_jul",
+"q": "Q3",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "list aliasing and copy",
+"d": 3,
+"a": "A",
+"s": "Trace list modifications through alias and slice copy"
+},
+{
+"p": "Q1 2026 Jul",
+"pk": "P21_2026_jul",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "list sort vs sorted",
+"d": 2,
+"a": "C",
+"s": "Identify true statement about sorted, sort and original list"
+},
+{
+"p": "Q1 2026 Jul",
+"pk": "P21_2026_jul",
+"q": "Q6",
+"t": "MSQ",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "string methods and slicing",
+"d": 3,
+"a": "A,B",
+"s": "Select expressions that evaluate to given string using methods and slices"
+},
+{
+"p": "Q1 2026 Jul",
+"pk": "P21_2026_jul",
+"q": "Q8",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "list comprehension with condition",
+"d": 2,
+"a": "28",
+"s": "Sum list built by conditional expression comprehension"
+},
+{
+"p": "Q1 2026 Jul",
+"pk": "P21_2026_jul",
+"q": "Q9",
+"t": "SA",
+"m": 4.0,
+"w": 6,
+"aw": [],
+"c": "string methods count split",
+"d": 2,
+"a": "0",
+"s": "Evaluate expression using count, split and len on strings"
+},
+{
+"p": "Q1 2026 Jul",
+"pk": "P21_2026_jul",
+"q": "Q12",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+3
+],
+"c": "list traversal with isinstance",
+"d": 3,
+"a": "A",
+"s": "Trace function transforming items by type using enumerate and parity"
+},
+{
+"p": "Q1 2026 Jul",
+"pk": "P21_2026_jul",
+"q": "Q13",
+"t": "MSQ",
+"m": 3.0,
+"w": 6,
+"aw": [
+3
+],
+"c": "list traversal with isinstance",
+"d": 3,
+"a": "A,C",
+"s": "Trace function transforming items by type using enumerate and parity"
+},
+{
+"p": "Q1 2026 Jul",
+"pk": "P21_2026_jul",
+"q": "Q14",
+"t": "MCQ",
+"m": 4.0,
+"w": 6,
+"aw": [
+3
+],
+"c": "for loop list index conditionals",
+"d": 2,
+"a": "D",
+"s": "Trace function scoring words by length and letter presence"
+},
+{
+"p": "Q1 2026 Jul",
+"pk": "P21_2026_jul",
+"q": "Q15",
+"t": "SA",
+"m": 3.0,
+"w": 6,
+"aw": [
+3
+],
+"c": "for loop list index conditionals",
+"d": 2,
+"a": "5",
+"s": "Trace function scoring words by length and letter presence"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q2",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "list comprehension variable scope",
+"d": 3,
+"a": "B",
+"s": "Determine value of outer variable after comprehension reuses its name"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 6,
+"aw": [],
+"c": "string slicing negative step",
+"d": 3,
+"a": "C",
+"s": "Evaluate string slice with zero start and negative step"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q17",
+"t": "SA",
+"m": 2.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "matrix transpose tracing",
+"d": 3,
+"a": "2",
+"s": "Trace in-place transpose of 3x3 matrix and diagonal product"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q18",
+"t": "SA",
+"m": 2.0,
+"w": 6,
+"aw": [
+5
+],
+"c": "matrix transpose tracing",
+"d": 3,
+"a": "90",
+"s": "Trace in-place transpose of 3x3 matrix and diagonal product"
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q19",
+"t": "MCQ",
+"m": 2.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "nested list transpose tracing",
+"d": 3,
+"a": "A",
+"s": "Trace transpose function and print the first output line."
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q20",
+"t": "MCQ",
+"m": 1.5,
+"w": 7,
+"aw": [
+5
+],
+"c": "nested list transpose tracing",
+"d": 3,
+"a": "B",
+"s": "Trace transpose then reversed result, second output line."
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q21",
+"t": "MCQ",
+"m": 1.5,
+"w": 7,
+"aw": [
+5
+],
+"c": "nested list transpose tracing",
+"d": 3,
+"a": "C",
+"s": "Trace transpose then reversed result, third output line."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q6",
+"t": "MSQ",
+"m": 4.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "matrix condition checking nested loops",
+"d": 4,
+"a": "A,B",
+"s": "Select matrices for which the lower-triangle check prints True."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q14",
+"t": "MCQ",
+"m": 2.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "frequency list counting tracing",
+"d": 3,
+"a": "D",
+"s": "Trace frequency counting list built from input list, first line."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q15",
+"t": "SA",
+"m": 2.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "frequency list counting tracing",
+"d": 3,
+"a": "4",
+"s": "Trace frequency list then find most frequent element, second line."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q18",
+"t": "MCQ",
+"m": 2.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "matrix diagonal sums tracing",
+"d": 3,
+"a": "A",
+"s": "Trace diagonal and column sums of matrix; first line."
+},
+{
+"p": "Q1 2024 Feb",
+"pk": "P07_2024_feb",
+"q": "Q19",
+"t": "MCQ",
+"m": 2.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "matrix diagonal sums tracing",
+"d": 3,
+"a": "B",
+"s": "Trace diagonal and column sums of matrix; second line."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q3",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "recursion list output tracing",
+"d": 4,
+"a": "A",
+"s": "Trace recursive function removing duplicates from list."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q5",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+4
+],
+"c": "list comprehension conditional expression",
+"d": 2,
+"a": "A",
+"s": "Evaluate list comprehension with conditional expression over a range."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q10",
+"t": "MSQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "matrix condition checking nested loops",
+"d": 4,
+"a": "A,B",
+"s": "Select matrices for which scalar-diagonal check returns True."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q11",
+"t": "MSQ",
+"m": 4.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "column sums matrix implementations",
+"d": 3,
+"a": "A,B",
+"s": "Select correct implementations computing column sums of a matrix."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q14",
+"t": "SA",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "nested list helper functions tracing",
+"d": 4,
+"a": "6",
+"s": "Count orthogonal same-length vector pairs in collection."
+},
+{
+"p": "Q1 2024 Jul",
+"pk": "P09_2024_jul",
+"q": "Q12",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "max length strings list tracing",
+"d": 3,
+"a": "C",
+"s": "Trace longest-string tracking loop; first output line."
+},
+{
+"p": "Q1 2024 Jul",
+"pk": "P09_2024_jul",
+"q": "Q13",
+"t": "SA",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "max length strings list tracing",
+"d": 3,
+"a": "2",
+"s": "Trace longest-string tracking loop; length of list."
+},
+{
+"p": "Q1 2024 Jul",
+"pk": "P09_2024_jul",
+"q": "Q14",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [],
+"c": "list aliasing mutation",
+"d": 2,
+"a": "A",
+"s": "Determine printed list after modifying alias."
+},
+{
+"p": "Q1 2024 Jul",
+"pk": "P09_2024_jul",
+"q": "Q15",
+"t": "MSQ",
+"m": 3.0,
+"w": 7,
+"aw": [],
+"c": "list aliasing mutation",
+"d": 2,
+"a": "A,C",
+"s": "Pick correct statements about mutability and aliasing."
+},
+{
+"p": "Q1 2024 Jul",
+"pk": "P09_2024_jul",
+"q": "Q18",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "matrix diagonal sums tracing",
+"d": 3,
+"a": "B",
+"s": "Trace nested loop diagonal sum and product; first line."
+},
+{
+"p": "Q1 2024 Jul",
+"pk": "P09_2024_jul",
+"q": "Q19",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "matrix diagonal sums tracing",
+"d": 3,
+"a": "B",
+"s": "Trace nested loop diagonal sum and product; second line."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q6",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "nested list build tracing",
+"d": 4,
+"a": "D",
+"s": "Determine output of function building list of sublists."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q7",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "nested list transpose tracing",
+"d": 3,
+"a": "A",
+"s": "Determine output of matrix transpose function."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q12",
+"t": "SA",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "list sort pop tracing",
+"d": 2,
+"a": "81",
+"s": "Trace filtered squares list after sort and pop."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q7",
+"t": "MSQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "nested list build tracing",
+"d": 4,
+"a": "A,C",
+"s": "Select snippets that produce given nested list output."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q12",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "list fibonacci append tracing",
+"d": 4,
+"a": "A",
+"s": "Trace list growth with append and squares; first line."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q13",
+"t": "SA",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "list fibonacci append tracing",
+"d": 4,
+"a": "14",
+"s": "Trace list growth with append and squares; a numeric output."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q14",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "list index arithmetic tracing",
+"d": 3,
+"a": "B",
+"s": "Trace list built using negative indexing; first line."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q15",
+"t": "SA",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "list index arithmetic tracing",
+"d": 3,
+"a": "74",
+"s": "Trace list built using negative indexing; sum line."
+},
+{
+"p": "Q1 2024 Oct",
+"pk": "P11_2024_oct",
+"q": "Q18",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+5
+],
+"c": "max length strings list tracing",
+"d": 3,
+"a": "C",
+"s": "Trace longest-word tracking loop; first output line."
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q7",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [],
+"c": "set operations in while loop",
+"d": 4,
+"a": "B",
+"s": "Trace set difference and union updates to find containing set"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q16",
+"t": "MSQ",
+"m": 3.0,
+"w": 7,
+"aw": [],
+"c": "dict comprehension and counting",
+"d": 3,
+"a": "A,D",
+"s": "Judge correctness of dictionary frequency snippets"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q19",
+"t": "MCQ",
+"m": 1.5,
+"w": 7,
+"aw": [],
+"c": "set length and function return",
+"d": 2,
+"a": "C",
+"s": "Determine first printed line from function using set length"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q20",
+"t": "MSQ",
+"m": 1.5,
+"w": 7,
+"aw": [],
+"c": "set length and function return",
+"d": 2,
+"a": "A,B",
+"s": "Select arguments for which function returns True"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q21",
+"t": "MSQ",
+"m": 1.0,
+"w": 7,
+"aw": [],
+"c": "set length and function return",
+"d": 2,
+"a": "A,B,D",
+"s": "Select arguments for which function returns False"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [],
+"c": "dict update function tracing",
+"d": 3,
+"a": "B",
+"s": "Compute sum of values returned from repeated dict update calls"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q7",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [],
+"c": "nested dict update function",
+"d": 4,
+"a": "A",
+"s": "Trace function merging nested dictionary updates and output"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q18",
+"t": "MCQ",
+"m": 2.0,
+"w": 7,
+"aw": [],
+"c": "set add and nested function",
+"d": 3,
+"a": "A",
+"s": "Identify printed list of numbers in category set"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q19",
+"t": "SA",
+"m": 2.0,
+"w": 7,
+"aw": [],
+"c": "set add and nested function",
+"d": 3,
+"a": "9",
+"s": "Compute size of category set built from list"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q20",
+"t": "MSQ",
+"m": 2.0,
+"w": 7,
+"aw": [],
+"c": "set operations on categories",
+"d": 3,
+"a": "A,B,D",
+"s": "Select true statements about category sets from code"
+},
+{
+"p": "Q1 2025 Oct",
+"pk": "P17_2025_oct",
+"q": "Q12",
+"t": "SA",
+"m": 3.0,
+"w": 7,
+"aw": [],
+"c": "set operations union difference",
+"d": 2,
+"a": "1",
+"s": "Compute size of set expression with union difference intersection"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q6",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [],
+"c": "tuple set list mutability",
+"d": 2,
+"a": "D",
+"s": "Identify which snippets raise errors on tuple, set and list operations"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q7",
+"t": "MSQ",
+"m": 3.0,
+"w": 7,
+"aw": [],
+"c": "list of tuples filtering",
+"d": 3,
+"a": "A,B",
+"s": "Select snippets building list of names for salaries above threshold"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q21",
+"t": "MCQ",
+"m": 4.0,
+"w": 7,
+"aw": [
+4
+],
+"c": "list of tuples while loop",
+"d": 3,
+"a": "B",
+"s": "Trace while loop over list of tuples with parity-based branch"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q22",
+"t": "MCQ",
+"m": 4.0,
+"w": 7,
+"aw": [
+4
+],
+"c": "list of tuples while loop",
+"d": 3,
+"a": "B",
+"s": "Trace while loop over list of tuples with parity-based branch"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q23",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+4
+],
+"c": "list of tuples while loop",
+"d": 3,
+"a": "A",
+"s": "Trace while loop over list of tuples with parity-based branch"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q24",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+4
+],
+"c": "list of tuples while loop",
+"d": 3,
+"a": "A",
+"s": "Trace while loop over list of tuples with parity-based branch"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q5",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [],
+"c": "tuple set list mutability",
+"d": 3,
+"a": "C",
+"s": "Identify which snippets raise errors on tuple containing mutable items"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q8",
+"t": "MSQ",
+"m": 3.0,
+"w": 7,
+"aw": [],
+"c": "sorting list of tuples lambda",
+"d": 4,
+"a": "A,B",
+"s": "Select snippets producing names above score sorted descending"
+},
+{
+"p": "Q1 2026 Jul",
+"pk": "P21_2026_jul",
+"q": "Q7",
+"t": "MSQ",
+"m": 4.0,
+"w": 7,
+"aw": [],
+"c": "tuple set list mutability",
+"d": 3,
+"a": "A,B,D",
+"s": "Pick statements that run without error on tuple holding set and list"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q5",
+"t": "MCQ",
+"m": 3.0,
+"w": 7,
+"aw": [
+6
+],
+"c": "set sorting and slicing",
+"d": 4,
+"a": "C",
+"s": "Evaluate set of converted values sorted, plus list stepped slice"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q9",
+"t": "MSQ",
+"m": 3.0,
+"w": 7,
+"aw": [],
+"c": "tuple set operations",
+"d": 3,
+"a": "A,C,D",
+"s": "Evaluate tuple concatenation, slicing, set union and immutability outputs"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q2",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [
+2
+],
+"c": "function print versus return None",
+"d": 2,
+"a": "D",
+"s": "Predict output when printing result of a function that prints"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q5",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [
+6
+],
+"c": "recursive function list behavior",
+"d": 4,
+"a": "D",
+"s": "Identify what recursive function on list computes"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q8",
+"t": "MCQ",
+"m": 4.0,
+"w": 8,
+"aw": [
+4
+],
+"c": "composed recursive functions digits",
+"d": 3,
+"a": "B",
+"s": "Choose composition of recursive functions counting digits of factorial"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q10",
+"t": "MCQ",
+"m": 4.0,
+"w": 8,
+"aw": [
+6
+],
+"c": "exception handling output tracing",
+"d": 3,
+"a": "C",
+"s": "Predict list after try-except-finally with IndexError"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q24",
+"t": "SA",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "recursive function tracing",
+"d": 2,
+"a": "10",
+"s": "Evaluate recursive function dividing argument by three"
+},
+{
+"p": "ET 2023 Sep",
+"pk": "P04_2023_sep",
+"q": "Q2",
+"t": "MCQ",
+"m": 2.0,
+"w": 8,
+"aw": [
+4
+],
+"c": "composed recursive functions digits",
+"d": 3,
+"a": "C",
+"s": "Choose composition giving sum of digits of factorial"
+},
+{
+"p": "ET 2023 Sep",
+"pk": "P04_2023_sep",
+"q": "Q3",
+"t": "MCQ",
+"m": 2.0,
+"w": 8,
+"aw": [
+6
+],
+"c": "recursive function list behavior",
+"d": 3,
+"a": "B",
+"s": "Identify what recursive function on list computes"
+},
+{
+"p": "ET 2023 Sep",
+"pk": "P04_2023_sep",
+"q": "Q6",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [
+3
+],
+"c": "function conditional return",
+"d": 2,
+"a": "A",
+"s": "Determine which return executes when both arguments equal"
+},
+{
+"p": "ET 2023 Sep",
+"pk": "P04_2023_sep",
+"q": "Q7",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [
+6
+],
+"c": "exception handling output tracing",
+"d": 3,
+"a": "D",
+"s": "Predict output when raising inside try over dictionary"
+},
+{
+"p": "ET 2023 Sep",
+"pk": "P04_2023_sep",
+"q": "Q13",
+"t": "SA",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "recursive function tracing",
+"d": 2,
+"a": "9",
+"s": "Evaluate sum of recursive logarithm-like function calls"
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q7",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [
+4
+],
+"c": "recursive digit function meaning",
+"d": 2,
+"a": "A",
+"s": "Identify what recursive digit function returns"
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q15",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "class methods output tracing",
+"d": 3,
+"a": "A",
+"s": "Trace output of a class with dictionary-based methods."
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q16",
+"t": "MCQ",
+"m": 1.0,
+"w": 8,
+"aw": [],
+"c": "class method implementation",
+"d": 2,
+"a": "A",
+"s": "Choose method implementation returning number of employees."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "class method implementation",
+"d": 2,
+"a": "A",
+"s": "Select correct method updating Boolean attribute from temperature threshold."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q7",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [
+7
+],
+"c": "list of dictionaries query",
+"d": 3,
+"a": "B",
+"s": "Choose correct code querying list of book dictionaries."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q8",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "set operations loop tracing",
+"d": 3,
+"a": "A",
+"s": "Trace set add and remove loops and print the result."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q9",
+"t": "MSQ",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "tuple immutability and errors",
+"d": 2,
+"a": "C,E",
+"s": "Select true statements about errors for list, tuple, dict snippets."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q17",
+"t": "MCQ",
+"m": 1.5,
+"w": 8,
+"aw": [],
+"c": "class inheritance tracing",
+"d": 3,
+"a": "E",
+"s": "Answer inheritance question on Doctor and Surgeon classes."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q18",
+"t": "SA",
+"m": 1.5,
+"w": 8,
+"aw": [],
+"c": "class inheritance tracing",
+"d": 3,
+"a": "3",
+"s": "Compute class attribute count after creating Surgeon objects."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q5",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "class method implementation",
+"d": 2,
+"a": "A",
+"s": "Select correct method updating Boolean attribute from level threshold."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q11",
+"t": "SA",
+"m": 3.0,
+"w": 8,
+"aw": [
+5
+],
+"c": "set operations loop tracing",
+"d": 3,
+"a": "3",
+"s": "Compute size of tuple from set intersection of ranges."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q13",
+"t": "SA",
+"m": 3.0,
+"w": 8,
+"aw": [
+5
+],
+"c": "list of dictionaries query",
+"d": 3,
+"a": "2",
+"s": "Count people returned by filter function on dictionaries."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q14",
+"t": "MSQ",
+"m": 3.0,
+"w": 8,
+"aw": [
+7
+],
+"c": "dictionary comprehension frequency",
+"d": 3,
+"a": "A,D",
+"s": "Select correct frequency-dictionary snippets."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q16",
+"t": "MSQ",
+"m": 4.0,
+"w": 8,
+"aw": [
+5
+],
+"c": "dictionary frequency comparison",
+"d": 3,
+"a": "B,C",
+"s": "Select argument pairs for which anagram check returns True."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q17",
+"t": "MCQ",
+"m": 1.5,
+"w": 8,
+"aw": [],
+"c": "class inheritance tracing",
+"d": 3,
+"a": "D",
+"s": "Answer inheritance question on Player and Captain classes."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q18",
+"t": "SA",
+"m": 1.5,
+"w": 8,
+"aw": [],
+"c": "class inheritance tracing",
+"d": 3,
+"a": "2",
+"s": "Compute class attribute count after creating Captain objects."
+},
+{
+"p": "ET 2024 Dec",
+"pk": "P12_2024_dec",
+"q": "Q8",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "recursion on list slices",
+"d": 3,
+"a": "A",
+"s": "Identify what recursive function computes over list of integers"
+},
+{
+"p": "ET 2024 Dec",
+"pk": "P12_2024_dec",
+"q": "Q19",
+"t": "MCQ",
+"m": 1.5,
+"w": 8,
+"aw": [],
+"c": "nested function recursion tracing",
+"d": 3,
+"a": "B",
+"s": "Trace printed output of nested recursive counting function"
+},
+{
+"p": "ET 2024 Dec",
+"pk": "P12_2024_dec",
+"q": "Q20",
+"t": "MSQ",
+"m": 1.5,
+"w": 8,
+"aw": [],
+"c": "nested function recursion tracing",
+"d": 3,
+"a": "A,B",
+"s": "Identify arguments for which function reports all tasks completed"
+},
+{
+"p": "ET 2024 Dec",
+"pk": "P12_2024_dec",
+"q": "Q21",
+"t": "MCQ",
+"m": 1.0,
+"w": 8,
+"aw": [],
+"c": "nested function recursion tracing",
+"d": 2,
+"a": "A",
+"s": "Identify arguments for which function returns True"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q3",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "recursive list element swapping",
+"d": 5,
+"a": "B",
+"s": "Describe effect of recursive function on odd elements in list"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q13",
+"t": "SA",
+"m": 4.0,
+"w": 8,
+"aw": [],
+"c": "recursion on list slices",
+"d": 4,
+"a": "39",
+"s": "Evaluate output of recursive sum over list ends and middle"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q14",
+"t": "MSQ",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "dict frequency counting anagram check",
+"d": 3,
+"a": "A,B,D",
+"s": "Select string pairs that function judges as anagrams"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q14",
+"t": "SA",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "recursion on dictionary tree",
+"d": 4,
+"a": "9",
+"s": "Compute node count from recursive traversal of child dictionary"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q1",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [
+4
+],
+"c": "recursive function tracing",
+"d": 3,
+"a": "C",
+"s": "Pick recursive call combination giving digit count of a factorial"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [
+5
+],
+"c": "dictionary frequency counting",
+"d": 3,
+"a": "A",
+"s": "Find character with highest frequency using dict, ties resolved alphabetically"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q9",
+"t": "MSQ",
+"m": 3.0,
+"w": 8,
+"aw": [
+6
+],
+"c": "dictionary frequency counting",
+"d": 4,
+"a": "A,D",
+"s": "Deduce properties of input string from printed boolean outputs"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q10",
+"t": "SA",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "recursive function tracing",
+"d": 2,
+"a": "10",
+"s": "Trace recursive function dividing argument until it reaches one"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q14",
+"t": "SA",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "recursive function tracing",
+"d": 3,
+"a": "13",
+"s": "Sum results of recursive integer-log function over three calls"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q1",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "recursive function tracing",
+"d": 3,
+"a": "B",
+"s": "Trace recursive function returning tuple of three values and print two"
+},
+{
+"p": "Q1 2026 Mar",
+"pk": "P19_2026_mar",
+"q": "Q2",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "recursive function tracing",
+"d": 3,
+"a": "B",
+"s": "Trace recursive function returning tuple of three values and print two"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q1",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "recursive function tracing",
+"d": 3,
+"a": "B",
+"s": "Choose missing line composing recursive helpers to satisfy given example"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q3",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [
+5
+],
+"c": "dictionary frequency counting",
+"d": 3,
+"a": "D",
+"s": "Find input string for which most frequent letter selection returns given letter"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q6",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [
+5
+],
+"c": "dictionary frequency counting",
+"d": 3,
+"a": "B",
+"s": "Find most frequent letter in string, ties broken alphabetically"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q10",
+"t": "SA",
+"m": 3.0,
+"w": 8,
+"aw": [
+6
+],
+"c": "recursive function tracing",
+"d": 4,
+"a": "4",
+"s": "Trace recursion counting uppercase letters on sliced list"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q12",
+"t": "SA",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "recursive function tracing",
+"d": 3,
+"a": "4",
+"s": "Find missing expression in recursive function matching given values"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q14",
+"t": "SA",
+"m": 3.0,
+"w": 8,
+"aw": [
+4
+],
+"c": "recursive function tracing",
+"d": 3,
+"a": "9",
+"s": "Trace recursive digit-sum reduction using divmod on given number"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q3",
+"t": "MCQ",
+"m": 3.0,
+"w": 8,
+"aw": [
+6
+],
+"c": "recursive list rearrangement",
+"d": 4,
+"a": "B",
+"s": "Describe effect of recursive function swapping list elements by divisibility"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q12",
+"t": "SA",
+"m": 3.0,
+"w": 8,
+"aw": [],
+"c": "recursive call counting",
+"d": 3,
+"a": "7",
+"s": "Count function calls for recursive halving function"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q13",
+"t": "SA",
+"m": 3.0,
+"w": 8,
+"aw": [
+5
+],
+"c": "dictionary accumulation with get",
+"d": 3,
+"a": "10",
+"s": "Sum dictionary values built with get over range parity"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q14",
+"t": "SA",
+"m": 3.0,
+"w": 8,
+"aw": [
+5
+],
+"c": "dictionary of lists aggregation",
+"d": 3,
+"a": "181",
+"s": "Compute total for inventory items meeting quantity threshold"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q15",
+"t": "MCQ",
+"m": 2.0,
+"w": 8,
+"aw": [
+5
+],
+"c": "nested dictionary aggregation",
+"d": 3,
+"a": "B",
+"s": "Compute points per salesperson from nested sales dicts with bonus"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q16",
+"t": "MCQ",
+"m": 2.0,
+"w": 8,
+"aw": [
+5
+],
+"c": "nested dictionary aggregation",
+"d": 3,
+"a": "A",
+"s": "Compute points per salesperson from nested sales dicts with bonus"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q7",
+"t": "MCQ",
+"m": 3.0,
+"w": 9,
+"aw": [
+4,
+6
+],
+"c": "file write selection",
+"d": 3,
+"a": "C",
+"s": "Select code creating text file with letter pairs pattern"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q20",
+"t": "MSQ",
+"m": 5.0,
+"w": 9,
+"aw": [
+8
+],
+"c": "file reading exception handling",
+"d": 3,
+"a": "A,B,D",
+"s": "Select error-free code reading file with graceful missing-file handling"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q22",
+"t": "SA",
+"m": 4.0,
+"w": 9,
+"aw": [
+6
+],
+"c": "file line reading tracing",
+"d": 3,
+"a": "6",
+"s": "Trace counting longest words reading lines of file"
+},
+{
+"p": "ET 2023 Sep",
+"pk": "P04_2023_sep",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 9,
+"aw": [
+6
+],
+"c": "file write formatting",
+"d": 3,
+"a": "A",
+"s": "Determine CSV contents written by function from list of tuples"
+},
+{
+"p": "ET 2023 Sep",
+"pk": "P04_2023_sep",
+"q": "Q11",
+"t": "SA",
+"m": 4.0,
+"w": 9,
+"aw": [
+6
+],
+"c": "file csv parsing tracing",
+"d": 3,
+"a": "85",
+"s": "Trace CSV reading code computing result for a subject"
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q6",
+"t": "MCQ",
+"m": 3.0,
+"w": 9,
+"aw": [
+6
+],
+"c": "file write formatting",
+"d": 3,
+"a": "B",
+"s": "Choose correct function writing CSV from list of tuples"
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q13",
+"t": "SA",
+"m": 3.0,
+"w": 9,
+"aw": [
+4
+],
+"c": "try except loop tracing",
+"d": 3,
+"a": "19",
+"s": "Compute final value with exception handling inside a loop."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q6",
+"t": "MCQ",
+"m": 3.0,
+"w": 9,
+"aw": [],
+"c": "file write content tracing",
+"d": 2,
+"a": "A",
+"s": "Determine file content after consecutive write calls without newlines."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q15",
+"t": "SA",
+"m": 3.0,
+"w": 9,
+"aw": [
+5
+],
+"c": "file line char try except tracing",
+"d": 3,
+"a": "7",
+"s": "Count non-digit characters in file lines using exception handling."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q9",
+"t": "SA",
+"m": 3.0,
+"w": 9,
+"aw": [],
+"c": "file write lines counting",
+"d": 3,
+"a": "4",
+"s": "Count lines in file written with multi-line string."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q15",
+"t": "MSQ",
+"m": 3.0,
+"w": 9,
+"aw": [],
+"c": "try except file handling",
+"d": 3,
+"a": "A,B,D",
+"s": "Select error-free implementations reading file with exception handling."
+},
+{
+"p": "ET 2024 Dec",
+"pk": "P12_2024_dec",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 9,
+"aw": [],
+"c": "file write overwrite mode tracing",
+"d": 3,
+"a": "B",
+"s": "Trace file written twice in write mode, then read and printed"
+},
+{
+"p": "ET 2024 Dec",
+"pk": "P12_2024_dec",
+"q": "Q13",
+"t": "SA",
+"m": 3.0,
+"w": 9,
+"aw": [],
+"c": "csv file reading and aggregation",
+"d": 3,
+"a": "76000",
+"s": "Compute output from reading CSV rows and filtering by column"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q4",
+"t": "MCQ",
+"m": 3.0,
+"w": 9,
+"aw": [],
+"c": "file write then readlines count",
+"d": 2,
+"a": "A",
+"s": "Count lines read after file overwritten in write mode"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q11",
+"t": "SA",
+"m": 3.0,
+"w": 9,
+"aw": [],
+"c": "file write line counting",
+"d": 2,
+"a": "5",
+"s": "Count lines in file after multiple write calls"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q10",
+"t": "MSQ",
+"m": 3.0,
+"w": 9,
+"aw": [],
+"c": "file read seek pointer tracing",
+"d": 4,
+"a": "A,C,D",
+"s": "Trace file read and readline calls moving file pointer"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q16",
+"t": "SA",
+"m": 2.0,
+"w": 9,
+"aw": [],
+"c": "file seek read overwrite tracing",
+"d": 4,
+"a": "5",
+"s": "Count printed lines after seek and read on file"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q17",
+"t": "MCQ",
+"m": 3.0,
+"w": 9,
+"aw": [],
+"c": "file seek read overwrite tracing",
+"d": 4,
+"a": "B",
+"s": "Determine output after reading and overwriting file text"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q2",
+"t": "MCQ",
+"m": 3.0,
+"w": 9,
+"aw": [
+6
+],
+"c": "file write output format",
+"d": 3,
+"a": "A",
+"s": "Determine contents written to CSV file by loop with conditional newline"
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q11",
+"t": "SA",
+"m": 3.0,
+"w": 9,
+"aw": [
+5
+],
+"c": "try except output tracing",
+"d": 3,
+"a": "26",
+"s": "Trace loop converting strings to int with exception handling and totals"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q7",
+"t": "MSQ",
+"m": 3.0,
+"w": 9,
+"aw": [],
+"c": "try except finally tracing",
+"d": 4,
+"a": "B,E,F",
+"s": "Determine printed output and returns with try except finally blocks"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q9",
+"t": "MSQ",
+"m": 3.0,
+"w": 9,
+"aw": [],
+"c": "file read seek tracing",
+"d": 4,
+"a": "A,C,D",
+"s": "Trace file readline, read and seek calls to decide output statements"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q11",
+"t": "SA",
+"m": 3.0,
+"w": 9,
+"aw": [
+5
+],
+"c": "try except output tracing",
+"d": 3,
+"a": "16",
+"s": "Trace loop with division and conversion errors updating total and counter"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q7",
+"t": "MSQ",
+"m": 3.0,
+"w": 9,
+"aw": [],
+"c": "file open modes",
+"d": 3,
+"a": "A,B",
+"s": "Select open modes that create file, write and read back"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q8",
+"t": "MSQ",
+"m": 3.0,
+"w": 9,
+"aw": [],
+"c": "try except finally tracing",
+"d": 3,
+"a": "D",
+"s": "Evaluate statements about output with raise, except and finally blocks"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q11",
+"t": "SA",
+"m": 3.0,
+"w": 9,
+"aw": [
+5
+],
+"c": "try except output tracing",
+"d": 3,
+"a": "21",
+"s": "Trace loop with division and conversion errors updating total and counter"
+},
+{
+"p": "ET 2023 Dec",
+"pk": "P06_2023_dec",
+"q": "Q9",
+"t": "MSQ",
+"m": 3.0,
+"w": 10,
+"aw": [
+6
+],
+"c": "file csv parsing into nested dict",
+"d": 4,
+"a": "A,B",
+"s": "Identify file contents that yield given nested dictionary output."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q19",
+"t": "MCQ",
+"m": 1.5,
+"w": 10,
+"aw": [
+5
+],
+"c": "csv file reading tracing",
+"d": 3,
+"a": "C",
+"s": "Answer question about employees csv file processing, multiple choice."
+},
+{
+"p": "ET 2024 Apr",
+"pk": "P08_2024_apr",
+"q": "Q20",
+"t": "SA",
+"m": 1.5,
+"w": 10,
+"aw": [
+5
+],
+"c": "csv file reading tracing",
+"d": 3,
+"a": "3",
+"s": "Compute numeric result from employees csv file processing."
+},
+{
+"p": "ET 2024 Sep",
+"pk": "P10_2024_sep",
+"q": "Q8",
+"t": "MCQ",
+"m": 3.0,
+"w": 10,
+"aw": [
+5
+],
+"c": "file line split parsing tracing",
+"d": 3,
+"a": "C",
+"s": "Determine output printing split fields of country file lines."
+},
+{
+"p": "ET 2025 Dec",
+"pk": "P18_2025_dec",
+"q": "Q8",
+"t": "MSQ",
+"m": 3.0,
+"w": 10,
+"aw": [
+8
+],
+"c": "reading csv into nested dict",
+"d": 4,
+"a": "A,B",
+"s": "Infer file contents producing given nested dictionary from line parsing"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q29",
+"t": "MCQ",
+"m": 4.0,
+"w": 11,
+"aw": [
+8
+],
+"c": "class methods output tracing",
+"d": 4,
+"a": "B",
+"s": "Trace Rational class construction and print_info output"
+},
+{
+"p": "ET 2023 Apr",
+"pk": "P02_2023_apr",
+"q": "Q30",
+"t": "MCQ",
+"m": 5.0,
+"w": 11,
+"aw": [
+8,
+4
+],
+"c": "class methods output tracing",
+"d": 5,
+"a": "D",
+"s": "Trace Rational class reduce and operations result"
+},
+{
+"p": "ET 2023 Sep",
+"pk": "P04_2023_sep",
+"q": "Q18",
+"t": "MCQ",
+"m": 5.0,
+"w": 11,
+"aw": [
+8
+],
+"c": "class inheritance output tracing",
+"d": 4,
+"a": "E",
+"s": "Trace Product and Book classes methods and outputs"
+},
+{
+"p": "ET 2023 Sep",
+"pk": "P04_2023_sep",
+"q": "Q19",
+"t": "MCQ",
+"m": 4.0,
+"w": 11,
+"aw": [
+8
+],
+"c": "class variable counter",
+"d": 3,
+"a": "A",
+"s": "Identify what class counter variable tracks in Book subclass"
+},
+{
+"p": "ET 2024 Dec",
+"pk": "P12_2024_dec",
+"q": "Q5",
+"t": "MCQ",
+"m": 3.0,
+"w": 11,
+"aw": [],
+"c": "class inheritance and super",
+"d": 3,
+"a": "C",
+"s": "Determine output of subclass overriding method with super constructor"
+},
+{
+"p": "ET 2024 Dec",
+"pk": "P12_2024_dec",
+"q": "Q11",
+"t": "SA",
+"m": 3.0,
+"w": 11,
+"aw": [],
+"c": "try except finally flow",
+"d": 3,
+"a": "1",
+"s": "Trace result value through exception handling with finally block"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q5",
+"t": "MCQ",
+"m": 3.0,
+"w": 11,
+"aw": [],
+"c": "class methods and list attribute",
+"d": 2,
+"a": "C",
+"s": "Trace output of class methods updating and printing list of students"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q17",
+"t": "MCQ",
+"m": 1.5,
+"w": 11,
+"aw": [],
+"c": "class inheritance and super",
+"d": 3,
+"a": "B",
+"s": "Determine output of Manager subclass printing employee details"
+},
+{
+"p": "ET 2025 Apr",
+"pk": "P14_2025_apr",
+"q": "Q18",
+"t": "SA",
+"m": 1.5,
+"w": 11,
+"aw": [],
+"c": "class variable counting",
+"d": 2,
+"a": "3",
+"s": "Compute class-level counter value after creating subclass objects"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q8",
+"t": "MCQ",
+"m": 3.0,
+"w": 11,
+"aw": [],
+"c": "exception handling index errors",
+"d": 4,
+"a": "D",
+"s": "Trace safe function handling index and other errors"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q11",
+"t": "MCQ",
+"m": 3.0,
+"w": 11,
+"aw": [],
+"c": "class inheritance method overriding",
+"d": 3,
+"a": "A",
+"s": "Determine output of describe calls on shape subclasses"
+},
+{
+"p": "ET 2025 Aug",
+"pk": "P16_2025_aug",
+"q": "Q15",
+"t": "SA",
+"m": 3.0,
+"w": 11,
+"aw": [],
+"c": "class inheritance and super",
+"d": 3,
+"a": "16",
+"s": "Compute value from subclass add method calling parent method"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q17",
+"t": "MCQ",
+"m": 2.0,
+"w": 11,
+"aw": [],
+"c": "class and instance variables",
+"d": 2,
+"a": "B",
+"s": "Evaluate class counter and method results after creating two objects"
+},
+{
+"p": "ET 2026 May",
+"pk": "P20_2026_may",
+"q": "Q18",
+"t": "MCQ",
+"m": 2.0,
+"w": 11,
+"aw": [],
+"c": "class and instance variables",
+"d": 2,
+"a": "B",
+"s": "Evaluate class counter and method results after creating two objects"
+},
+{
+"p": "ET 2026 Sep",
+"pk": "P22_2026_sep",
+"q": "Q6",
+"t": "MCQ",
+"m": 3.0,
+"w": 11,
+"aw": [],
+"c": "class and instance variables",
+"d": 3,
+"a": "B",
+"s": "Compute object score values from class methods with rounding"
 }
 ]

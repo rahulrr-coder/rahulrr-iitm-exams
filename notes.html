@@ -91,9 +91,11 @@
 <div class="notesctl">
 <a href="#stat1-endterm-plan">📊 Stat 1 &middot; end term plan</a>
 <a href="#stat1-endterm-guide">📊 Stat 1 &middot; end term guide</a>
+<a href="#stat1-daily-revision">📊 Stat 1 &middot; daily cards</a>
 <a href="#stat1-crib">📊 Stat 1 &middot; crib sheet</a>
 <a href="#stat1-mustknow">📊 Stat 1 &middot; must-know</a>
 <a href="#python-endterm-plan">🐍 Python &middot; end term plan</a>
+<a href="#python-w5-12-revision">🐍 Python &middot; w5-12 daily sheet</a>
 <a href="#python-crib">🐍 Python &middot; crib sheet</a>
 <a href="#python-mustknow">🐍 Python &middot; must-know</a>
 <span class="sp"></span>
@@ -611,6 +613,154 @@ r = 21/√460 = <strong>0.979 ≈ 0.98</strong> ✅ strong positive</p>
 </ul>
 </div>
 </section>
+<section class="sheet s-stat1" id="stat1-daily-revision">
+<div class="sheeth">
+<h2>📊 Stat 1</h2>
+<span class="kind">Daily cards</span>
+<span class="sp"></span>
+<span class="src">notes/stat1-daily-revision.md</span>
+<span class="blurb">Weeks 5-12 recall cards in 6 daily blocks + the daily routine</span>
+</div>
+<div class="md">
+<h1>Stat 1 — Daily Revision Cards (weeks 5–12)</h1>
+<p>The full formula sheet is in the <em>End Term guide</em>. This sheet is for <strong>recall</strong>: cover the answer, say it out loud, check. Half the End Term is exact-numeric short answer, so the formulas have to come without thinking.</p>
+<h2>Every day (25 minutes)</h2>
+<ol>
+<li><strong>Cards</strong> (10 min): do the block of the day (below), 8 cards each. Mark any you hesitated on with ✗.</li>
+<li><strong>Solve</strong> (12 min): 2 must-solves from the Stat 1 page in the same week.</li>
+<li><strong>Miss list</strong> (3 min): the ✗ cards and wrong questions go on tomorrow's list first.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Block</th>
+<th>Solve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mon</td>
+<td>A · Counting + probability rules</td>
+<td>W6–7 must-solves</td>
+</tr>
+<tr>
+<td>Tue</td>
+<td>B · Conditional, Bayes, independence</td>
+<td>W8 must-solves</td>
+</tr>
+<tr>
+<td>Wed</td>
+<td>C · Random variables, PMF, CDF</td>
+<td>W9 must-solves</td>
+</tr>
+<tr>
+<td>Thu</td>
+<td>D · Expectation and variance</td>
+<td>W10 must-solves</td>
+</tr>
+<tr>
+<td>Fri</td>
+<td>E · Binomial and Poisson</td>
+<td>W11 must-solves</td>
+</tr>
+<tr>
+<td>Sat</td>
+<td>F · Uniform, exponential, normal</td>
+<td>W12 must-solves</td>
+</tr>
+<tr>
+<td>Sun</td>
+<td>Any ✗ cards + one full End Term paper timed (3 h)</td>
+<td>mark it, write the miss list</td>
+</tr>
+</tbody>
+</table>
+<p>W12 carries the most marks (about 93), then W11 (71), W10 (59), W9 (50), W8 (42): if a day is lost, drop A, never E or F.</p>
+<hr />
+<h2>A · Counting and probability rules</h2>
+<ol>
+<li><strong>Permutations / combinations?</strong> ⁿPᵣ = n!/(n−r)! when order matters; ⁿCᵣ = n!/(r!(n−r)!) when it doesn't.</li>
+<li><strong>Digit numbers with no repeats?</strong> Fix the restricted place first (first digit ≠ 0, last digit odd), then fill the rest.</li>
+<li><strong>Arrangements of n items with repeats</strong> (a of one kind, b of another)? n!/(a!·b!).</li>
+<li><strong>P(A ∪ B)?</strong> P(A) + P(B) − P(A ∩ B).</li>
+<li><strong>P(at least one)?</strong> 1 − P(none).</li>
+<li><strong>Complement?</strong> P(Aᶜ) = 1 − P(A).</li>
+<li><strong>Mutually exclusive means?</strong> P(A ∩ B) = 0 (they cannot both happen).</li>
+<li><strong>Equally likely outcomes?</strong> P(A) = favourable / total, counted with the same counting method on top and bottom.</li>
+</ol>
+<h2>B · Conditional probability, Bayes, independence</h2>
+<ol>
+<li><strong>P(A | B)?</strong> P(A ∩ B) / P(B).</li>
+<li><strong>A, B independent means?</strong> P(A ∩ B) = P(A)·P(B), equivalently P(A | B) = P(A).</li>
+<li><strong>Can mutually exclusive events (both with positive probability) be independent?</strong> No. If one happens the other cannot, so P(A | B) = 0 ≠ P(A).</li>
+<li><strong>Total probability?</strong> P(B) = Σ P(B | Aᵢ)·P(Aᵢ) over a partition A₁…Aₖ.</li>
+<li><strong>Bayes?</strong> P(Aᵢ | B) = P(B | Aᵢ)P(Aᵢ) / P(B), where the denominator is the total probability.</li>
+<li><strong>Quick Bayes check?</strong> The posteriors over the whole partition add up to 1.</li>
+<li><strong>Draws without replacement?</strong> Update the counts after every draw: P(A then B) = P(A)·P(B | A).</li>
+<li><strong>Tree diagram rule?</strong> Multiply along a branch, add across branches.</li>
+</ol>
+<h2>C · Random variables, PMF, CDF</h2>
+<ol>
+<li><strong>A valid PMF needs?</strong> pₓ ≥ 0 for every value and Σ pₓ = 1 (use this to find a missing constant).</li>
+<li><strong>CDF definition?</strong> F(x) = P(X ≤ x). It is non-decreasing, runs from 0 to 1 and is right-continuous.</li>
+<li><strong>P(X = k) from a discrete CDF?</strong> The jump: F(k) − F(k⁻).</li>
+<li><strong>P(a &lt; X ≤ b)?</strong> F(b) − F(a).</li>
+<li><strong>P(X ≥ k)?</strong> 1 − F(k⁻), i.e. 1 − P(X &lt; k).</li>
+<li><strong>Read a CDF graph?</strong> Jump heights are the probabilities; the jump sits at the closed (filled-dot) value.</li>
+<li><strong>Continuous X: P(X = x)?</strong> 0. A density integrates to 1; probabilities are areas.</li>
+<li><strong>PMF from a CDF table?</strong> Subtract consecutive CDF values.</li>
+</ol>
+<h2>D · Expectation and variance</h2>
+<ol>
+<li><strong>E[X]?</strong> Σ x·P(X = x).</li>
+<li><strong>E[g(X)]?</strong> Σ g(x)·P(X = x). It is <strong>not</strong> g(E[X]).</li>
+<li><strong>Var(X)?</strong> E[X²] − (E[X])².</li>
+<li><strong>E[aX + b]?</strong> a·E[X] + b.</li>
+<li><strong>Var(aX + b)?</strong> a²·Var(X): the +b disappears.</li>
+<li><strong>Var(X + Y)?</strong> Var(X) + Var(Y) only when X, Y are independent.</li>
+<li><strong>Variance is ever negative?</strong> Never. A negative answer means a slip, usually E[X²] vs (E[X])².</li>
+<li><strong>E[X + Y]?</strong> E[X] + E[Y], always (independence not needed).</li>
+</ol>
+<h2>E · Binomial and Poisson</h2>
+<ol>
+<li><strong>Binomial conditions?</strong> Fixed n, each trial success/fail, independent trials, same p.</li>
+<li><strong>Binomial PMF?</strong> C(n,k)·pᵏ·(1−p)ⁿ⁻ᵏ.</li>
+<li><strong>Binomial mean and variance?</strong> np and np(1−p).</li>
+<li><strong>At least one success in n trials?</strong> 1 − (1−p)ⁿ.</li>
+<li><strong>Poisson PMF?</strong> e^(−λ)·λᵏ / k!.</li>
+<li><strong>Poisson mean and variance?</strong> Both λ.</li>
+<li><strong>Rate scaling?</strong> If the rate is λ per unit, over t units the parameter is <strong>λt</strong>. Re-scale before using the formula.</li>
+<li><strong>P(X = 0) for Poisson?</strong> e^(−λ). Then P(X ≥ 1) = 1 − e^(−λ).</li>
+</ol>
+<h2>F · Uniform, exponential, normal</h2>
+<ol>
+<li><strong>Uniform(a, b): density, mean, variance?</strong> 1/(b−a); (a+b)/2; (b−a)²/12.</li>
+<li><strong>Uniform P(c &lt; X &lt; d)?</strong> (d − c)/(b − a), with c, d clipped to [a, b].</li>
+<li><strong>Exponential(λ): mean and variance?</strong> 1/λ and 1/λ².</li>
+<li><strong>Exponential P(X &gt; t)?</strong> e^(−λt); P(X ≤ t) = 1 − e^(−λt).</li>
+<li><strong>Memoryless?</strong> P(X &gt; s + t | X &gt; s) = P(X &gt; t) = e^(−λt).</li>
+<li><strong>Standardise a normal?</strong> Z = (X − μ)/σ, where σ is the <strong>standard deviation</strong> (square root of the variance).</li>
+<li><strong>Symmetry?</strong> P(Z &lt; −z) = 1 − P(Z &lt; z). Useful values: P(Z &lt; 1.645) = 0.95, P(Z &lt; 1.96) = 0.975.</li>
+<li><strong>Empirical rule?</strong> About 68% within 1σ, 95% within 2σ, 99.7% within 3σ.</li>
+</ol>
+<hr />
+<h2>Descriptive-statistics traps (weeks 1–4, they still show up)</h2>
+<ul>
+<li><strong>Combined mean</strong> = (n₁x̄₁ + n₂x̄₂)/(n₁ + n₂): weighted by group size, never the average of the two means.</li>
+<li><strong>Sample variance</strong> divides by n − 1, population variance by n. Read which one the question says.</li>
+<li><strong>Median and IQR</strong> barely move with outliers; mean and standard deviation do.</li>
+<li><strong>Correlation r</strong> stays the same if you add a constant or multiply both variables by a positive number; it flips sign if you multiply one variable by a negative number. r = ±1 means an exact line; r = 0 only says there is no <em>linear</em> pattern.</li>
+<li><strong>Rounding</strong> is part of the question: "two decimal places" is marked exactly.</li>
+</ul>
+<h2>Last check before you start the paper</h2>
+<ol>
+<li>Read the "Useful data" box first.</li>
+<li>Decide the distribution before reading the numbers.</li>
+<li>Do the 4-mark numeric questions early; do the arithmetic twice.</li>
+</ol>
+</div>
+</section>
 <section class="sheet s-stat1" id="stat1-crib">
 <div class="sheeth">
 <h2>📊 Stat 1</h2>
@@ -1105,6 +1255,193 @@ at least one (indep.) = 1 − Π(1 − pi)  exactly one of two = p1(1−p2) + (1
 <li><code>try/except/finally</code>: finally always runs, even after a return.</li>
 <li>Class variable is shared by all instances; <code>self.x</code> belongs to one.</li>
 </ol>
+</div>
+</section>
+<section class="sheet s-python" id="python-w5-12-revision">
+<div class="sheeth">
+<h2>🐍 Python</h2>
+<span class="kind">W5-12 daily sheet</span>
+<span class="sp"></span>
+<span class="src">notes/python-w5-12-revision.md</span>
+<span class="blurb">Weeks 5-12 quick reference, 33 pattern cards by marks, daily rotation</span>
+</div>
+<div class="md">
+<h1>Python Weeks 5–12 — Daily Revision Sheet</h1>
+<p>Built from the 328 Week 5–11 questions in 22 Quiz 1 / End Term papers (2023 → Sep 2026). <strong>No past paper has a Week 12 question</strong>, so pandas/NumPy is optional until everything else is solid. Week tags are AI-made: treat them as a guide.</p>
+<h2>How to use it every day (20 minutes)</h2>
+<ol>
+<li><strong>Read</strong> the 3 pattern cards of the day (below, section 3). 5 min.</li>
+<li><strong>Recall</strong>: cover the card, say the trigger and the one trap out loud. 3 min.</li>
+<li><strong>Solve 3 must-solve questions</strong> from the Python page, filtered to those archetypes. Trace on paper, one table row per pass. 10 min.</li>
+<li><strong>Miss list</strong>: any question you got wrong goes on a sticky; redo it tomorrow before anything new. 2 min.</li>
+</ol>
+<p>Order by marks, not by week: <strong>W6 → W8 → W9 → W7 → W5 → W11 → W10</strong>.</p>
+<h2>1 · Tracing discipline (beats every trick)</h2>
+<ul>
+<li>Write the variables as columns and each pass of a loop as a row. Never trace in your head.</li>
+<li>Evaluate the <strong>inner</strong> expression first; note the <strong>type</strong> of every result (<code>int</code>, <code>str</code>, <code>list</code>, <code>bool</code>).</li>
+<li>Decide <strong>error or no error first</strong>. <code>TypeError</code>, <code>IndexError</code>, <code>KeyError</code>, <code>ValueError</code>, <code>ZeroDivisionError</code> end the program at that line (unless an <code>except</code> catches it).</li>
+<li>Read the question's last line again: <em>count</em>, <em>final value</em>, <em>what is printed</em>, <em>which options</em>.</li>
+</ul>
+<h2>2 · Quick reference (what the questions actually use)</h2>
+<p><strong>Strings</strong> (immutable): <code>s[a:b:c]</code> (stop exclusive, <code>-1</code> last, step <code>-1</code> reverses) · <code>len</code> · <code>in</code> (substring) · <code>s.split()</code> → list of words · <code>",".join(lst)</code> · <code>strip()</code> · <code>replace(a,b)</code> · <code>count(x)</code> · <code>upper()/lower()</code> · <code>find(x)</code> returns <code>-1</code> if absent · <code>s[0] = "x"</code> is a <code>TypeError</code>.</p>
+<p><strong>Lists</strong> (mutable): <code>append(x)</code> · <code>extend(l)</code> · <code>insert(i,x)</code> · <code>pop()</code> / <code>pop(i)</code> (returns the item) · <code>remove(x)</code> (first match) · <code>sort()</code> returns <code>None</code> · <code>sorted(l)</code> new list · <code>l[:]</code> copy · <code>b = a</code> is an <strong>alias</strong> · <code>[[0]*3]*3</code> shares one row · <code>l.index(x)</code> · <code>sum/max/min/len</code>.</p>
+<p><strong>Tuples &amp; sets</strong>: tuple is immutable (a list <em>inside</em> can still change) · <code>(5,)</code> is a one-tuple · unpacking counts must match · <code>{}</code> is an empty <strong>dict</strong>, <code>set()</code> an empty set · <code>|</code> union, <code>&amp;</code> intersection, <code>-</code> difference, <code>^</code> symmetric difference · <code>len(set(l))</code> = number of distinct items · sets have no order and no index.</p>
+<p><strong>Dictionaries</strong>: <code>d[k] = v</code> overwrites · <code>d.get(k, 0)</code> is safe · <code>d[k]</code> on a missing key is <code>KeyError</code> · <code>for k in d</code> loops keys · <code>d.items()</code> / <code>.keys()</code> / <code>.values()</code> · frequency: <code>d[x] = d.get(x, 0) + 1</code> · dict of lists: create <code>d[k] = []</code> first, then <code>append</code>.</p>
+<p><strong>2D lists</strong>: <code>m[i][j]</code> = row i, col j · rows <code>len(m)</code>, cols <code>len(m[0])</code> · diagonal <code>i == j</code>, anti-diagonal <code>i + j == n - 1</code> · transpose swaps <code>m[i][j]</code> and <code>m[j][i]</code> (swap only the upper triangle, or it undoes itself).</p>
+<p><strong>Functions &amp; recursion</strong>: no <code>return</code> → returns <code>None</code> · first <code>return</code> ends the call · defaults fill only missing args · lists/dicts passed in are <strong>changed in place</strong>, numbers/strings are not · recursion = base case + smaller call; code before the call runs going down, after the call runs coming back · digits: <code>n % 10</code> last, <code>n // 10</code> rest.</p>
+<p><strong>Exceptions</strong>: order is <code>try</code> → (first error jumps to matching <code>except</code>) → <code>else</code> if no error → <code>finally</code> <strong>always</strong> · a <code>return</code> in <code>try</code> still runs <code>finally</code> first · an error inside the <code>except</code> or an unmatched type escapes.</p>
+<p><strong>Files</strong>: <code>open(name, "r")</code> read, <code>"w"</code> truncates, <code>"a"</code> appends · <code>write()</code> adds <strong>no</strong> newline and returns the character count · <code>read()</code> returns everything from the pointer, then the pointer is at the end (second <code>read()</code> is <code>""</code>) · <code>readline()</code> one line · <code>readlines()</code> list of lines · <code>for line in f</code> gives lines <strong>with</strong> <code>\n</code> → <code>strip()</code> · <code>seek(0)</code> rewinds · CSV row: <code>line.strip().split(",")</code> gives strings → <code>int()</code> before maths.</p>
+<p><strong>Classes</strong>: <code>__init__</code> sets attributes on <code>self</code> · methods change <code>self</code> in place · child overrides a parent method by reusing its name · <code>super().method()</code> runs the parent's version · a variable in the class body is shared by all objects; <code>self.x</code> is per object · <code>self.count += 1</code> on a class variable creates an instance variable.</p>
+<h2>3 · Pattern cards (ordered by marks)</h2>
+<h3>W6-A7 · W6 · String loops: counting, membership, parsing</h3>
+<p><strong>40 questions · 129 marks (13% of W5–11)</strong> · start with <code>P03_2023_jul-Q9</code> (Q1 2023 Jul Q9)</p>
+<p>Walk a string by character or index. Count with a counter, test membership with <code>in</code> (substring check, case sensitive), split() cuts on whitespace and returns a list, join glues a list back, strip() removes outer whitespace. Trace the counter per character and watch for elif chains where only the first true branch runs.</p>
+<h3>W6-A9 · W6 · List traversal and accumulation tracing</h3>
+<p><strong>25 questions · 91 marks (9% of W5–11)</strong> · start with <code>P02_2023_apr-Q13</code> (ET 2023 Apr Q13)</p>
+<p>A for/while over a list (by value or by index) that accumulates, filters or tracks a max/min. Table per pass. By index: lst[i] with i from range(len(lst)); by value: x is the element itself. Slicing builds a new list; len and isinstance checks decide branches.</p>
+<h3>W8-A1 · W8 · Recursive function tracing</h3>
+<p><strong>25 questions · 70 marks (7% of W5–11)</strong> · start with <code>P14_2025_apr-Q13</code> (ET 2025 Apr Q13)</p>
+<p>Draw the call stack. Base case first: what does f return when the input is smallest? Then expand f(n) one level at a time and substitute. Digits: n % 10 is the last digit, n // 10 the rest. Lists: f(lst[1:]) is the tail, lst[0] the head. Count calls = nodes in the call tree, not just the depth.</p>
+<h3>W6-A6 · W6 · String slicing: positive, negative and step</h3>
+<p><strong>23 questions · 66 marks (7% of W5–11)</strong> · start with <code>P05_2023_oct-Q12</code> (Q1 2023 Oct Q12)</p>
+<p>s[start:stop:step]: stop is exclusive, a negative index counts from the end (s[-1] last), step -1 reverses. Omitted start/stop default to the ends in the direction of the step. Length of s[a:b] is b-a when both are in range. Write the indexes under the string, then read off.</p>
+<h3>W6-A4 · W6 · 2D lists: build, traverse, transpose, diagonals</h3>
+<p><strong>18 questions · 63 marks (6% of W5–11)</strong> · start with <code>P01_2023_feb-Q11</code> (Q1 2023 Feb Q11)</p>
+<p>A list of lists m. m[i][j] is row i, column j; len(m) is rows, len(m[0]) columns. Walk the loops writing (i, j) pairs. Diagonal is i == j, anti-diagonal is i + j == n-1. [[0]<em>n]</em>n shares ONE row (aliasing); a comprehension builds independent rows. Transpose swaps m[i][j] and m[j][i].</p>
+<h3>W7-A1 · W7 · Tuples, sets and mutability</h3>
+<p><strong>19 questions · 52 marks (5% of W5–11)</strong> · start with <code>P14_2025_apr-Q7</code> (ET 2025 Apr Q7)</p>
+<p>Set operations: | union, &amp; intersection, - difference, ^ symmetric difference; len(set) counts DISTINCT items; add() puts one in, duplicates vanish; sets are unordered and sorted(s) returns a list. Tuples are immutable and hashable; a list of tuples sorts by first element unless a key/lambda says otherwise.</p>
+<h3>W5-A2 · W5 · Nested loops: iteration counts, pairs, patterns, primes</h3>
+<p><strong>13 questions · 45 marks (4% of W5–11)</strong> · start with <code>P01_2023_feb-Q12</code> (Q1 2023 Feb Q12)</p>
+<p>Two loops, inner re-runs fully for every outer value. Iterations = outer x inner (watch ranges that depend on the outer variable, e.g. range(i)). For pairs/patterns write the first two outer passes explicitly, then spot the rule. Prime tests: a flag set False on the first divisor, the outer loop's else/if checks it; 1 is not prime, 2 is.</p>
+<h3>W7-A4 · W7 · Lists: aliasing, append/pop/sort and index arithmetic</h3>
+<p><strong>14 questions · 40 marks (4% of W5–11)</strong> · start with <code>P08_2024_apr-Q3</code> (ET 2024 Apr Q3)</p>
+<p>Track the list after every statement. append adds at the end, pop() removes the last (pop(i) the i-th), extend adds all items, insert shifts the rest right. Aliasing: two names, one list. For fibonacci/accumulating lists, write the first 5 elements by hand and use lst[-1], lst[-2].</p>
+<h3>W7-A3 · W7 · Matrices and nested lists: diagonals, transpose, columns</h3>
+<p><strong>14 questions · 38 marks (4% of W5–11)</strong> · start with <code>P07_2024_feb-Q6</code> (Q1 2024 Feb Q6)</p>
+<p>m[i][j] indexing; row sums are sum(m[i]), column sums loop over i for a fixed j. Diagonal i == j, anti-diagonal i + j == n-1. Check a property (symmetric, all rows equal, upper triangle zero) with nested loops and a flag set False on the first violation.</p>
+<h3>W8-A4 · W8 · Dictionaries: frequency, nesting, aggregation</h3>
+<p><strong>13 questions · 38 marks (4% of W5–11)</strong> · start with <code>P10_2024_sep-Q16</code> (ET 2024 Sep Q16)</p>
+<p>Frequency: d[x] = d.get(x, 0) + 1. Anagram/equality checks compare two frequency dicts. For dict of lists / list of dicts, loop outer then inner, use d[k].append(v) after creating the list. Aggregate with sum(d.values()) or a running total keyed by group.</p>
+<h3>W6-A5 · W6 · Aliasing, copy, sort and swap</h3>
+<p><strong>10 questions · 37 marks (4% of W5–11)</strong> · start with <code>P02_2023_apr-Q9</code> (ET 2023 Apr Q9)</p>
+<p>b = a makes two names for ONE list: change through either shows in both. a[:] , list(a) and a.copy() make a new list (shallow). a.sort() sorts in place and returns None; sorted(a) returns a new list. Swap with a[i], a[j] = a[j], a[i].</p>
+<h3>W6-A3 · W6 · Tuples, sets and mutability errors</h3>
+<p><strong>9 questions · 30 marks (3% of W5–11)</strong> · start with <code>P17_2025_oct-Q8</code> (Q1 2025 Oct Q8)</p>
+<p>Tuples and strings are immutable: item assignment or append raises TypeError, but a list INSIDE a tuple can still change. Tuple unpacking needs the counts to match (else ValueError). {} is a dict, not a set; set([..]) removes duplicates and has no order. Decide first whether the code errors, then what it prints.</p>
+<h3>W9-A3 · W9 · File writing: modes, newlines, content</h3>
+<p><strong>10 questions · 30 marks (3% of W5–11)</strong> · start with <code>P02_2023_apr-Q7</code> (ET 2023 Apr Q7)</p>
+<p>write() adds NO newline for you: add \n yourself; it returns the number of characters. 'w' wipes old content, 'a' keeps it. The file only holds what was flushed/closed, so read it back after closing. Work out the exact lines (and their count) before answering.</p>
+<h3>W9-A1 · W9 · try / except / finally output tracing</h3>
+<p><strong>9 questions · 29 marks (3% of W5–11)</strong> · start with <code>P02_2023_apr-Q20</code> (ET 2023 Apr Q20)</p>
+<p>Execution order: try -&gt; (first error jumps to the matching except) -&gt; else if no error -&gt; finally ALWAYS. A return or break inside try still runs finally first. Loops with try: an error skips only that pass if the except is inside the loop. Track what is printed in each block, in order.</p>
+<h3>W5-A1 · W5 · Loop with break / continue: trace what runs</h3>
+<p><strong>8 questions · 26 marks (3% of W5–11)</strong> · start with <code>P03_2023_jul-Q12</code> (Q1 2023 Jul Q12)</p>
+<p>A for/while with break and/or continue (often nested). break leaves ONLY the innermost loop; continue skips the rest of this pass and goes to the next iteration. Write a row per pass with the loop variable and any flag, apply the break/continue exactly where it sits, and stop when the loop ends. Count what the question asks (prints, passes, final value) not what you expect.</p>
+<h3>W6-A2 · W6 · List comprehension with a condition</h3>
+<p><strong>8 questions · 25 marks (2% of W5–11)</strong> · start with <code>P06_2023_dec-Q4</code> (ET 2023 Dec Q4)</p>
+<p>[expr for x in seq if cond]: read it as a for loop that appends expr when cond is true. Evaluate x in order, drop those failing the condition, apply expr to survivors. Nested comprehension = nested loops, outer first. The loop variable of a comprehension does not leak into the surrounding code.</p>
+<h3>W5-A6 · W5 · While/for tracing with a flag or accumulator</h3>
+<p><strong>6 questions · 18 marks (2% of W5–11)</strong> · start with <code>P13_2025_feb-Q7</code> (Q1 2025 Feb Q7)</p>
+<p>A loop that updates a flag, counter or list while scanning. Make a table with one row per pass and one column per variable; apply each statement in order; stop when the condition first fails and report the quantity requested. For list removal inside a loop remember the indices shift.</p>
+<h3>W6-A8 · W6 · Dictionary: frequency counting and building</h3>
+<p><strong>6 questions · 18 marks (2% of W5–11)</strong> · start with <code>P02_2023_apr-Q19</code> (ET 2023 Apr Q19)</p>
+<p>d[k] = d.get(k, 0) + 1 counts occurrences; for k in d loops over keys; d.items() gives (key, value) pairs. Keys are unique, so a repeated assignment overwrites. Insertion order is preserved. Reading a missing key with d[k] raises KeyError, d.get(k) returns None.</p>
+<h3>W8-A2 · W8 · Classes: methods, attributes, inheritance</h3>
+<p><strong>8 questions · 16 marks (2% of W5–11)</strong> · start with <code>P06_2023_dec-Q15</code> (ET 2023 Dec Q15)</p>
+<p>obj = C(args) runs <strong>init</strong> and stores attributes on self. A method call changes self's attributes in place. A subclass inherits everything and a method with the same name overrides it; super().method() runs the parent's version first. Walk the statements in order and keep the attribute values of EACH object separately.</p>
+<h3>W11-A2 · W11 · Inheritance, super() and method overriding</h3>
+<p><strong>5 questions · 15.5 marks (2% of W5–11)</strong> · start with <code>P04_2023_sep-Q18</code> (ET 2023 Sep Q18)</p>
+<p>Child(Parent): the child object has all parent attributes and methods; a child method with the same name replaces the parent's, super().m() calls the parent's version. <strong>init</strong> of the child should call super().<strong>init</strong>(...) to set the parent's attributes. Method lookup starts at the child's class.</p>
+<h3>W8-A5 · W8 · Sets, tuples and functions: print vs return, scope</h3>
+<p><strong>5 questions · 15 marks (1% of W5–11)</strong> · start with <code>P08_2024_apr-Q8</code> (ET 2024 Apr Q8)</p>
+<p>Set/tuple operations (union, intersection, immutability errors) inside loops, and functions where print shows a value but return gives it back (None if there is no return). Local names do not change globals; a list/dict passed in IS changed. Evaluate the call, then what is done with the returned value.</p>
+<h3>W11-A3 · W11 · Class vs instance variables and counters</h3>
+<p><strong>5 questions · 12.5 marks (1% of W5–11)</strong> · start with <code>P04_2023_sep-Q19</code> (ET 2023 Sep Q19)</p>
+<p>A variable defined in the class body is shared by ALL objects (C.count += 1 changes it for everyone); self.x belongs to one object. self.count += 1 on a class variable creates a new instance variable instead. Typical question: how many objects/instances exist, or what each prints after several constructions.</p>
+<h3>W10-A1 · W10 · Parse a CSV / line file into a nested dict</h3>
+<p><strong>5 questions · 12 marks (1% of W5–11)</strong> · start with <code>P06_2023_dec-Q9</code> (ET 2023 Dec Q9)</p>
+<p>Open, loop over lines, strip() and split(',') each, then build dict[key] = value or dict[key1][key2]. Create the inner dict if the key is new (if k not in d: d[k] = {}). Convert numeric fields. Trace the first two lines by hand, the rest follow the same rule.</p>
+<h3>W11-A4 · W11 · Class methods: trace output</h3>
+<p><strong>3 questions · 12 marks (1% of W5–11)</strong> · start with <code>P02_2023_apr-Q30</code> (ET 2023 Apr Q30)</p>
+<p>Create the objects, then execute each method call in order, updating self's attributes. Keep a small table of every object's attributes. A method that returns a new value does not change self unless it assigns to a self.x.</p>
+<h3>W5-A3 · W5 · Functions: defaults, return vs print, composition</h3>
+<p><strong>3 questions · 11 marks (1% of W5–11)</strong> · start with <code>P19_2026_mar-Q11</code> (Q1 2026 Mar Q11)</p>
+<p>A call f(a) with default arguments or f(g(x)). A default fills in ONLY when the argument is missing; positional args bind left to right. print shows a value but the function returns None unless it hits return; the first return ends the function. Evaluate the inner call first.</p>
+<h3>W9-A2 · W9 · File pointer: seek, read and tell</h3>
+<p><strong>4 questions · 11 marks (1% of W5–11)</strong> · start with <code>P16_2025_aug-Q10</code> (ET 2025 Aug Q10)</p>
+<p>A file has one position pointer. read() returns from the pointer to the end and leaves it at the end, so a second read() gives ''. readline() moves one line, seek(0) rewinds. Mode 'w' truncates the file at open, 'a' appends at the end, 'r+' reads and writes from the start.</p>
+<h3>W9-A4 · W9 · Reading files: lines, split and CSV parsing</h3>
+<p><strong>3 questions · 11 marks (1% of W5–11)</strong> · start with <code>P02_2023_apr-Q22</code> (ET 2023 Apr Q22)</p>
+<p>for line in f gives each line WITH its trailing \n: strip() it. line.split(',') splits a CSV row into strings: convert with int()/float() before arithmetic. readlines() is a list of lines, len() is the line count. Accumulate per column or per key while looping.</p>
+<h3>W5-A4 · W5 · Recursion: unwind and re-wind</h3>
+<p><strong>5 questions · 10 marks (1% of W5–11)</strong> · start with <code>P06_2023_dec-Q12</code> (ET 2023 Dec Q12)</p>
+<p>A function that calls itself. Find the base case, then write the calls as a stack: f(n) -&gt; f(n-1) -&gt; ... -&gt; base. Statements before the recursive call run on the way down, those after run on the way back up (reverse order). Return values combine on the way up.</p>
+<h3>W6-A1 · W6 · Pick the correct list/string snippet</h3>
+<p><strong>3 questions · 10 marks (1% of W5–11)</strong> · start with <code>P07_2024_feb-Q3</code> (Q1 2024 Feb Q3)</p>
+<p>Candidate programs for one list/string task. Test every option on a normal input, an empty or one-element input and a tie. Look for: flag set in the wrong place, index off by one, break inside the wrong loop, modifying a list while looping over it.</p>
+<h3>W7-A2 · W7 · Dictionary updates and counting</h3>
+<p><strong>3 questions · 9 marks (1% of W5–11)</strong> · start with <code>P16_2025_aug-Q7</code> (ET 2025 Aug Q7)</p>
+<p>Trace each update: d[k] = v overwrites, d[k] += 1 needs k to exist, d.get(k, 0) is safe. Dictionary comprehension {k: v for ...} follows the same rules as a list one. Inside a function the dict is shared with the caller (mutable), so an update is visible after the call.</p>
+<h3>W5-A5 · W5 · Pick the correct code for a spec</h3>
+<p><strong>2 questions · 7 marks (1% of W5–11)</strong> · start with <code>P07_2024_feb-Q4</code> (Q1 2024 Feb Q4)</p>
+<p>Several candidate programs for one task. Run each by hand on a normal input AND an edge case (empty, one item, tie, boundary). Typical faults: flag reset inside the loop, break/return too early, off-by-one in the range, updating the wrong variable.</p>
+<h3>W8-A3 · W8 · Exceptions: try / except output</h3>
+<p><strong>2 questions · 7 marks (1% of W5–11)</strong> · start with <code>P02_2023_apr-Q10</code> (ET 2023 Apr Q10)</p>
+<p>Run the try block line by line: the first statement that raises jumps to the matching except (by type); lines after it in try are skipped. else runs only if no error; finally always runs. Unhandled type -&gt; program stops with a traceback. ZeroDivisionError, IndexError, KeyError, ValueError, TypeError are the usual suspects.</p>
+<h3>W11-A1 · W11 · Exceptions inside functions and loops</h3>
+<p><strong>2 questions · 6 marks (1% of W5–11)</strong> · start with <code>P16_2025_aug-Q8</code> (ET 2025 Aug Q8)</p>
+<p>Same try/except/finally order as Week 9, but the error can come from an index, key or conversion deep in a function call; it propagates up to the nearest matching except. Execute line by line and note where the first error appears.</p>
+<h2>4 · Daily rotation (Dec 11 → Jan 10)</h2>
+<p>Pick the row for today's day-of-week; Sundays are mock days.</p>
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Cards (3)</th>
+<th>Then solve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mon</td>
+<td>W6 strings · W6 slicing · W6 lists</td>
+<td>3 must-solves in W6</td>
+</tr>
+<tr>
+<td>Tue</td>
+<td>W8 recursion · W8 dictionaries · W8 classes</td>
+<td>3 must-solves in W8</td>
+</tr>
+<tr>
+<td>Wed</td>
+<td>W9 try/except · W9 files (all three)</td>
+<td>3 must-solves in W9</td>
+</tr>
+<tr>
+<td>Thu</td>
+<td>W7 sets/tuples · W7 matrices · W6 2D lists</td>
+<td>3 must-solves in W7</td>
+</tr>
+<tr>
+<td>Fri</td>
+<td>W5 loops · W5 nested loops · W11 classes</td>
+<td>3 must-solves in W5/W11</td>
+</tr>
+<tr>
+<td>Sat</td>
+<td>the cards you missed this week</td>
+<td>redo the miss list</td>
+</tr>
+<tr>
+<td>Sun</td>
+<td>one full <strong>End Term</strong> paper, timed (3 h)</td>
+<td>mark it, write the miss list</td>
+</tr>
+</tbody>
+</table>
+<p>OPPE 2 is Sun 3 Jan 2027 (must be at least 40): keep one <strong>coding</strong> problem a day in the portal compiler alongside this sheet. Schedule and grade maths: see the <em>Python End Term plan</em> sheet.</p>
 </div>
 </section>
 <section class="sheet s-python" id="python-crib">

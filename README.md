@@ -1,4 +1,4 @@
-# IITM End Term trainer — Stat 1 (Sun 10 Jan 2027, weeks 1–12) and Python weeks 1–4
+# IITM End Term trainer — Stat 1 (Sun 10 Jan 2027, weeks 1–12) and Python weeks 1–12
 
 Static site (no build step). Every past question that falls inside Quiz 1 scope is clustered into **archetypes**
 (solving techniques), split into **must-solve** and **good-to-solve**, and shown as the real question image with the
@@ -7,7 +7,7 @@ answer hidden until you ask. Progress is stored in the browser (and synced by th
 | Subject | Questions | Archetypes | Source |
 |---|---|---|---|
 | Stat 1 weeks 1–9 | 92 | 40 | End Term PYQs (quizpractice.space); W9 kept in case Quiz 2 covers random variables |
-| Python weeks 1–4 | 70 | 12 | all Quiz 1 + End Term PYQs since 2023 that need only weeks 1–4 |
+| Python weeks 1–12 | 398 | 45 | all Quiz 1 + End Term PYQs since 2023 (weeks 1–11 have questions; W12 has none) |
 
 ## Pages
 - `index.html` dashboard and daily plan · `core.html` every archetype ranked by marks (the minimum set)
@@ -21,6 +21,7 @@ Images are in `questions/<subject>/`; option letters are neutralised and the ans
 - `tools/extract.py` — Stat 1 PDFs → images + rows. `PDF_ROOT=<folder with Stat 1 papers>`
 - `tools/extract_python.py <PYQ root> <raw.json>` — Python PDFs → images + raw answer keys (`PAPERS=a-b` to run a slice)
 - `tools/build_python.py` — classified Python questions → `data/python*.json`
+- `tools/build_python_all.py` — rebuilds data/python.json + W5–11 Python archetypes (keeps the hand-written W1–4 ones)
 - `tools/build_cram.py` — one-shot Quiz 1 cram migration (refuses to rerun)
 - `tools/add_quiz2_cram.py` — one-shot: appends the Stat 1 W5–W9 lessons to `cram.html`
 - `tools/build_notes.py` — renders `notes/*.md` into `notes.html`

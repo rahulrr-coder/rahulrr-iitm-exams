@@ -14,9 +14,11 @@ OUT = os.path.join(ROOT, "notes.html")
 SHEETS = [
     ("stat1-endterm-plan",  "stat1",  "📊 Stat 1",  "End Term plan",  "Grade maths for Quiz 2 = 23, where the marks are, 5-week schedule"),
     ("stat1-endterm-guide", "stat1",  "📊 Stat 1",  "End Term guide", "Weeks 1-12: formula sheet, worked examples from the May 2026 paper, tactics"),
+    ("stat1-daily-revision", "stat1", "📊 Stat 1", "Daily cards", "Weeks 5-12 recall cards in 6 daily blocks + the daily routine"),
     ("stat1-crib",      "stat1",  "📊 Stat 1",  "Crib sheet",  "Quiz 2 sheet (weeks 5-9): concept map, formula page, practice"),
     ("stat1-mustknow",  "stat1",  "📊 Stat 1",  "Must-know",   "The 8 Quiz 2 traps - read this one last"),
     ("python-endterm-plan", "python", "🐍 Python",  "End Term plan",  "Grade maths (OPPE 2, End Term), where the marks are, schedule to Jan 10"),
+    ("python-w5-12-revision", "python", "🐍 Python", "W5-12 daily sheet", "Weeks 5-12 quick reference, 33 pattern cards by marks, daily rotation"),
     ("python-crib",     "python", "🐍 Python",  "Crib sheet",  "Pattern, weeks 1-4 concept map, formula page, curated practice"),
     ("python-mustknow", "python", "🐍 Python",  "Must-know",   "The 10 traps - read this one last"),
 ]

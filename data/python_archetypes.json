@@ -188,5 +188,663 @@
 "id": "W4-A4",
 "week": 4,
 "family": "pyloop"
+},
+{
+"title": "Loop with break / continue: trace what runs",
+"target": "P03_2023_jul-Q12",
+"trigger": "A for/while with break and/or continue (often nested). break leaves ONLY the innermost loop; continue skips the rest of this pass and goes to the next iteration. Write a row per pass with the loop variable and any flag, apply the break/continue exactly where it sits, and stop when the loop ends. Count what the question asks (prints, passes, final value) not what you expect.",
+"covers": [
+"P03_2023_jul-Q12",
+"P21_2026_jul-Q5",
+"P15_2025_jul-Q9",
+"P17_2025_oct-Q11",
+"P21_2026_jul-Q11",
+"P11_2024_oct-Q11",
+"P19_2026_mar-Q3",
+"P19_2026_mar-Q4"
+],
+"id": "W5-A1",
+"week": 5,
+"family": "pyloop"
+},
+{
+"title": "Nested loops: iteration counts, pairs, patterns, primes",
+"target": "P01_2023_feb-Q12",
+"trigger": "Two loops, inner re-runs fully for every outer value. Iterations = outer x inner (watch ranges that depend on the outer variable, e.g. range(i)). For pairs/patterns write the first two outer passes explicitly, then spot the rule. Prime tests: a flag set False on the first divisor, the outer loop's else/if checks it; 1 is not prime, 2 is.",
+"covers": [
+"P01_2023_feb-Q12",
+"P03_2023_jul-Q14",
+"P15_2025_jul-Q6",
+"P17_2025_oct-Q10",
+"P17_2025_oct-Q14",
+"P06_2023_dec-Q14",
+"P18_2025_dec-Q12",
+"P03_2023_jul-Q8",
+"P05_2023_oct-Q14",
+"P14_2025_apr-Q6",
+"P14_2025_apr-Q9",
+"P14_2025_apr-Q10",
+"P16_2025_aug-Q13"
+],
+"id": "W5-A2",
+"week": 5,
+"family": "pyloop"
+},
+{
+"title": "Functions: defaults, return vs print, composition",
+"target": "P19_2026_mar-Q11",
+"trigger": "A call f(a) with default arguments or f(g(x)). A default fills in ONLY when the argument is missing; positional args bind left to right. print shows a value but the function returns None unless it hits return; the first return ends the function. Evaluate the inner call first.",
+"covers": [
+"P19_2026_mar-Q11",
+"P19_2026_mar-Q12",
+"P20_2026_may-Q4"
+],
+"id": "W5-A3",
+"week": 5,
+"family": "pyfunc"
+},
+{
+"title": "Recursion: unwind and re-wind",
+"target": "P06_2023_dec-Q12",
+"trigger": "A function that calls itself. Find the base case, then write the calls as a stack: f(n) -> f(n-1) -> ... -> base. Statements before the recursive call run on the way down, those after run on the way back up (reverse order). Return values combine on the way up.",
+"covers": [
+"P06_2023_dec-Q12",
+"P08_2024_apr-Q12",
+"P10_2024_sep-Q19",
+"P10_2024_sep-Q20",
+"P10_2024_sep-Q21"
+],
+"id": "W5-A4",
+"week": 5,
+"family": "pyrec"
+},
+{
+"title": "Pick the correct code for a spec",
+"target": "P07_2024_feb-Q4",
+"trigger": "Several candidate programs for one task. Run each by hand on a normal input AND an edge case (empty, one item, tie, boundary). Typical faults: flag reset inside the loop, break/return too early, off-by-one in the range, updating the wrong variable.",
+"covers": [
+"P07_2024_feb-Q4",
+"P09_2024_jul-Q4"
+],
+"id": "W5-A5",
+"week": 5,
+"family": "pycode"
+},
+{
+"title": "While/for tracing with a flag or accumulator",
+"target": "P13_2025_feb-Q7",
+"trigger": "A loop that updates a flag, counter or list while scanning. Make a table with one row per pass and one column per variable; apply each statement in order; stop when the condition first fails and report the quantity requested. For list removal inside a loop remember the indices shift.",
+"covers": [
+"P13_2025_feb-Q7",
+"P06_2023_dec-Q17",
+"P08_2024_apr-Q13",
+"P13_2025_feb-Q3",
+"P06_2023_dec-Q18",
+"P09_2024_jul-Q10"
+],
+"id": "W5-A6",
+"week": 5,
+"family": "pyloop"
+},
+{
+"title": "Pick the correct list/string snippet",
+"target": "P07_2024_feb-Q3",
+"trigger": "Candidate programs for one list/string task. Test every option on a normal input, an empty or one-element input and a tie. Look for: flag set in the wrong place, index off by one, break inside the wrong loop, modifying a list while looping over it.",
+"covers": [
+"P07_2024_feb-Q3",
+"P09_2024_jul-Q3",
+"P11_2024_oct-Q5"
+],
+"id": "W6-A1",
+"week": 6,
+"family": "pycode"
+},
+{
+"title": "List comprehension with a condition",
+"target": "P06_2023_dec-Q4",
+"trigger": "[expr for x in seq if cond]: read it as a for loop that appends expr when cond is true. Evaluate x in order, drop those failing the condition, apply expr to survivors. Nested comprehension = nested loops, outer first. The loop variable of a comprehension does not leak into the surrounding code.",
+"covers": [
+"P06_2023_dec-Q4",
+"P16_2025_aug-Q6",
+"P22_2026_sep-Q2",
+"P21_2026_jul-Q8",
+"P12_2024_dec-Q14",
+"P18_2025_dec-Q5",
+"P19_2026_mar-Q19",
+"P19_2026_mar-Q20"
+],
+"id": "W6-A2",
+"week": 6,
+"family": "pylist"
+},
+{
+"title": "Tuples, sets and mutability errors",
+"target": "P17_2025_oct-Q8",
+"trigger": "Tuples and strings are immutable: item assignment or append raises TypeError, but a list INSIDE a tuple can still change. Tuple unpacking needs the counts to match (else ValueError). {} is a dict, not a set; set([..]) removes duplicates and has no order. Decide first whether the code errors, then what it prints.",
+"covers": [
+"P17_2025_oct-Q8",
+"P17_2025_oct-Q13",
+"P16_2025_aug-Q5",
+"P16_2025_aug-Q9",
+"P04_2023_sep-Q9",
+"P06_2023_dec-Q5",
+"P06_2023_dec-Q8",
+"P12_2024_dec-Q15",
+"P02_2023_apr-Q14"
+],
+"id": "W6-A3",
+"week": 6,
+"family": "pytuple"
+},
+{
+"title": "2D lists: build, traverse, transpose, diagonals",
+"target": "P01_2023_feb-Q11",
+"trigger": "A list of lists m. m[i][j] is row i, column j; len(m) is rows, len(m[0]) columns. Walk the loops writing (i, j) pairs. Diagonal is i == j, anti-diagonal is i + j == n-1. [[0]*n]*n shares ONE row (aliasing); a comprehension builds independent rows. Transpose swaps m[i][j] and m[j][i].",
+"covers": [
+"P01_2023_feb-Q11",
+"P02_2023_apr-Q21",
+"P02_2023_apr-Q11",
+"P03_2023_jul-Q15",
+"P05_2023_oct-Q6",
+"P15_2025_jul-Q15",
+"P17_2025_oct-Q15",
+"P17_2025_oct-Q16",
+"P19_2026_mar-Q13",
+"P19_2026_mar-Q14",
+"P02_2023_apr-Q6",
+"P15_2025_jul-Q16",
+"P05_2023_oct-Q11",
+"P15_2025_jul-Q10",
+"P18_2025_dec-Q17",
+"P18_2025_dec-Q18",
+"P22_2026_sep-Q17",
+"P22_2026_sep-Q18"
+],
+"id": "W6-A4",
+"week": 6,
+"family": "pymatrix"
+},
+{
+"title": "Aliasing, copy, sort and swap",
+"target": "P02_2023_apr-Q9",
+"trigger": "b = a makes two names for ONE list: change through either shows in both. a[:] , list(a) and a.copy() make a new list (shallow). a.sort() sorts in place and returns None; sorted(a) returns a new list. Swap with a[i], a[j] = a[j], a[i].",
+"covers": [
+"P02_2023_apr-Q9",
+"P15_2025_jul-Q7",
+"P01_2023_feb-Q10",
+"P05_2023_oct-Q3",
+"P13_2025_feb-Q17",
+"P19_2026_mar-Q7",
+"P19_2026_mar-Q8",
+"P13_2025_feb-Q16",
+"P21_2026_jul-Q3",
+"P21_2026_jul-Q4"
+],
+"id": "W6-A5",
+"week": 6,
+"family": "pylist"
+},
+{
+"title": "String slicing: positive, negative and step",
+"target": "P05_2023_oct-Q12",
+"trigger": "s[start:stop:step]: stop is exclusive, a negative index counts from the end (s[-1] last), step -1 reverses. Omitted start/stop default to the ends in the direction of the step. Length of s[a:b] is b-a when both are in range. Write the indexes under the string, then read off.",
+"covers": [
+"P05_2023_oct-Q12",
+"P12_2024_dec-Q12",
+"P19_2026_mar-Q25",
+"P19_2026_mar-Q26",
+"P21_2026_jul-Q6",
+"P09_2024_jul-Q17",
+"P12_2024_dec-Q9",
+"P14_2025_apr-Q12",
+"P15_2025_jul-Q5",
+"P16_2025_aug-Q12",
+"P18_2025_dec-Q13",
+"P19_2026_mar-Q27",
+"P19_2026_mar-Q28",
+"P20_2026_may-Q13",
+"P22_2026_sep-Q4",
+"P09_2024_jul-Q8",
+"P09_2024_jul-Q16",
+"P11_2024_oct-Q3",
+"P13_2025_feb-Q14",
+"P13_2025_feb-Q15",
+"P03_2023_jul-Q4",
+"P07_2024_feb-Q12",
+"P07_2024_feb-Q13"
+],
+"id": "W6-A6",
+"week": 6,
+"family": "pystr"
+},
+{
+"title": "String loops: counting, membership, parsing",
+"target": "P03_2023_jul-Q9",
+"trigger": "Walk a string by character or index. Count with a counter, test membership with `in` (substring check, case sensitive), split() cuts on whitespace and returns a list, join glues a list back, strip() removes outer whitespace. Trace the counter per character and watch for elif chains where only the first true branch runs.",
+"covers": [
+"P03_2023_jul-Q9",
+"P08_2024_apr-Q16",
+"P03_2023_jul-Q16",
+"P01_2023_feb-Q7",
+"P05_2023_oct-Q5",
+"P07_2024_feb-Q7",
+"P07_2024_feb-Q10",
+"P11_2024_oct-Q16",
+"P11_2024_oct-Q17",
+"P12_2024_dec-Q16",
+"P15_2025_jul-Q12",
+"P17_2025_oct-Q7",
+"P19_2026_mar-Q9",
+"P19_2026_mar-Q10",
+"P01_2023_feb-Q5",
+"P02_2023_apr-Q4",
+"P04_2023_sep-Q5",
+"P06_2023_dec-Q11",
+"P09_2024_jul-Q7",
+"P10_2024_sep-Q10",
+"P11_2024_oct-Q4",
+"P11_2024_oct-Q10",
+"P12_2024_dec-Q6",
+"P15_2025_jul-Q3",
+"P15_2025_jul-Q4",
+"P18_2025_dec-Q3",
+"P20_2026_may-Q2",
+"P05_2023_oct-Q10",
+"P07_2024_feb-Q9",
+"P21_2026_jul-Q9",
+"P02_2023_apr-Q15",
+"P05_2023_oct-Q7",
+"P07_2024_feb-Q16",
+"P07_2024_feb-Q17",
+"P11_2024_oct-Q8",
+"P17_2025_oct-Q3",
+"P18_2025_dec-Q15",
+"P18_2025_dec-Q16",
+"P20_2026_may-Q15",
+"P20_2026_may-Q16"
+],
+"id": "W6-A7",
+"week": 6,
+"family": "pystr"
+},
+{
+"title": "Dictionary: frequency counting and building",
+"target": "P02_2023_apr-Q19",
+"trigger": "d[k] = d.get(k, 0) + 1 counts occurrences; for k in d loops over keys; d.items() gives (key, value) pairs. Keys are unique, so a repeated assignment overwrites. Insertion order is preserved. Reading a missing key with d[k] raises KeyError, d.get(k) returns None.",
+"covers": [
+"P02_2023_apr-Q19",
+"P04_2023_sep-Q10",
+"P06_2023_dec-Q3",
+"P02_2023_apr-Q17",
+"P13_2025_feb-Q18",
+"P13_2025_feb-Q19"
+],
+"id": "W6-A8",
+"week": 6,
+"family": "pydict"
+},
+{
+"title": "List traversal and accumulation tracing",
+"target": "P02_2023_apr-Q13",
+"trigger": "A for/while over a list (by value or by index) that accumulates, filters or tracks a max/min. Table per pass. By index: lst[i] with i from range(len(lst)); by value: x is the element itself. Slicing builds a new list; len and isinstance checks decide branches.",
+"covers": [
+"P02_2023_apr-Q13",
+"P01_2023_feb-Q9",
+"P02_2023_apr-Q12",
+"P07_2024_feb-Q11",
+"P17_2025_oct-Q6",
+"P03_2023_jul-Q17",
+"P01_2023_feb-Q4",
+"P02_2023_apr-Q16",
+"P02_2023_apr-Q23",
+"P03_2023_jul-Q13",
+"P05_2023_oct-Q4",
+"P10_2024_sep-Q4",
+"P15_2025_jul-Q11",
+"P15_2025_jul-Q13",
+"P19_2026_mar-Q15",
+"P19_2026_mar-Q16",
+"P21_2026_jul-Q12",
+"P15_2025_jul-Q14",
+"P21_2026_jul-Q13",
+"P01_2023_feb-Q8",
+"P21_2026_jul-Q14",
+"P04_2023_sep-Q12",
+"P11_2024_oct-Q19",
+"P13_2025_feb-Q10",
+"P21_2026_jul-Q15"
+],
+"id": "W6-A9",
+"week": 6,
+"family": "pylist"
+},
+{
+"title": "Tuples, sets and mutability",
+"target": "P14_2025_apr-Q7",
+"trigger": "Set operations: | union, & intersection, - difference, ^ symmetric difference; len(set) counts DISTINCT items; add() puts one in, duplicates vanish; sets are unordered and sorted(s) returns a list. Tuples are immutable and hashable; a list of tuples sorts by first element unless a key/lambda says otherwise.",
+"covers": [
+"P14_2025_apr-Q7",
+"P19_2026_mar-Q21",
+"P19_2026_mar-Q22",
+"P20_2026_may-Q8",
+"P21_2026_jul-Q7",
+"P22_2026_sep-Q5",
+"P18_2025_dec-Q7",
+"P19_2026_mar-Q23",
+"P19_2026_mar-Q24",
+"P20_2026_may-Q5",
+"P22_2026_sep-Q9",
+"P16_2025_aug-Q18",
+"P16_2025_aug-Q19",
+"P16_2025_aug-Q20",
+"P17_2025_oct-Q12",
+"P18_2025_dec-Q6",
+"P14_2025_apr-Q19",
+"P14_2025_apr-Q20",
+"P14_2025_apr-Q21"
+],
+"id": "W7-A1",
+"week": 7,
+"family": "pytuple"
+},
+{
+"title": "Dictionary updates and counting",
+"target": "P16_2025_aug-Q7",
+"trigger": "Trace each update: d[k] = v overwrites, d[k] += 1 needs k to exist, d.get(k, 0) is safe. Dictionary comprehension {k: v for ...} follows the same rules as a list one. Inside a function the dict is shared with the caller (mutable), so an update is visible after the call.",
+"covers": [
+"P16_2025_aug-Q7",
+"P14_2025_apr-Q16",
+"P16_2025_aug-Q4"
+],
+"id": "W7-A2",
+"week": 7,
+"family": "pydict"
+},
+{
+"title": "Matrices and nested lists: diagonals, transpose, columns",
+"target": "P07_2024_feb-Q6",
+"trigger": "m[i][j] indexing; row sums are sum(m[i]), column sums loop over i for a fixed j. Diagonal i == j, anti-diagonal i + j == n-1. Check a property (symmetric, all rows equal, upper triangle zero) with nested loops and a flag set False on the first violation.",
+"covers": [
+"P07_2024_feb-Q6",
+"P08_2024_apr-Q10",
+"P08_2024_apr-Q11",
+"P08_2024_apr-Q14",
+"P10_2024_sep-Q6",
+"P11_2024_oct-Q7",
+"P09_2024_jul-Q18",
+"P09_2024_jul-Q19",
+"P10_2024_sep-Q7",
+"P06_2023_dec-Q19",
+"P07_2024_feb-Q18",
+"P07_2024_feb-Q19",
+"P06_2023_dec-Q20",
+"P06_2023_dec-Q21"
+],
+"id": "W7-A3",
+"week": 7,
+"family": "pymatrix"
+},
+{
+"title": "Lists: aliasing, append/pop/sort and index arithmetic",
+"target": "P08_2024_apr-Q3",
+"trigger": "Track the list after every statement. append adds at the end, pop() removes the last (pop(i) the i-th), extend adds all items, insert shifts the rest right. Aliasing: two names, one list. For fibonacci/accumulating lists, write the first 5 elements by hand and use lst[-1], lst[-2].",
+"covers": [
+"P08_2024_apr-Q3",
+"P11_2024_oct-Q12",
+"P11_2024_oct-Q13",
+"P09_2024_jul-Q12",
+"P09_2024_jul-Q13",
+"P11_2024_oct-Q14",
+"P11_2024_oct-Q15",
+"P11_2024_oct-Q18",
+"P07_2024_feb-Q14",
+"P07_2024_feb-Q15",
+"P08_2024_apr-Q5",
+"P09_2024_jul-Q14",
+"P09_2024_jul-Q15",
+"P10_2024_sep-Q12"
+],
+"id": "W7-A4",
+"week": 7,
+"family": "pylist"
+},
+{
+"title": "Recursive function tracing",
+"target": "P14_2025_apr-Q13",
+"trigger": "Draw the call stack. Base case first: what does f return when the input is smallest? Then expand f(n) one level at a time and substitute. Digits: n % 10 is the last digit, n // 10 the rest. Lists: f(lst[1:]) is the tail, lst[0] the head. Count calls = nodes in the call tree, not just the depth.",
+"covers": [
+"P14_2025_apr-Q13",
+"P14_2025_apr-Q3",
+"P02_2023_apr-Q5",
+"P02_2023_apr-Q8",
+"P16_2025_aug-Q14",
+"P20_2026_may-Q10",
+"P22_2026_sep-Q3",
+"P12_2024_dec-Q8",
+"P18_2025_dec-Q1",
+"P18_2025_dec-Q14",
+"P19_2026_mar-Q1",
+"P19_2026_mar-Q2",
+"P20_2026_may-Q1",
+"P20_2026_may-Q12",
+"P20_2026_may-Q14",
+"P22_2026_sep-Q12",
+"P02_2023_apr-Q24",
+"P04_2023_sep-Q2",
+"P04_2023_sep-Q3",
+"P04_2023_sep-Q13",
+"P06_2023_dec-Q7",
+"P18_2025_dec-Q10",
+"P12_2024_dec-Q19",
+"P12_2024_dec-Q20",
+"P12_2024_dec-Q21"
+],
+"id": "W8-A1",
+"week": 8,
+"family": "pyrec"
+},
+{
+"title": "Classes: methods, attributes, inheritance",
+"target": "P06_2023_dec-Q15",
+"trigger": "obj = C(args) runs __init__ and stores attributes on self. A method call changes self's attributes in place. A subclass inherits everything and a method with the same name overrides it; super().method() runs the parent's version first. Walk the statements in order and keep the attribute values of EACH object separately.",
+"covers": [
+"P06_2023_dec-Q15",
+"P08_2024_apr-Q4",
+"P10_2024_sep-Q5",
+"P08_2024_apr-Q17",
+"P08_2024_apr-Q18",
+"P10_2024_sep-Q17",
+"P10_2024_sep-Q18",
+"P06_2023_dec-Q16"
+],
+"id": "W8-A2",
+"week": 8,
+"family": "pyclass"
+},
+{
+"title": "Exceptions: try / except output",
+"target": "P02_2023_apr-Q10",
+"trigger": "Run the try block line by line: the first statement that raises jumps to the matching except (by type); lines after it in try are skipped. else runs only if no error; finally always runs. Unhandled type -> program stops with a traceback. ZeroDivisionError, IndexError, KeyError, ValueError, TypeError are the usual suspects.",
+"covers": [
+"P02_2023_apr-Q10",
+"P04_2023_sep-Q7"
+],
+"id": "W8-A3",
+"week": 8,
+"family": "pyexc"
+},
+{
+"title": "Dictionaries: frequency, nesting, aggregation",
+"target": "P10_2024_sep-Q16",
+"trigger": "Frequency: d[x] = d.get(x, 0) + 1. Anagram/equality checks compare two frequency dicts. For dict of lists / list of dicts, loop outer then inner, use d[k].append(v) after creating the list. Aggregate with sum(d.values()) or a running total keyed by group.",
+"covers": [
+"P10_2024_sep-Q16",
+"P18_2025_dec-Q9",
+"P08_2024_apr-Q7",
+"P10_2024_sep-Q13",
+"P10_2024_sep-Q14",
+"P14_2025_apr-Q14",
+"P18_2025_dec-Q4",
+"P20_2026_may-Q3",
+"P20_2026_may-Q6",
+"P22_2026_sep-Q13",
+"P22_2026_sep-Q14",
+"P22_2026_sep-Q15",
+"P22_2026_sep-Q16"
+],
+"id": "W8-A4",
+"week": 8,
+"family": "pydict"
+},
+{
+"title": "Sets, tuples and functions: print vs return, scope",
+"target": "P08_2024_apr-Q8",
+"trigger": "Set/tuple operations (union, intersection, immutability errors) inside loops, and functions where print shows a value but return gives it back (None if there is no return). Local names do not change globals; a list/dict passed in IS changed. Evaluate the call, then what is done with the returned value.",
+"covers": [
+"P08_2024_apr-Q8",
+"P10_2024_sep-Q11",
+"P02_2023_apr-Q2",
+"P04_2023_sep-Q6",
+"P08_2024_apr-Q9"
+],
+"id": "W8-A5",
+"week": 8,
+"family": "pyfunc"
+},
+{
+"title": "try / except / finally output tracing",
+"target": "P02_2023_apr-Q20",
+"trigger": "Execution order: try -> (first error jumps to the matching except) -> else if no error -> finally ALWAYS. A return or break inside try still runs finally first. Loops with try: an error skips only that pass if the except is inside the loop. Track what is printed in each block, in order.",
+"covers": [
+"P02_2023_apr-Q20",
+"P20_2026_may-Q7",
+"P06_2023_dec-Q13",
+"P08_2024_apr-Q15",
+"P10_2024_sep-Q15",
+"P18_2025_dec-Q11",
+"P20_2026_may-Q11",
+"P22_2026_sep-Q8",
+"P22_2026_sep-Q11"
+],
+"id": "W9-A1",
+"week": 9,
+"family": "pyexc"
+},
+{
+"title": "File pointer: seek, read and tell",
+"target": "P16_2025_aug-Q10",
+"trigger": "A file has one position pointer. read() returns from the pointer to the end and leaves it at the end, so a second read() gives ''. readline() moves one line, seek(0) rewinds. Mode 'w' truncates the file at open, 'a' appends at the end, 'r+' reads and writes from the start.",
+"covers": [
+"P16_2025_aug-Q10",
+"P16_2025_aug-Q17",
+"P20_2026_may-Q9",
+"P16_2025_aug-Q16"
+],
+"id": "W9-A2",
+"week": 9,
+"family": "pyfile"
+},
+{
+"title": "File writing: modes, newlines, content",
+"target": "P02_2023_apr-Q7",
+"trigger": "write() adds NO newline for you: add \\n yourself; it returns the number of characters. 'w' wipes old content, 'a' keeps it. The file only holds what was flushed/closed, so read it back after closing. Work out the exact lines (and their count) before answering.",
+"covers": [
+"P02_2023_apr-Q7",
+"P04_2023_sep-Q4",
+"P06_2023_dec-Q6",
+"P10_2024_sep-Q9",
+"P12_2024_dec-Q4",
+"P18_2025_dec-Q2",
+"P22_2026_sep-Q7",
+"P08_2024_apr-Q6",
+"P14_2025_apr-Q4",
+"P14_2025_apr-Q11"
+],
+"id": "W9-A3",
+"week": 9,
+"family": "pyfile"
+},
+{
+"title": "Reading files: lines, split and CSV parsing",
+"target": "P02_2023_apr-Q22",
+"trigger": "for line in f gives each line WITH its trailing \\n: strip() it. line.split(',') splits a CSV row into strings: convert with int()/float() before arithmetic. readlines() is a list of lines, len() is the line count. Accumulate per column or per key while looping.",
+"covers": [
+"P02_2023_apr-Q22",
+"P04_2023_sep-Q11",
+"P12_2024_dec-Q13"
+],
+"id": "W9-A4",
+"week": 9,
+"family": "pyfile"
+},
+{
+"title": "Parse a CSV / line file into a nested dict",
+"target": "P06_2023_dec-Q9",
+"trigger": "Open, loop over lines, strip() and split(',') each, then build dict[key] = value or dict[key1][key2]. Create the inner dict if the key is new (if k not in d: d[k] = {}). Convert numeric fields. Trace the first two lines by hand, the rest follow the same rule.",
+"covers": [
+"P06_2023_dec-Q9",
+"P18_2025_dec-Q8",
+"P10_2024_sep-Q8",
+"P08_2024_apr-Q19",
+"P08_2024_apr-Q20"
+],
+"id": "W10-A1",
+"week": 10,
+"family": "pyfile"
+},
+{
+"title": "Exceptions inside functions and loops",
+"target": "P16_2025_aug-Q8",
+"trigger": "Same try/except/finally order as Week 9, but the error can come from an index, key or conversion deep in a function call; it propagates up to the nearest matching except. Execute line by line and note where the first error appears.",
+"covers": [
+"P16_2025_aug-Q8",
+"P12_2024_dec-Q11"
+],
+"id": "W11-A1",
+"week": 11,
+"family": "pyexc"
+},
+{
+"title": "Inheritance, super() and method overriding",
+"target": "P04_2023_sep-Q18",
+"trigger": "Child(Parent): the child object has all parent attributes and methods; a child method with the same name replaces the parent's, super().m() calls the parent's version. __init__ of the child should call super().__init__(...) to set the parent's attributes. Method lookup starts at the child's class.",
+"covers": [
+"P04_2023_sep-Q18",
+"P12_2024_dec-Q5",
+"P16_2025_aug-Q11",
+"P16_2025_aug-Q15",
+"P14_2025_apr-Q17"
+],
+"id": "W11-A2",
+"week": 11,
+"family": "pyclass"
+},
+{
+"title": "Class vs instance variables and counters",
+"target": "P04_2023_sep-Q19",
+"trigger": "A variable defined in the class body is shared by ALL objects (C.count += 1 changes it for everyone); self.x belongs to one object. self.count += 1 on a class variable creates a new instance variable instead. Typical question: how many objects/instances exist, or what each prints after several constructions.",
+"covers": [
+"P04_2023_sep-Q19",
+"P22_2026_sep-Q6",
+"P20_2026_may-Q17",
+"P20_2026_may-Q18",
+"P14_2025_apr-Q18"
+],
+"id": "W11-A3",
+"week": 11,
+"family": "pyclass"
+},
+{
+"title": "Class methods: trace output",
+"target": "P02_2023_apr-Q30",
+"trigger": "Create the objects, then execute each method call in order, updating self's attributes. Keep a small table of every object's attributes. A method that returns a new value does not change self unless it assigns to a self.x.",
+"covers": [
+"P02_2023_apr-Q30",
+"P02_2023_apr-Q29",
+"P14_2025_apr-Q5"
+],
+"id": "W11-A4",
+"week": 11,
+"family": "pyclass"
 }
 ]

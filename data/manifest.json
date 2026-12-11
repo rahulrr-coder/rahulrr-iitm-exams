@@ -23,7 +23,15 @@
    "key": "python",
    "label": "Python",
    "emoji": "\ud83d\udc0d",
-   "weeks": 4
+   "weeks": 12,
+   "focusWeeks": [
+    6,
+    8,
+    9,
+    7,
+    5,
+    11
+   ]
   }
  ]
 }
