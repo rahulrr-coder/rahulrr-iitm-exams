@@ -1,37 +1,38 @@
 {
- "exam": "End Term Jan 2027",
- "carryFrom": "Quiz 2 Dec 2026",
- "shortName": "end-term",
- "examDate": "2027-01-10",
- "subjects": [
-  {
-   "key": "stat1",
-   "label": "Stat 1",
-   "emoji": "\ud83d\udcca",
-   "weeks": 12,
-   "focusWeeks": [
-    12,
-    11,
-    10,
-    9,
-    8,
-    7,
-    6
-   ]
-  },
-  {
-   "key": "python",
-   "label": "Python",
-   "emoji": "\ud83d\udc0d",
-   "weeks": 12,
-   "focusWeeks": [
-    6,
-    8,
-    9,
-    7,
-    5,
-    11
-   ]
-  }
- ]
+  "exam": "End Term Jan 2027",
+  "carryFrom": "Quiz 2 Dec 2026",
+  "shortName": "end-term",
+  "examDate": "2027-01-10",
+  "subjects": [
+    {
+      "key": "stat1",
+      "label": "Stat 1",
+      "emoji": "\ud83d\udcca",
+      "weeks": 12,
+      "focusWeeks": [
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6
+      ]
+    },
+    {
+      "key": "python",
+      "label": "Python",
+      "emoji": "\ud83d\udc0d",
+      "weeks": 12,
+      "focusWeeks": [
+        6,
+        8,
+        9,
+        7,
+        5,
+        11
+      ],
+      "mustShare": 0.35
+    }
+  ]
 }

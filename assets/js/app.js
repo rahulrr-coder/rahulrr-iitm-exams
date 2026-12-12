@@ -264,7 +264,7 @@
     return best;
   }
 
-  function assignTiers(rows, arch) {
+  function assignTiers(rows, arch, share) {
     var byQid = {}, must = {};
     rows.forEach(function (r) { byQid[r.qid] = r; });
     arch.forEach(function (a) {
@@ -272,7 +272,7 @@
       a.target = pickTarget(covered, byQid, byQid[a.target] ? a.target : null) || a.target;
       var picked = {}, n = 0;
       if (byQid[a.target]) { picked[a.target] = 1; n = 1; }
-      var cap = Math.max(1, Math.round(MUST_SHARE * covered.length));
+      var cap = Math.max(1, Math.round((share || MUST_SHARE) * covered.length));
       covered.slice().sort(function (x, y) {
         return byQid[y].d - byQid[x].d || byQid[y].m - byQid[x].m;
       }).forEach(function (q) {
@@ -303,7 +303,7 @@
         archByQid[qid] = a.id;
       });
     });
-    var mustQids = assignTiers(rows, arch);
+    var mustQids = assignTiers(rows, arch, sub.mustShare);
     return { rows: rows, arch: arch, archByQid: archByQid, mustQids: mustQids,
              imgDir: "questions/" + sub.key + "/" };
   }
