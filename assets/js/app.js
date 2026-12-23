@@ -7,6 +7,41 @@
   "use strict";
   try { var th = localStorage.getItem("theme"); if (th) document.documentElement.setAttribute("data-theme", th); } catch (e) {}
 
+  function setupTheme() {
+    var nav = document.querySelector("nav.topnav .inner");
+    if (!nav) return;
+    var root = document.documentElement;
+    var preference = window.matchMedia("(prefers-color-scheme: dark)");
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "nav-theme";
+    function currentTheme() {
+      return root.getAttribute("data-theme") || (preference.matches ? "dark" : "light");
+    }
+    function paint() {
+      var dark = currentTheme() === "dark";
+      button.textContent = dark ? "☀ Light" : "☾ Dark";
+      button.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+    }
+    button.addEventListener("click", function () {
+      var next = currentTheme() === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (e) {}
+      paint();
+    });
+    preference.addEventListener("change", paint);
+    window.addEventListener("storage", function (event) {
+      if (event.key !== "theme") return;
+      if (event.newValue) root.setAttribute("data-theme", event.newValue);
+      else root.removeAttribute("data-theme");
+      paint();
+    });
+    nav.appendChild(button);
+    paint();
+  }
+
+  setupTheme();
+
   var LEGACY_KEY = "endterm-app.v1";   // v1 stored everything under one key
   var MUST_SHARE = 0.6;                // ceiling on how much of an archetype is must-solve
 
@@ -287,7 +322,9 @@
   }
 
   async function loadSubjectData(sub) {
-    var rows = await fetchJSON(sub.file);
+    var rows = (await fetchJSON(sub.file)).filter(function (r) {
+      return sub.key === "python" ? r.p.indexOf("ET ") === 0 : r.p.indexOf("Quiz") === -1;
+    });
     var arch = [];
     try {
       arch = await fetchJSON(sub.archFile);
@@ -297,6 +334,11 @@
     rows.forEach(function (r) {
       r.qid = r.pk + "-" + r.q;
     });
+    var available = new Set(rows.map(function (r) { return r.qid; }));
+    arch = arch.map(function (a) {
+      a.covers = a.covers.filter(function (qid) { return available.has(qid); });
+      return a;
+    }).filter(function (a) { return a.covers.length > 0; });
     var archByQid = {};
     arch.forEach(function (a) {
       a.covers.forEach(function (qid) {
@@ -306,6 +348,17 @@
     var mustQids = assignTiers(rows, arch, sub.mustShare);
     return { rows: rows, arch: arch, archByQid: archByQid, mustQids: mustQids,
              imgDir: "questions/" + sub.key + "/" };
+  }
+
+  function assignmentQuestions(assignment, data) {
+    if (!assignment.archetypes) return [];
+    var byId = new Map(data.arch.map(function (a) { return [a.id, a]; }));
+    return [...new Set(assignment.archetypes.flatMap(function (id) {
+      var a = byId.get(id);
+      return a ? [a.target].concat(a.covers) : [];
+    }))].filter(function (qid) {
+      return !assignment.tier || (assignment.tier === "must") === !!data.mustQids[qid];
+    });
   }
 
   function subjectStats(sub, data, state) {
@@ -434,7 +487,7 @@
     daysLeft: daysLeft, loadState: loadState, saveState: saveState,
     markDone: markDone, markLearned: markLearned, onExternalChange: onExternalChange,
     mergeState: mergeState, pull: pull, push: push, syncOn: syncOn, enableSync: enableSync, onSync: onSync, syncStatus: syncStatus,
-    loadSubjectData: loadSubjectData, subjectStats: subjectStats,
+    loadSubjectData: loadSubjectData, assignmentQuestions: assignmentQuestions, subjectStats: subjectStats,
     rankArchetypes: rankArchetypes, coreCut: coreCut,
     buildTodaysPlan: buildTodaysPlan, weekBadges: weekBadges, todayStr: todayStr
   };

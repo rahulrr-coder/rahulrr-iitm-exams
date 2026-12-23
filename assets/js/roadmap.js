@@ -15,17 +15,23 @@
     if (!sub) return;
     var state = E.loadState();
     var data = await E.loadSubjectData(sub);
+    var planDate = new URLSearchParams(location.search).get("day");
+    var plannedQueue = [];
+    if (planDate) {
+      try {
+        var plan = await fetch("data/study-plan.json").then(function (r) { return r.json(); });
+        var assignment = plan.days.find(function (day) { return day.date === planDate && day.subject === subKey; });
+        if (assignment) plannedQueue = E.assignmentQuestions(assignment, data);
+      } catch (e) { /* Normal weekly practice remains available if the plan cannot load. */ }
+    }
     var dl = E.daysLeft();
     document.getElementById("navDays").innerHTML = dl > 0 ? ("<b>" + dl + "</b> days to End Term") : "End Term week";
 
     function renderStats() {
       var st = E.subjectStats(sub, data, state);
       document.getElementById("overallStats").innerHTML =
-        '<div class="stat"><b>' + st.mustDone + '/' + st.mustQ + '</b><span>must-solve cleared</span></div>' +
-        '<div class="stat"><b>' + st.pctMust + '%</b><span>must-solve done</span></div>' +
-        '<div class="stat"><b>' + st.goodLeft + '</b><span>good backlog</span></div>' +
-        '<div class="stat"><b>' + st.doneQ + '/' + st.totalQ + '</b><span>solved overall</span></div>' +
-        '<div class="stat"><b>' + (data.arch.length || 0) + '</b><span>archetypes</span></div>';
+        '<div class="stat"><b>' + st.doneQ + '/' + st.totalQ + '</b><span>PYQs solved</span></div>' +
+        '<div class="stat"><b>' + (st.totalQ - st.doneQ) + '</b><span>remaining</span></div>';
     }
     renderStats();
 
@@ -55,7 +61,8 @@
     data.rows.forEach(function (r) { (byWeek[r.w] = byWeek[r.w] || []).push(r); });
     var archByWeek = {};
     data.arch.forEach(function (a) { (archByWeek[a.week] = archByWeek[a.week] || []).push(a); });
-    var weeks = Object.keys(byWeek).map(Number).sort(function (a, b) { return a - b; });
+    var weeks = Array.from({ length: sub.weeks }, function (_, i) { return i + 1; });
+    weeks.forEach(function (w) { if (!byWeek[w]) byWeek[w] = []; });
 
     // how many questions in OTHER weeks name this week as a dependency -- the
     // honest measure of what breaks later if you skip a week now
@@ -75,22 +82,10 @@
     tierBar.className = "chips tierchips";
     tierBar.id = "tierChips";
     tierBar.innerHTML =
-      '<button class="chip tier-must" data-t="must" aria-pressed="true">Must-solve</button>' +
-      '<button class="chip tier-good" data-t="good" aria-pressed="false">Good-to-solve</button>' +
-      '<button class="chip" data-t="all" aria-pressed="false">All</button>';
+      '<button class="chip tier-must" data-t="must" aria-pressed="false">Pass 1 · Must-solve</button>' +
+      '<button class="chip tier-good" data-t="good" aria-pressed="false">Pass 2 · Similar practice</button>' +
+      '<button class="chip" data-t="all" aria-pressed="true">All PYQs</button>';
     document.getElementById("chips").after(tierBar);
-
-    var sortWrap = document.createElement("label");
-    sortWrap.className = "sortby";
-    sortWrap.innerHTML = 'Sort <select id="sortBy">' +
-      '<option value="d-">Hardest first</option>' +
-      '<option value="d+">Easiest first</option>' +
-      '<option value="m-">Most marks</option>' +
-      '<option value="m+">Fewest marks</option>' +
-      '<option value="type">Type (SA, MSQ, MCQ)</option>' +
-      '<option value="paper">Paper, newest first</option>' +
-      '</select>';
-    tierBar.after(sortWrap);
 
     var done = state.doneQids[subKey];
     var learned = state.archetypesLearned[subKey];
@@ -98,82 +93,15 @@
     data.rows.forEach(function (r) { rowTier[r.qid] = r.tier; byQidRow[r.qid] = r; });
     data.arch.forEach(function (a) { archById[a.id] = a; });
 
-    /* Family picker. The page groups by week, but a family cuts across weeks —
-       so filtering to one turns the ladder into "every question in the exam
-       that runs on this skeleton", which is the unit you sit down to work.
-       Built here rather than beside the other controls because it counts real
-       questions, and byQidRow is only populated above. Subjects with no family
-       tags never get the control. */
-    var FAMILY = {
-      scan: "single-pass scan", pairwise: "nested pairwise", matrix: "matrix / graph",
-      dict: "dictionary", list: "list building", recursion: "recursion", ref: "reference data",
-      pyexpr: "expressions & types",
-      pybool: "boolean logic",
-      pyflow: "if / elif tracing",
-      pycode: "pick the right code",
-      pydigit: "digit loops",
-      pyloop: "loop tracing",
-      pyfunc: "functions & scope",
-      pyrec: "recursion",
-      pylist: "lists",
-      pytuple: "tuples & sets",
-      pymatrix: "2D lists",
-      pystr: "strings",
-      pydict: "dictionaries",
-      pyexc: "exceptions",
-      pyfile: "files",
-      pyclass: "classes",
-      descriptive: "descriptive", correlation: "correlation", counting: "counting",
-      probability: "probability rules", randomvar: "PMF / CDF", moments: "expectation & variance",
-      discretedist: "binomial / Poisson", contdist: "continuous dists",
-      matrixdet: "matrices & determinants", subspace: "subspace & basis", linearmap: "linear maps",
-      rankaffine: "rank & affine", orthogonal: "orthogonality", mvlimits: "limits & derivatives",
-      tangent: "gradient & tangent plane", optimization: "optimization"
-    };
-
-    var famList = (function () {
-      var seen = {}, out = [];
-      data.arch.forEach(function (a) {
-        if (!a.family || !FAMILY[a.family]) return;
-        if (!seen[a.family]) { seen[a.family] = { id: a.family, n: 0, marks: 0 }; out.push(seen[a.family]); }
-        a.covers.forEach(function (qid) {
-          var r = byQidRow[qid];
-          if (!r) return;
-          seen[a.family].n++;
-          seen[a.family].marks += r.m || 0;
-        });
-      });
-      return out.sort(function (a, b) { return b.marks - a.marks; });
-    })();
-
-    if (famList.length) {
-      var famWrap = document.createElement("label");
-      famWrap.className = "sortby";
-      famWrap.innerHTML = 'Family <select id="famBy">' +
-        '<option value="all">All families</option>' +
-        famList.map(function (f) {
-          return '<option value="' + f.id + '">' + esc(FAMILY[f.id]) + ' (' + f.n + ')</option>';
-        }).join("") +
-        '</select>';
-      tierBar.after(famWrap);   // after Sort was inserted, so it lands before it
-    }
-
     var html = "";
     weeks.forEach(function (w) {
       var wrows = byWeek[w].slice().sort(function (a, b) { return b.d - a.d || (a.pk < b.pk ? -1 : 1); });
       var warch = archByWeek[w] || [];
       var n = wrows.length, m = wrows.reduce(function (a, r) { return a + r.m; }, 0);
-      var avgd = n ? wrows.reduce(function (a, r) { return a + r.d; }, 0) / n : 0;
-      var hi = wrows.filter(function (r) { return r.d >= 4; }).length;
-      var npap = new Set(wrows.map(function (r) { return r.pk; })).size;
-      var alltotal = new Set(data.rows.map(function(r){return r.pk;})).size;
-
       html += '<section class="week" id="w' + w + '" data-week="' + w + '">';
       html += '<div class="wk-head"><span class="wk-n">W' + w + '</span><h2 class="wk-t">Week ' + w + '</h2>' +
-        '<div class="wk-meta"><span><b>' + n + '</b> questions</span><span><b>' + Math.round(m) + '</b> marks</span>' +
-        '<span>avg difficulty <b>' + avgd.toFixed(1) + '</b></span><span><b>' + hi + '</b> at 4&ndash;5</span>' +
-        '<span>in <b>' + npap + '</b>/' + alltotal + ' papers</span></div></div>';
-      html += '<div class="wk-prog"><i data-prog="' + w + '"></i></div>';
+        '<div class="wk-meta"><span><b>' + n + '</b> questions</span><span><b>' + Math.round(m) + '</b> marks</span></div></div>';
+      html += '<div class="wk-prog"><i data-prog="' + w + '"></i></div><div class="week-actions"><a class="resume-week" href="#w' + w + '">Continue practice →</a><a class="week-notes-link" href="notes.html#' + subKey + '-w' + w + '">Week ' + w + ' notes →</a></div>';
 
       // What's tested: the week's patterns, heaviest first, so with limited
       // days you can see where the marks actually are before opening a card.
@@ -224,15 +152,14 @@
               esc(qid.split("-").pop()) + '</a>';
           }).join("");
           html += '<div class="archcard' + (isLearned ? " learned" : "") + '" id="arch-' + a.id + '"' +
-            (a.family ? ' data-fam="' + a.family + '"' : "") + '>' +
+            '>' +
             '<div class="ahead"><span class="an">' + a.id + '</span><div style="flex:1">' +
             '<h4>' + esc(a.title) + '</h4>' +
             '<p class="trigger">' + esc(a.trigger) + '</p>' +
             '<p class="target">Solve with help: <a class="tlink" href="#q/' + esc(a.target) + '">' +
             esc(byQidRow[a.target] ? (byQidRow[a.target].p + " " + byQidRow[a.target].q) : a.target) +
             '</a> <span class="hint">opens the question</span></p>' +
-            '<div class="coverhead">Then solve cold &mdash; <b>' + nMust + ' must</b>' +
-            (a.covers.length - nMust ? ', ' + (a.covers.length - nMust) + ' good' : '') + '</div>' +
+            '<div class="coverhead">Practice set &middot; <b>' + a.covers.length + ' PYQs</b></div>' +
             '<div class="covers">' + coverChips + '</div>' +
             '</div><button class="learntgl" data-arch="' + a.id + '">' + (isLearned ? "✓ Learned" : "Mark learned") + '</button></div>' +
             '</div>';
@@ -240,6 +167,10 @@
         html += '</div>';
       }
 
+      if (!n) {
+        html += '<p class="empty-week">No scored End Term PYQs in the available papers for this week.</p></section>';
+        return;
+      }
       html += '<table class="tbl"><thead><tr><th></th><th>Paper &middot; Q</th><th>Type</th><th class="h-mk">Mk</th><th>Diff</th><th>Tier</th><th>What it tests</th></tr></thead><tbody>';
       wrows.forEach(function (r) {
         var pillCls = r.t === "MSQ" ? "pill msq" : "pill";
@@ -247,10 +178,9 @@
         var archBadge = archId ? '<a class="arch" href="#arch-' + archId + '" data-jump="' + archId + '">' + archId + '</a>' : "";
         var depHtml = (r.aw || []).map(function (aw) { return '<span class="dep">W' + aw + '</span>'; }).join("");
         var isDone = !!done[r.qid];
-        var rowFam = archId && archById[archId] ? archById[archId].family : null;
         html += '<tr class="q' + (isDone ? " done" : "") + '" data-id="' + esc(r.qid) + '" data-d="' + r.d + '" data-tier="' + r.tier +
           '" data-m="' + r.m + '" data-t="' + esc(r.t) + '" data-pk="' + esc(r.pk) + '"' +
-          (rowFam ? ' data-fam="' + rowFam + '"' : "") + '>' +
+          '>' +
           '<td class="c-chk"><input type="checkbox" aria-label="mark ' + esc(r.p) + ' ' + esc(r.q) + ' solved"' + (isDone ? " checked" : "") + '></td>' +
           '<td class="c-ref"><a class="qlink" href="#q/' + esc(r.qid) + '"><span class="pap">' + esc(r.p) + '</span> <span class="qn">' + esc(r.q) + '</span></a></td>' +
           '<td><span class="' + pillCls + '">' + esc(r.t) + '</span></td>' +
@@ -270,9 +200,16 @@
         var rs = s.querySelectorAll("tr.q"), d = s.querySelectorAll("tr.q.done").length;
         var bar = s.querySelector("[data-prog]");
         if (bar) bar.style.width = (rs.length ? 100 * d / rs.length : 0) + "%";
-        var ms = s.querySelectorAll('tr.q[data-tier="must"]').length;
-        var md = s.querySelectorAll('tr.q[data-tier="must"].done').length;
+        var ms = rs.length;
+        var md = d;
         allM += ms; allD += md;
+        var resume = s.querySelector(".resume-week");
+        var pending = Array.from(rs).find(function (r) { return !r.classList.contains("done"); });
+        if (resume) {
+          resume.href = pending ? "#q/" + pending.dataset.id : "#w" + s.dataset.week;
+          resume.textContent = pending ? "Continue practice →" : "All PYQs solved ✓";
+          resume.hidden = !rs.length;
+        }
         var chip = document.querySelector('#chips .chip[data-w="' + s.dataset.week + '"]');
         if (chip) {
           chip.classList.toggle("done-all", ms > 0 && md === ms);   // green = must-solve cleared
@@ -303,29 +240,19 @@
       });
     });
 
-    var hideDone = document.getElementById("hideDone");
-    var curTier = "must";
-    var curFam = "all";
+    var curTier = new URLSearchParams(location.search).get("tier") || "must";
+    document.querySelectorAll("#tierChips .chip").forEach(function (c) { c.setAttribute("aria-pressed", String(c.dataset.t === curTier)); });
     function applyDone() {
       document.querySelectorAll("tr.q").forEach(function (tr) {
-        var hidden = (hideDone.checked && tr.classList.contains("done")) ||
-                     (curTier !== "all" && tr.dataset.tier !== curTier) ||
-                     (curFam !== "all" && tr.dataset.fam !== curFam);
+        var hidden = curTier !== "all" && tr.dataset.tier !== curTier;
         tr.style.display = hidden ? "none" : "";
       });
       // archetype cards are a Round-1 tool; they only clutter the good backlog
       document.querySelectorAll(".archgrid").forEach(function (g) {
         g.style.display = curTier === "good" ? "none" : "";
       });
-      // a family filter applies to the cards too, or the week still opens with
-      // every pattern it has and only the table underneath is the one family
-      document.querySelectorAll(".archcard").forEach(function (c) {
-        c.style.display = (curFam !== "all" && c.dataset.fam !== curFam) ? "none" : "";
-      });
       filterWeek();
     }
-    hideDone.addEventListener("change", applyDone);
-
     var cur = "all";
     function filterWeek() {
       document.querySelectorAll("section.week").forEach(function (s) {
@@ -333,37 +260,8 @@
         // with a tier filter on, an empty week is noise -- this is what makes
         // "Good-to-solve + All weeks" read as the cross-week backlog
         var anyRows = s.querySelectorAll("tr.q:not([style*='none'])").length > 0;
-        var mayEmpty = curTier !== "all" || curFam !== "all";
+        var mayEmpty = curTier !== "all" && cur === "all";
         s.style.display = (onWeek && (!mayEmpty || anyRows)) ? "" : "none";
-      });
-    }
-
-    // Re-order rows in place rather than re-rendering, so ticks and listeners survive
-    var TYPE_ORDER = { SA: 0, MSQ: 1, MCQ: 2 };
-    function applySort() {
-      var mode = document.getElementById("sortBy").value;
-      document.querySelectorAll("section.week tbody").forEach(function (tb) {
-        var rows = Array.prototype.slice.call(tb.querySelectorAll("tr.q"));
-        rows.sort(function (a, b) {
-          var ad = +a.dataset.d, bd = +b.dataset.d, am = +a.dataset.m, bm = +b.dataset.m;
-          switch (mode) {
-            case "d+": return ad - bd || bm - am;
-            case "m-": return bm - am || bd - ad;
-            case "m+": return am - bm || bd - ad;
-            case "type": return (TYPE_ORDER[a.dataset.t] - TYPE_ORDER[b.dataset.t]) || bd - ad;
-            case "paper": return (a.dataset.pk < b.dataset.pk ? 1 : -1);
-            default: return bd - ad || (a.dataset.pk < b.dataset.pk ? -1 : 1);
-          }
-        });
-        rows.forEach(function (r) { tb.appendChild(r); });
-      });
-    }
-    document.getElementById("sortBy").addEventListener("change", applySort);
-
-    if (document.getElementById("famBy")) {
-      document.getElementById("famBy").addEventListener("change", function () {
-        curFam = this.value;
-        applyDone();
       });
     }
 
@@ -400,12 +298,6 @@
     data.rows.forEach(function (r) { rowByQid[r.qid] = r; });
 
     // same ordering the ladder uses, so prev/next matches what you see
-    var weekOrder = {};
-    weeks.forEach(function (w) {
-      weekOrder[w] = byWeek[w].slice().sort(function (a, b) {
-        return b.d - a.d || (a.pk < b.pk ? -1 : 1);
-      }).map(function (r) { return r.qid; });
-    });
 
     var qview = document.createElement("div");
     qview.id = "qview";
@@ -483,38 +375,43 @@
       if (!r) { location.hash = ""; return; }
       // the queue follows the tier filter on the ladder (Must-solve by default), and
       // Next jumps to the next UNSOLVED question in it
-      var queue = (weekOrder[r.w] || []).filter(function (id) {
+      var weekRows = document.querySelectorAll('#w' + r.w + ' tr.q');
+      var queue = Array.from(weekRows, function (tr) { return tr.dataset.id; }).filter(function (id) {
         return id === qid || curTier === "all" || rowByQid[id].tier === curTier;
       });
+      var inPlan = plannedQueue.includes(qid);
+      if (inPlan) queue = plannedQueue;
+      var backHref = inPlan ? "plan.html#date-" + planDate : "#w" + r.w;
       var i = queue.indexOf(qid);
       var prev = i > 0 ? queue[i - 1] : null;
       var next = null;
       for (var k = i + 1; k < queue.length; k++) {
         if (!state.doneQids[subKey][queue[k]]) { next = queue[k]; break; }
       }
+      if (!next) {
+        for (var k = 0; k < i; k++) {
+          if (!state.doneQids[subKey][queue[k]]) { next = queue[k]; break; }
+        }
+      }
       var left = queue.filter(function (id) { return id !== qid && !state.doneQids[subKey][id]; }).length;
-      var archId = data.archByQid[qid];
       var isDone = !!state.doneQids[subKey][qid];
 
       qview.innerHTML =
         '<div class="qpage">' +
           '<div class="qnav">' +
-            '<a class="back" href="#w' + r.w + '">&larr; Week ' + r.w + ' ladder</a>' +
+            '<a class="back" href="' + esc(backHref) + '">&larr; ' + (inPlan ? 'Daily plan' : 'Week ' + r.w) + '</a>' +
+            '<a class="back" href="notes.html#' + subKey + '-w' + r.w + '">Week notes</a>' +
             '<span class="spacer"></span>' +
             '<span class="qpos">' + (i + 1) + ' of ' + queue.length + ' &middot; ' + left + ' unsolved left</span>' +
             (prev ? '<a class="pn" data-nav="prev" href="#q/' + esc(prev) + '">&larr; Prev</a>'
                   : '<span class="pn off">&larr; Prev</span>') +
             (next ? '<a class="pn" data-nav="next" href="#q/' + esc(next) + '">Next unsolved &rarr;</a>'
-                  : '<a class="pn" data-nav="next" href="#w' + r.w + '">Week done &#10003;</a>') +
+                  : '<a class="pn" data-nav="next" href="' + esc(backHref) + '">' + (inPlan ? 'Back to plan' : 'Back to week') + '</a>') +
           '</div>' +
           '<div class="qhead">' +
             '<span class="tier t-' + r.tier + '">' + r.tier + '</span>' +
             '<span class="pap">' + esc(r.p) + '</span><span class="qn">' + esc(r.q) + '</span>' +
             '<span class="pill' + (r.t === "MSQ" ? " msq" : "") + '">' + esc(r.t) + '</span>' +
-            '<span class="mk">' + (r.m % 1 === 0 ? r.m : r.m.toFixed(1)) + ' marks</span>' +
-            '<span class="wk">W' + r.w + '</span>' +
-            '<span class="dd d' + r.d + '">difficulty ' + r.d + '</span>' +
-            (archId ? '<a class="arch" href="#arch-' + archId + '">' + archId + '</a>' : "") +
           '</div>' +
           '<figure class="qimg"><img src="' + data.imgDir + encodeURIComponent(qid) + '.webp" ' +
             'alt="' + esc(r.p + " " + r.q) + ' as printed in the question paper">' +
@@ -542,9 +439,10 @@
       });
       qview.querySelectorAll(".qactions button").forEach(function (btn) {
         btn.addEventListener("click", function () {
-          if (btn.dataset.act === "got") setDone(qid, true);
+          setDone(qid, btn.dataset.act === "got");
           var nx = qview.querySelector('[data-nav="next"]');
-          location.hash = nx ? nx.getAttribute("href") : "#w" + r.w;
+          if (nx) nx.click();
+          else location.hash = "#w" + r.w;
         });
       });
       qview.querySelector(".qdone input").addEventListener("change", function () {
@@ -695,7 +593,7 @@
     var focus = sub.focusWeeks && sub.focusWeeks.length ? String(sub.focusWeeks[0]) : null;
     var start = saved && (saved === "all" || byWeek[saved]) ? saved : (focus && byWeek[focus] ? focus : "all");
     setWeek(start);
-    syncCovers(); prog(); applyDone(); applySort(); route();
+    syncCovers(); prog(); applyDone(); route();
   }
 
   main();

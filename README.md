@@ -1,29 +1,26 @@
-# IITM End Term trainer — Stat 1 (Sun 10 Jan 2027, weeks 1–12) and Python weeks 1–12
+# IITM End Term study tracker
 
-Static site (no build step). Every past question that falls inside Quiz 1 scope is clustered into **archetypes**
-(solving techniques), split into **must-solve** and **good-to-solve**, and shown as the real question image with the
-answer hidden until you ask. Progress is stored in the browser (and synced by the optional Netlify function).
+Practice every available scored End Term PYQ by week and solving pattern for the January 10, 2027 exam. The original question images have answers hidden until revealed. Progress is saved in the browser and can be exported or synced.
 
-| Subject | Questions | Archetypes | Source |
-|---|---|---|---|
-| Stat 1 weeks 1–9 | 92 | 40 | End Term PYQs (quizpractice.space); W9 kept in case Quiz 2 covers random variables |
-| Python weeks 1–12 | 398 | 45 | all Quiz 1 + End Term PYQs since 2023 (weeks 1–11 have questions; W12 has none) |
+| Subject | End Term questions | Papers | Coverage |
+|---|---:|---:|---|
+| Statistics 1 | 187 | 12 | Aug 2022 – Sep 2026 |
+| Python | 213 | 11 | Apr 2023 – Sep 2026 |
+
+The underlying bank retains older quiz questions; the study screens select End Term questions only. Each available question is linked to an archetype, with a target for pattern learning and a complete practice set. Weeks with no questions in the available papers are labelled accordingly. Week tags and difficulty are curated estimates.
 
 ## Pages
-- `index.html` dashboard and daily plan · `core.html` every archetype ranked by marks (the minimum set)
-- `cram.html` week-by-week formula sheet · `stat1.html`, `python.html` week ladders, archetype cards, question view
 
-## Data
-`data/<subject>.json` rows (`pk,q,t,m,w,c,d,a,s`) · `data/<subject>_archetypes.json` · `data/manifest.json` (exam name, date, subjects).
-Images are in `questions/<subject>/`; option letters are neutralised and the answer key and footer are painted out.
+- `index.html`: progress and week navigation
+- `stat1.html`, `python.html`: week ladders, archetypes and question view
+- `core.html`: ranked pattern index
+- `cram.html`, `notes.html`: revision references
 
-## Tools (run from the repo root)
-- `tools/extract.py` — Stat 1 PDFs → images + rows. `PDF_ROOT=<folder with Stat 1 papers>`
-- `tools/extract_python.py <PYQ root> <raw.json>` — Python PDFs → images + raw answer keys (`PAPERS=a-b` to run a slice)
-- `tools/build_python.py` — classified Python questions → `data/python*.json`
-- `tools/build_python_all.py` — rebuilds data/python.json + W5–11 Python archetypes (keeps the hand-written W1–4 ones)
-- `tools/build_cram.py` — one-shot Quiz 1 cram migration (refuses to rerun)
-- `tools/add_quiz2_cram.py` — one-shot: appends the Stat 1 W5–W9 lessons to `cram.html`
-- `tools/build_notes.py` — renders `notes/*.md` into `notes.html`
+## Data and extraction
 
-Archetypes and week tags are AI-generated judgement calls, not an official grouping.
+`data/<subject>.json` contains question rows, `data/<subject>_archetypes.json` contains pattern groups, and `data/manifest.json` configures the exam and focus weeks. Original redacted question crops are stored in `questions/<subject>/`.
+
+- `tools/extract.py`: Statistics PDFs → question images (`PDF_ROOT` sets the source folder)
+- `tools/extract_python.py <PYQ root> <raw.json>`: Python PDFs → images and raw answers
+- `tools/build_python.py`, `tools/build_python_all.py`: Python classification and pattern data
+- `tools/build_notes.py`: Markdown notes → `notes.html`

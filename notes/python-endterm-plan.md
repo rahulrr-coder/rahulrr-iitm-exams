@@ -36,17 +36,19 @@ W6 to W9 carry 75% of the marks. No past End Term question was tagged W12 (panda
 - W9: try/except/finally output order, file write formatting, file seek then read.
 - W11: class variable vs instance variable, super() calls.
 
-## Schedule (4 h/week cap, about 6 h in exam weeks)
-| Dates | Do |
-|---|---|
-| Dec 8-14 | W6 patterns on paper. Past OPPE set in the portal compiler (1 problem a day) |
-| Dec 15-21 | W8: recursion tracing and classes. 1 OPPE set |
-| Dec 22-28 | W9 try/except and files, W7 nested lists and sets. 2 OPPE sets, aim 80 or more |
-| Dec 29-Jan 3 | OPPE only: stand + GMeet test, clear desk, submit after each answer. **Jan 3 = OPPE 2** |
-| Jan 4-9 | End Term papers, timed: 2026 Sep, 2026 May, 2025 Dec, 2025 Aug. W11 classes, W5 and W3 tracing. Redo every miss |
-| Jan 10 | End Term. Trace every snippet on paper, one line at a time |
+## Two-pass End Term schedule
 
-Reference solutions to the OPPE sets unlock on the portal on Dec 31, so review those the day they unlock.
+Use the [daily study plan](plan.html) for the exact assigned patterns.
+
+| Dates | Assignment |
+|---|---|
+| Dec 23–25 | Pass 1: 77 must-solve questions across the available weeks. Learn each solving method and move on. |
+| Dec 30–Jan 2 | Pass 2: 136 similar questions. Trace variations using the same methods. |
+| Jan 7 | Timed Python full paper and error review. |
+| Jan 9 | Mixed review and unfinished patterns. |
+| Jan 10 | End Term. Trace each snippet on paper. |
+
+Reference solutions to the OPPE sets unlock on the portal on Dec 31.
 
 ## Rules that save marks
 1. Trace on paper with a variable table. Do not run it in your head.

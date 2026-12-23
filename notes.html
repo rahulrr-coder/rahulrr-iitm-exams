@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/style.css?v=12">
+<link rel="stylesheet" href="assets/css/style.css?v=18">
 <style>
 .wrap.notes{max-width:900px}
 .noteshead{padding:30px 0 10px}
@@ -69,26 +69,28 @@
   .md{font-size:11pt;color:#000}
 }
 </style>
+<link rel="stylesheet" href="assets/css/notes.css">
 </head>
 <body>
 <nav class="topnav"><div class="inner">
 <a class="brand" href="index.html">IITM Exams</a>
-<a class="tab" href="index.html">Dashboard</a>
-<a class="tab" href="core.html">Core</a>
-<a class="tab" href="cram.html">Cram</a>
-<a class="tab" href="stat1.html">Stat 1</a>
+<a class="tab" href="index.html">Home</a>
+<a class="tab" href="plan.html">Plan</a>
 <a class="tab" href="python.html">Python</a>
+<a class="tab" href="stat1.html">Stat 1</a>
 <a class="tab active" href="notes.html">Notes</a>
 <div class="spacer"></div>
 <div class="daysleft" id="navDays">&mdash; days to End Term</div>
 </div></nav>
 <div class="wrap notes">
 <header class="noteshead">
-<p class="kicker">IITM BS &middot; Stat 1 Quiz 2 &middot; Sat 5 Dec 2026 &middot; weeks 5&ndash;8 (+ 1&ndash;4 review)</p>
+<p class="kicker">IITM BS · End Term · 10 Jan 2027</p>
 <h1>Crib sheets</h1>
-<p class="lede">The four revision sheets, rendered from the markdown in <code>notes/</code>. Read the crib sheet while you revise; read the <strong>must-know</strong> sheet last, right before you walk in.</p>
+<p class="lede">Choose a subject and week. Read the concepts and solving patterns, then practice the questions for your current pass.</p>
 </header>
-<div class="notesctl">
+<div id="weekNav" class="week-nav" aria-label="Week notes"></div>
+<details class="full-references"><summary>Full crib sheets and reference material</summary>
+<div id="fullSheetLinks" class="notesctl">
 <a href="#stat1-endterm-plan">📊 Stat 1 &middot; end term plan</a>
 <a href="#stat1-endterm-guide">📊 Stat 1 &middot; end term guide</a>
 <a href="#stat1-daily-revision">📊 Stat 1 &middot; daily cards</a>
@@ -101,13 +103,15 @@
 <span class="sp"></span>
 <button id="tPrint">Print</button>
 </div>
-<section class="sheet s-stat1" id="stat1-endterm-plan">
+</details>
+<div id="weekNotes" class="weekly-reader">Loading week notes…</div>
+<section hidden class="sheet s-stat1" id="stat1-endterm-plan">
 <div class="sheeth">
 <h2>📊 Stat 1</h2>
 <span class="kind">End Term plan</span>
 <span class="sp"></span>
 <span class="src">notes/stat1-endterm-plan.md</span>
-<span class="blurb">Grade maths for Quiz 2 = 23, where the marks are, 5-week schedule</span>
+<span class="blurb">Grade maths for Quiz 2 = 23, where the marks are, two-pass schedule</span>
 </div>
 <div class="md">
 <h1>Stat 1 End Term: plan (Sun 10 Jan 2027)</h1>
@@ -213,42 +217,38 @@
 </tbody>
 </table>
 <p>W10 to W12 are 223 marks (47%) and none of it was on Quiz 2, so none of it was tested against you yet. That is the cheapest place to gain.</p>
-<h2>Schedule (about 5 h/week; Dec 8 to Jan 9 is 5 weeks)</h2>
+<h2>Two-pass End Term schedule</h2>
+<p>Use the <a href="plan.html">daily study plan</a> for the exact assigned patterns.</p>
 <table>
 <thead>
 <tr>
-<th>Week</th>
-<th>Do</th>
+<th>Dates</th>
+<th>Assignment</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Dec 8-14</td>
-<td>W12: cram, then every archetype W12-A1 to A7 (must-solves first). W11: A1, A2, A4</td>
+<td>Dec 26–29</td>
+<td>Pass 1: 97 must-solve questions across Weeks 1–12. Learn each solving method and move on.</td>
 </tr>
 <tr>
-<td>Dec 15-21</td>
-<td>W11 rest (A3, A5, A6). W10 all five archetypes. Redo every miss</td>
+<td>Jan 3–6</td>
+<td>Pass 2: 90 similar questions. Recall the same methods and practice variations.</td>
 </tr>
 <tr>
-<td>Dec 22-28</td>
-<td>W9 (PMF/CDF) and W8 (A4 total probability + Bayes first). One full paper, timed (45 min)</td>
+<td>Jan 8</td>
+<td>Timed Statistics full paper and error review.</td>
 </tr>
 <tr>
-<td>Dec 29-Jan 4</td>
-<td>W6/W7 must-solves, W3 and W1 free marks, W4 correlation. Two full papers, timed</td>
-</tr>
-<tr>
-<td>Jan 5-9</td>
-<td>Full papers only: 2026 May, 2025 Dec, 2025 Aug. Must-know sheet. Hall ticket and centre route</td>
+<td>Jan 9</td>
+<td>Mixed review and unfinished patterns.</td>
 </tr>
 <tr>
 <td>Jan 10</td>
-<td>Read the "Useful data" box first. Obey the rounding rule. Scale Poisson rates</td>
+<td>End Term. Read the useful-data box and obey the rounding rule.</td>
 </tr>
 </tbody>
 </table>
-<p>Python OPPE 2 is on Jan 3, so keep the Python hours separate from this.</p>
 <h2>Rules that save marks</h2>
 <ol>
 <li>Over half the paper is exact-number short answer: write the arithmetic down.</li>
@@ -259,7 +259,7 @@
 </ol>
 </div>
 </section>
-<section class="sheet s-stat1" id="stat1-endterm-guide">
+<section hidden class="sheet s-stat1" id="stat1-endterm-guide">
 <div class="sheeth">
 <h2>📊 Stat 1</h2>
 <span class="kind">End Term guide</span>
@@ -613,7 +613,7 @@ r = 21/√460 = <strong>0.979 ≈ 0.98</strong> ✅ strong positive</p>
 </ul>
 </div>
 </section>
-<section class="sheet s-stat1" id="stat1-daily-revision">
+<section hidden class="sheet s-stat1" id="stat1-daily-revision">
 <div class="sheeth">
 <h2>📊 Stat 1</h2>
 <span class="kind">Daily cards</span>
@@ -761,7 +761,7 @@ r = 21/√460 = <strong>0.979 ≈ 0.98</strong> ✅ strong positive</p>
 </ol>
 </div>
 </section>
-<section class="sheet s-stat1" id="stat1-crib">
+<section hidden class="sheet s-stat1" id="stat1-crib">
 <div class="sheeth">
 <h2>📊 Stat 1</h2>
 <span class="kind">Crib sheet</span>
@@ -1038,7 +1038,7 @@ Scales: nominal &lt; ordinal &lt; interval (no true zero) &lt; ratio (true zero)
 <p><strong>Pass mark for yourself:</strong> every ★ solved cold, plus 80% of rows 1–7, by Thursday 3 Dec.</p>
 </div>
 </section>
-<section class="sheet s-stat1" id="stat1-mustknow">
+<section hidden class="sheet s-stat1" id="stat1-mustknow">
 <div class="sheeth">
 <h2>📊 Stat 1</h2>
 <span class="kind">Must-know</span>
@@ -1085,13 +1085,13 @@ at least one (indep.) = 1 − Π(1 − pi)  exactly one of two = p1(1−p2) + (1
 <p>You've done 60 on Quiz 1 with less. Go get the 80.</p>
 </div>
 </section>
-<section class="sheet s-python" id="python-endterm-plan">
+<section hidden class="sheet s-python" id="python-endterm-plan">
 <div class="sheeth">
 <h2>🐍 Python</h2>
 <span class="kind">End Term plan</span>
 <span class="sp"></span>
 <span class="src">notes/python-endterm-plan.md</span>
-<span class="blurb">Grade maths (OPPE 2, End Term), where the marks are, schedule to Jan 10</span>
+<span class="blurb">Grade maths (OPPE 2, End Term), where the marks are, two-pass schedule</span>
 </div>
 <div class="md">
 <h1>Python End Term: plan (Sun 10 Jan 2027)</h1>
@@ -1211,42 +1211,39 @@ at least one (indep.) = 1 − Π(1 − pi)  exactly one of two = p1(1−p2) + (1
 <li>W9: try/except/finally output order, file write formatting, file seek then read.</li>
 <li>W11: class variable vs instance variable, super() calls.</li>
 </ul>
-<h2>Schedule (4 h/week cap, about 6 h in exam weeks)</h2>
+<h2>Two-pass End Term schedule</h2>
+<p>Use the <a href="plan.html">daily study plan</a> for the exact assigned patterns.</p>
 <table>
 <thead>
 <tr>
 <th>Dates</th>
-<th>Do</th>
+<th>Assignment</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Dec 8-14</td>
-<td>W6 patterns on paper. Past OPPE set in the portal compiler (1 problem a day)</td>
+<td>Dec 23–25</td>
+<td>Pass 1: 77 must-solve questions across the available weeks. Learn each solving method and move on.</td>
 </tr>
 <tr>
-<td>Dec 15-21</td>
-<td>W8: recursion tracing and classes. 1 OPPE set</td>
+<td>Dec 30–Jan 2</td>
+<td>Pass 2: 136 similar questions. Trace variations using the same methods.</td>
 </tr>
 <tr>
-<td>Dec 22-28</td>
-<td>W9 try/except and files, W7 nested lists and sets. 2 OPPE sets, aim 80 or more</td>
+<td>Jan 7</td>
+<td>Timed Python full paper and error review.</td>
 </tr>
 <tr>
-<td>Dec 29-Jan 3</td>
-<td>OPPE only: stand + GMeet test, clear desk, submit after each answer. <strong>Jan 3 = OPPE 2</strong></td>
-</tr>
-<tr>
-<td>Jan 4-9</td>
-<td>End Term papers, timed: 2026 Sep, 2026 May, 2025 Dec, 2025 Aug. W11 classes, W5 and W3 tracing. Redo every miss</td>
+<td>Jan 9</td>
+<td>Mixed review and unfinished patterns.</td>
 </tr>
 <tr>
 <td>Jan 10</td>
-<td>End Term. Trace every snippet on paper, one line at a time</td>
+<td>End Term. Trace each snippet on paper.</td>
 </tr>
 </tbody>
 </table>
-<p>Reference solutions to the OPPE sets unlock on the portal on Dec 31, so review those the day they unlock.</p>
+<p>Reference solutions to the OPPE sets unlock on the portal on Dec 31.</p>
 <h2>Rules that save marks</h2>
 <ol>
 <li>Trace on paper with a variable table. Do not run it in your head.</li>
@@ -1257,7 +1254,7 @@ at least one (indep.) = 1 − Π(1 − pi)  exactly one of two = p1(1−p2) + (1
 </ol>
 </div>
 </section>
-<section class="sheet s-python" id="python-w5-12-revision">
+<section hidden class="sheet s-python" id="python-w5-12-revision">
 <div class="sheeth">
 <h2>🐍 Python</h2>
 <span class="kind">W5-12 daily sheet</span>
@@ -1444,7 +1441,7 @@ at least one (indep.) = 1 − Π(1 − pi)  exactly one of two = p1(1−p2) + (1
 <p>OPPE 2 is Sun 3 Jan 2027 (must be at least 40): keep one <strong>coding</strong> problem a day in the portal compiler alongside this sheet. Schedule and grade maths: see the <em>Python End Term plan</em> sheet.</p>
 </div>
 </section>
-<section class="sheet s-python" id="python-crib">
+<section hidden class="sheet s-python" id="python-crib">
 <div class="sheeth">
 <h2>🐍 Python</h2>
 <span class="kind">Crib sheet</span>
@@ -1862,7 +1859,7 @@ BRANCHES  elif chain  -&gt; FIRST true wins, rest skipped, at most one fires
 <p>Log every slip — what you thought, what it actually was — in <code>Stat1/error_log.md</code> (or start a <code>Python/error_log.md</code> beside it). Tracing errors repeat unless they're written down.</p>
 </div>
 </section>
-<section class="sheet s-python" id="python-mustknow">
+<section hidden class="sheet s-python" id="python-mustknow">
 <div class="sheeth">
 <h2>🐍 Python</h2>
 <span class="kind">Must-know</span>
@@ -1925,14 +1922,7 @@ while n &gt; 0:            # input 0 -&gt; body never runs
 </div>
 </section>
 </div>
-<script>
-(function(){
-  var b=document.getElementById("tPrint");
-  if(b) b.addEventListener("click",function(){window.print();});
-  var d=new Date("2026-12-05T09:00:00"), n=new Date();
-  var dl=Math.ceil((d-n)/864e5), el=document.getElementById("navDays");
-  if(el) el.innerHTML = dl>0 ? ("<b>"+dl+"</b> days to End Term") : "End Term day";
-})();
-</script>
+<script src="assets/js/app.js?v=18"></script>
+<script src="assets/js/notes.js"></script>
 </body>
 </html>

@@ -29,17 +29,17 @@ Grade bands are estimates; real cutoffs are set per term. **Realistic goal: C, s
 
 W10 to W12 are 223 marks (47%) and none of it was on Quiz 2, so none of it was tested against you yet. That is the cheapest place to gain.
 
-## Schedule (about 5 h/week; Dec 8 to Jan 9 is 5 weeks)
-| Week | Do |
-|---|---|
-| Dec 8-14 | W12: cram, then every archetype W12-A1 to A7 (must-solves first). W11: A1, A2, A4 |
-| Dec 15-21 | W11 rest (A3, A5, A6). W10 all five archetypes. Redo every miss |
-| Dec 22-28 | W9 (PMF/CDF) and W8 (A4 total probability + Bayes first). One full paper, timed (45 min) |
-| Dec 29-Jan 4 | W6/W7 must-solves, W3 and W1 free marks, W4 correlation. Two full papers, timed |
-| Jan 5-9 | Full papers only: 2026 May, 2025 Dec, 2025 Aug. Must-know sheet. Hall ticket and centre route |
-| Jan 10 | Read the "Useful data" box first. Obey the rounding rule. Scale Poisson rates |
+## Two-pass End Term schedule
 
-Python OPPE 2 is on Jan 3, so keep the Python hours separate from this.
+Use the [daily study plan](plan.html) for the exact assigned patterns.
+
+| Dates | Assignment |
+|---|---|
+| Dec 26–29 | Pass 1: 97 must-solve questions across Weeks 1–12. Learn each solving method and move on. |
+| Jan 3–6 | Pass 2: 90 similar questions. Recall the same methods and practice variations. |
+| Jan 8 | Timed Statistics full paper and error review. |
+| Jan 9 | Mixed review and unfinished patterns. |
+| Jan 10 | End Term. Read the useful-data box and obey the rounding rule. |
 
 ## Rules that save marks
 1. Over half the paper is exact-number short answer: write the arithmetic down.

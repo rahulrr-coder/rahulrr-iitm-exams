@@ -12,12 +12,12 @@ OUT = os.path.join(ROOT, "notes.html")
 
 # order on the page: read the must-know sheet last, so the crib sheet comes first
 SHEETS = [
-    ("stat1-endterm-plan",  "stat1",  "📊 Stat 1",  "End Term plan",  "Grade maths for Quiz 2 = 23, where the marks are, 5-week schedule"),
+    ("stat1-endterm-plan",  "stat1",  "📊 Stat 1",  "End Term plan",  "Grade maths for Quiz 2 = 23, where the marks are, two-pass schedule"),
     ("stat1-endterm-guide", "stat1",  "📊 Stat 1",  "End Term guide", "Weeks 1-12: formula sheet, worked examples from the May 2026 paper, tactics"),
     ("stat1-daily-revision", "stat1", "📊 Stat 1", "Daily cards", "Weeks 5-12 recall cards in 6 daily blocks + the daily routine"),
     ("stat1-crib",      "stat1",  "📊 Stat 1",  "Crib sheet",  "Quiz 2 sheet (weeks 5-9): concept map, formula page, practice"),
     ("stat1-mustknow",  "stat1",  "📊 Stat 1",  "Must-know",   "The 8 Quiz 2 traps - read this one last"),
-    ("python-endterm-plan", "python", "🐍 Python",  "End Term plan",  "Grade maths (OPPE 2, End Term), where the marks are, schedule to Jan 10"),
+    ("python-endterm-plan", "python", "🐍 Python",  "End Term plan",  "Grade maths (OPPE 2, End Term), where the marks are, two-pass schedule"),
     ("python-w5-12-revision", "python", "🐍 Python", "W5-12 daily sheet", "Weeks 5-12 quick reference, 33 pattern cards by marks, daily rotation"),
     ("python-crib",     "python", "🐍 Python",  "Crib sheet",  "Pattern, weeks 1-4 concept map, formula page, curated practice"),
     ("python-mustknow", "python", "🐍 Python",  "Must-know",   "The 10 traps - read this one last"),
@@ -25,11 +25,10 @@ SHEETS = [
 
 NAV = """<nav class="topnav"><div class="inner">
 <a class="brand" href="index.html">IITM Exams</a>
-<a class="tab" href="index.html">Dashboard</a>
-<a class="tab" href="core.html">Core</a>
-<a class="tab" href="cram.html">Cram</a>
-<a class="tab" href="stat1.html">Stat 1</a>
+<a class="tab" href="index.html">Home</a>
+<a class="tab" href="plan.html">Plan</a>
 <a class="tab" href="python.html">Python</a>
+<a class="tab" href="stat1.html">Stat 1</a>
 <a class="tab active" href="notes.html">Notes</a>
 <div class="spacer"></div>
 <div class="daysleft" id="navDays">&mdash; days to End Term</div>
@@ -147,26 +146,29 @@ def main():
         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">',
         '<link rel="icon" href="favicon.svg" type="image/svg+xml">',
-        '<link rel="stylesheet" href="assets/css/style.css?v=12">',
+        '<link rel="stylesheet" href="assets/css/style.css?v=18">',
         "<style>" + CSS + "</style>",
+        '<link rel="stylesheet" href="assets/css/notes.css">',
         "</head>", "<body>", NAV,
         '<div class="wrap notes">',
         '<header class="noteshead">',
-        '<p class="kicker">IITM BS &middot; Stat 1 Quiz 2 &middot; Sat 5 Dec 2026 &middot; weeks 5&ndash;8 (+ 1&ndash;4 review)</p>',
+        '<p class="kicker">IITM BS · End Term · 10 Jan 2027</p>',
         "<h1>Crib sheets</h1>",
-        '<p class="lede">The four revision sheets, rendered from the markdown in <code>notes/</code>. '
-        'Read the crib sheet while you revise; read the <strong>must-know</strong> sheet last, right before you walk in.</p>',
+        '<p class="lede">Choose a subject and week. Read the concepts and solving patterns, then practice the questions for your current pass.</p>',
         "</header>",
-        '<div class="notesctl">',
+        '<div id="weekNav" class="week-nav" aria-label="Week notes"></div>',
+        '<details class="full-references"><summary>Full crib sheets and reference material</summary>',
+        '<div id="fullSheetLinks" class="notesctl">',
     ]
     for slug, _, subject, kind, _ in SHEETS:
         parts.append('<a href="#%s">%s &middot; %s</a>' % (slug, html.escape(subject), kind.lower()))
-    parts += ['<span class="sp"></span>', '<button id="tPrint">Print</button>', "</div>"]
+    parts += ['<span class="sp"></span>', '<button id="tPrint">Print</button>', "</div>", "</details>",
+              '<div id="weekNotes" class="weekly-reader">Loading week notes…</div>']
 
     for slug, key, subject, kind, blurb in SHEETS:
         src = os.path.join(ROOT, "notes", slug + ".md")
         parts += [
-            '<section class="sheet s-%s" id="%s">' % (key, slug),
+            '<section hidden class="sheet s-%s" id="%s">' % (key, slug),
             '<div class="sheeth">',
             "<h2>%s</h2>" % html.escape(subject),
             '<span class="kind">%s</span>' % html.escape(kind),
@@ -180,15 +182,8 @@ def main():
 
     parts += [
         "</div>",
-        "<script>",
-        '(function(){',
-        '  var b=document.getElementById("tPrint");',
-        '  if(b) b.addEventListener("click",function(){window.print();});',
-        '  var d=new Date("2026-12-05T09:00:00"), n=new Date();',
-        '  var dl=Math.ceil((d-n)/864e5), el=document.getElementById("navDays");',
-        '  if(el) el.innerHTML = dl>0 ? ("<b>"+dl+"</b> days to End Term") : "End Term day";',
-        "})();",
-        "</script>",
+        '<script src="assets/js/app.js?v=18"></script>',
+        '<script src="assets/js/notes.js"></script>',
         "</body>", "</html>",
     ]
     open(OUT, "w", encoding="utf-8").write("\n".join(parts) + "\n")

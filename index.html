@@ -8,41 +8,39 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/style.css?v=12">
+<link rel="stylesheet" href="assets/css/style.css?v=18">
 </head>
 <body>
 <nav class="topnav"><div class="inner">
 <a class="brand" href="index.html">IITM Exams</a>
-<a class="tab active" href="index.html">Dashboard</a>
-<a class="tab" href="core.html">Core</a>
-<a class="tab" href="cram.html">Cram</a>
-<a class="tab" href="stat1.html">Stat 1</a>
+<a class="tab active" href="index.html">Home</a>
+<a class="tab" href="plan.html">Plan</a>
 <a class="tab" href="python.html">Python</a>
+<a class="tab" href="stat1.html">Stat 1</a>
 <a class="tab" href="notes.html">Notes</a>
 <div class="spacer"></div>
 <div class="daysleft" id="navDays">— days to End Term</div>
 </div></nav>
 <div class="wrap">
 <header class="mast">
-<p class="kicker">IITM BS &middot; Stat 1 End Term &middot; Sun 10 Jan 2027 &middot; weeks 1&ndash;12 &middot; archetype-based PYQ trainer</p>
-<h1 class="pagetitle">Learn the pattern, crush the rest</h1>
-<p class="lede">Every Stat 1 and Python PYQ, clustered into a small number of <strong>archetypes</strong> per week. Solve the flagged target question with help, internalise the trigger, then clear the <strong>must-solve</strong> set cold. Every question opens on its own page with the real question image and the answer hidden until you ask for it. This page tracks where you actually are and tells you what to do today &mdash; recalculated from the real date every time you open it.</p>
+<p class="kicker">End Term · 10 Jan 2027</p>
+<h1 class="pagetitle">End Term study tracker</h1>
+<p class="lede">Learn must-solve patterns across both subjects, then return to similar questions in Pass 2.</p>
 <div class="statline" id="overallStats"></div>
+<p class="sync-summary" id="syncSummary">Saved on this device · Cloud sync off</p>
 </header>
 
-<div id="planCard"></div>
+<div id="planCard" class="plan-entry"></div>
 
 <div class="streakbar" id="streakBar"></div>
 
-<div id="backlogCard"></div>
 
-<h2 class="sec">Subjects</h2>
-<p class="sub">Tap a subject to open its week-by-week roadmap.</p>
+
+<h2 class="sec">Your subjects</h2>
 <div class="grid4" id="subjectGrid"></div>
 
-<h2 class="sec">Your progress across machines</h2>
-<p class="sub">Every tick is saved in this browser first, so the site works with no network at all, and then mirrored to MongoDB. Opening any page pulls whatever the other machine did. Syncing <strong>merges</strong> &mdash; it adds ticks, it never removes them &mdash; so it runs safely in either direction. The file export below is the offline fallback and the backup.</p>
-<div class="note" id="syncBox">
+<p class="reference-links"><a href="cram.html">Cram sheets</a> · <a href="core.html">Ranked patterns</a></p>
+<details class="progress-settings"><summary>Progress backup and sync</summary><div class="note" id="syncBox">
   <p style="margin:0 0 10px"><span id="syncCount" class="mono">&mdash;</span></p>
   <p style="margin:0 0 12px"><span id="cloudState" class="mono" style="color:var(--ink-3)"></span></p>
   <button class="chip" id="syncBtn">Turn on sync &amp; sync now</button>
@@ -52,10 +50,10 @@
   <span id="syncMsg" class="mono" style="margin-left:10px;color:var(--ink-3)"></span>
 </div>
 
-<footer>Countdown set to the End Term (Sun 10 Jan 2027); "today's plan" recomputes from your device's real clock on every load.</footer>
+</details>
 </div>
 
-<script src="assets/js/app.js?v=14"></script>
+<script src="assets/js/app.js?v=18"></script>
 <script>
 (async function () {
   var E = window.EndTerm;
@@ -70,76 +68,54 @@
     catch (e) { allData[sub.key] = { rows: [], arch: [], archByQid: {} }; }
   }));
 
-  // overall stats
-  var totalQ = 0, doneQ = 0, mustQ = 0, mustDone = 0, goodLeft = 0;
-  E.SUBJECTS.forEach(function (sub) {
-    var st = E.subjectStats(sub, allData[sub.key], state);
-    totalQ += st.totalQ; doneQ += st.doneQ;
-    mustQ += st.mustQ; mustDone += st.mustDone; goodLeft += st.goodLeft;
-  });
-  document.getElementById("overallStats").innerHTML =
-    '<div class="stat"><b>' + dl + '</b><span>days left</span></div>' +
-    '<div class="stat"><b>' + mustDone + '/' + mustQ + '</b><span>must-solve cleared</span></div>' +
-    '<div class="stat"><b>' + (mustQ ? Math.round(100*mustDone/mustQ) : 0) + '%</b><span>must-solve progress</span></div>' +
-    '<div class="stat"><b>' + goodLeft + '</b><span>in the good backlog</span></div>' +
-    '<div class="stat"><b>' + doneQ + '/' + totalQ + '</b><span>questions solved</span></div>';
-
-  // today's plan
-  var plan = E.buildTodaysPlan(allData, state);
-  var planHtml = '<div class="plancard"><h3>Today’s plan</h3>';
-  var anyItems = plan.items.filter(function(i){ return i.stats.remainingM > 0; });
-  if (!anyItems.length) {
-    planHtml += '<p class="empty">Everything’s ticked. Go find more papers, or start re-solving cold.</p>';
-  } else {
-    planHtml += '<ul>';
-    anyItems.slice(0, 4).forEach(function (item) {
-      var sub = item.subject;
-      var data = allData[sub.key];
-      var left = Math.round(item.stats.mustRemainingM);
-      if (item.nextArch) {
-        planHtml += '<li><b>' + sub.emoji + ' ' + sub.label + '</b> &mdash; learn <a href="' + sub.key + '.html#arch-' + item.nextArch.id + '"><b>' + item.nextArch.title + '</b></a> (W' + item.nextArch.week + '), then clear ~' + item.dailyMarksTarget + ' marks of must-solve behind it (' + left + ' must-solve marks left).</li>';
-      } else if (data && data.arch && data.arch.length) {
-        planHtml += '<li><b>' + sub.emoji + ' ' + sub.label + '</b> &mdash; all archetypes learned. Clear ~' + item.dailyMarksTarget + ' marks of <a href="' + sub.key + '.html">must-solve</a> today (' + left + ' left).</li>';
-      } else {
-        planHtml += '<li><b>' + sub.emoji + ' ' + sub.label + '</b> &mdash; archetypes not generated yet. Bank ~' + item.dailyMarksTarget + ' marks today straight from the <a href="' + sub.key + '.html">ladder</a> (' + Math.round(item.stats.remainingM) + ' left).</li>';
-      }
-    });
-    planHtml += '</ul>';
-    planHtml += '<p class="empty">Each pick is the unlearned archetype covering the most marks in that subject. To work straight down the whole ranking, open <a href="core.html"><b>the minimum set</b></a>.</p>';
-  }
-  planHtml += '</div>';
-  document.getElementById("planCard").innerHTML = planHtml;
-
-  // streak
-  var streak = state.streak || { count: 0 };
-  document.getElementById("streakBar").innerHTML =
-    '<span class="flame">' + (streak.count > 0 ? "🔥" : "💤") + '</span><span>' +
-    (streak.count > 0 ? (streak.count + "-day streak") : "No streak yet — tick a question to start one") + '</span>';
-
-  // good-to-solve backlog -- deliberately deferred until the last week
-  var backlogHtml = '<div class="plancard backlog"><h3>Good-to-solve backlog</h3>' +
-    '<p class="sub">Same patterns, lower stakes. Leave these until must-solve is clear across every week &mdash; then this is your final revision pass.</p><ul>';
-  E.SUBJECTS.forEach(function (sub) {
-    var st = E.subjectStats(sub, allData[sub.key], state);
-    if (!st.goodLeft) return;
-    backlogHtml += '<li><b>' + sub.emoji + ' ' + sub.label + '</b> &mdash; <b>' + st.goodLeft +
-      '</b> left <a href="' + sub.key + '.html">open the backlog</a></li>';
-  });
-  backlogHtml += '</ul></div>';
-  document.getElementById("backlogCard").innerHTML = backlogHtml;
-
-  // subject cards
-  var gridHtml = "";
+  var totalQ = 0, doneQ = 0;
   E.SUBJECTS.forEach(function (sub) {
     var data = allData[sub.key];
     var st = E.subjectStats(sub, data, state);
-    gridHtml += '<a class="subjcard s-' + sub.key + '" href="' + sub.key + '.html">' +
-      '<div class="row1"><span class="emoji">' + sub.emoji + '</span><h2>' + sub.label + '</h2><span class="pct">' + st.pctMust + '%</span></div>' +
-      '<div class="ring-track"><div class="ring-fill" style="width:' + st.pctMust + '%;background:var(--accent)"></div></div>' +
-      '<div class="meta"><span><b>' + st.mustDone + '/' + st.mustQ + '</b> must-solve</span><span><b>' + st.goodLeft + '</b> good left</span><span><b>' + (data.arch.length || '—') + '</b> archetypes</span></div>' +
-      '</a>';
+    totalQ += st.totalQ; doneQ += st.doneQ;
+  });
+  document.getElementById("overallStats").innerHTML =
+    '<div class="stat"><b>' + doneQ + '/' + totalQ + '</b><span>questions solved</span></div>' +
+    '<div class="stat"><b>' + (totalQ - doneQ) + '</b><span>remaining</span></div>';
+
+  var gridHtml = "";
+  E.SUBJECTS.slice().sort(function (a, b) { return a.key === "python" ? -1 : 1; }).forEach(function (sub) {
+    var data = allData[sub.key];
+    var st = E.subjectStats(sub, data, state);
+    var done = state.doneQids[sub.key] || {};
+    var order = (sub.focusWeeks || []).concat(Array.from({length: sub.weeks}, function (_, i) { return i + 1; }));
+    var tier = st.mustQ > st.mustDone ? "must" : "good";
+    var next = order.find(function (w) { return data.rows.some(function (r) { return r.w === w && r.tier === tier && !done[r.qid]; }); });
+    var weeks = Array.from({length: sub.weeks}, function (_, i) {
+      var w = i + 1;
+      var rows = data.rows.filter(function (r) { return r.w === w && r.tier === 'must'; });
+      var n = rows.filter(function (r) { return done[r.qid]; }).length;
+      var cls = rows.length && n === rows.length ? " complete" : "";
+      return '<a class="week-tile' + cls + '" href="notes.html#' + sub.key + '-w' + w + '"><b>W' + w + '</b><span>' + (rows.length ? n + '/' + rows.length : '—') + '</span></a>';
+    }).join("");
+    gridHtml += '<article class="subjcard s-' + sub.key + '">' +
+      '<div class="row1"><h2>' + sub.label + '</h2><span class="pct">' + st.pctQ + '%</span></div>' +
+      '<div class="ring-track"><div class="ring-fill" style="width:' + st.pctQ + '%"></div></div>' +
+      '<div class="meta"><span><b>' + st.doneQ + '/' + st.totalQ + '</b> solved</span></div>' +
+      '<p class="week-tiles-label">Week notes · Must-solve progress</p><div class="week-tiles">' + weeks + '</div>' +
+      '<a class="resume-week" href="' + sub.key + '.html?tier=' + tier + (next ? '#w' + next : '') + '">' + (next ? 'Continue Week ' + next + ' →' : 'Review questions →') + '</a></article>';
   });
   document.getElementById("subjectGrid").innerHTML = gridHtml;
+  var planCard = document.getElementById("planCard");
+  planCard.innerHTML = '<a class="plan-link" href="plan.html"><span>Study plan · 18 days</span><b>Open plan →</b></a>';
+  fetch("data/study-plan.json").then(function (r) { return r.json(); }).then(function (plan) {
+    var today = E.todayStr();
+    var day = plan.days.find(function (d) { return d.date >= today; });
+    if (!day) return;
+    var subject = day.subject === "python" ? "Python" : day.subject === "stat1" ? "Statistics 1" : "Review";
+    var prefix = day.date === today ? "Today" : "Next study day";
+    var n = day.archetypes ? E.assignmentQuestions(day, allData[day.subject]).length : 0;
+    var link = planCard.querySelector("a");
+    link.href = "plan.html#date-" + day.date;
+    link.querySelector("span").textContent = prefix + " · " + (day.tier ? (day.tier === "must" ? "Pass 1 · " : "Pass 2 · ") : "") + subject + (n ? " · " + n + " PYQs" : "");
+    link.querySelector("b").textContent = day.title + " →";
+  }).catch(function () {});
+  document.getElementById("streakBar").hidden = true;
 
   /* ---- carrying progress between machines --------------------------------
      One user, one small JSON blob: a file beats a database. Import merges
@@ -207,20 +183,26 @@
     if (!info.ok) {
       cloudEl.textContent = "sync unreachable \u2014 working offline, this browser keeps everything";
       cloudEl.style.color = "var(--warn)";
+      document.getElementById("syncSummary").textContent = "Cloud sync unavailable · Saved locally";
       return;
     }
     cloudEl.style.color = "var(--ink-3)";
     cloudEl.textContent = info.pulled
       ? "synced " + stamp(info.at) + " \u2014 pulled " + info.pulled + " new ticks from the other machine"
       : "synced " + stamp(info.at) + " \u2014 up to date";
+    document.getElementById("syncSummary").textContent = "Cloud sync on · Saved on this device";
     showCount();
   });
-  if (!E.syncOn()) {
+  if (E.syncOn()) {
+    if (!E.syncStatus()) document.getElementById("syncSummary").textContent = "Checking cloud sync · Saved locally";
+  } else {
     cloudEl.textContent = "cloud sync is off \u2014 progress stays in this browser (use Export / Import to move it)";
+    document.getElementById("syncSummary").textContent = "Saved on this device · Cloud sync off";
   }
   document.getElementById("syncBtn").addEventListener("click", function () {
     E.enableSync();                       // opt in: this browser now syncs on every page
     cloudEl.textContent = "syncing\u2026";
+    document.getElementById("syncSummary").textContent = "Cloud sync starting · Saved locally";
     E.push().then(E.pull).then(showCount);
   });
 

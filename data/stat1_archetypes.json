@@ -7,7 +7,8 @@
    "S04_2023_dec-Q13",
    "S01_2022_aug-Q5",
    "S05_2024_apr-Q5",
-   "S07_2024_dec-Q4"
+   "S07_2024_dec-Q4",
+   "S24_2026_sep-Q13"
   ],
   "id": "W1-A1",
   "week": 1,
@@ -305,7 +306,8 @@
    "S19_2024_mar-Q16",
    "S23_2025_aug-Q7",
    "S23_2025_aug-Q11",
-   "S20_2024_aug-Q13"
+   "S20_2024_aug-Q13",
+   "S24_2026_sep-Q5"
   ],
   "id": "W6-A5",
   "week": 6,
@@ -482,7 +484,8 @@
    "S23_2025_aug-Q10",
    "S20_2024_aug-Q4",
    "S20_2024_aug-Q5",
-   "S21_2024_dec-Q4"
+   "S21_2024_dec-Q4",
+   "S24_2026_sep-Q15"
   ],
   "id": "W8-A4",
   "week": 8,
@@ -501,7 +504,8 @@
    "S23_2025_aug-Q14",
    "S23_2025_aug-Q15",
    "S21_2024_dec-Q10",
-   "S21_2024_dec-Q11"
+   "S21_2024_dec-Q11",
+   "S24_2026_sep-Q6"
   ],
   "id": "W8-A5",
   "week": 8,
@@ -549,10 +553,11 @@
  {
   "title": "Solve for an unknown constant via total-probability normalization",
   "target": "S08_2025_apr-Q7",
-  "trigger": "Whenever a PMF or CDF contains an unknown constant, use the fact that total probability equals 1 — sum all PMF terms to 1, or set the CDF value at the largest support point to 1 — and solve for the constant.",
+  "trigger": "Whenever a PMF or CDF contains an unknown constant, use the fact that total probability equals 1 — sum all PMF terms to 1, or set the CDF value at the largest support point to 1 — and solve for the constant. For a finite discrete CDF, the value at the largest supported outcome must equal 1.",
   "covers": [
    "S01_2022_aug-Q11",
-   "S08_2025_apr-Q7"
+   "S08_2025_apr-Q7",
+   "S24_2026_sep-Q2"
   ],
   "id": "W9-A4",
   "week": 9,
@@ -631,7 +636,8 @@
    "S01_2022_aug-Q3",
    "S03_2023_sep-Q4",
    "S06_2024_sep-Q9",
-   "S05_2024_apr-Q12"
+   "S05_2024_apr-Q12",
+   "S24_2026_sep-Q7"
   ],
   "id": "W10-A1",
   "week": 10,
@@ -683,7 +689,8 @@
   "trigger": "Independent: Var(aX+bY)=a²Var(X)+b²Var(Y) — variances ADD even with a minus sign. For Poisson Var=λ.",
   "covers": [
    "S04_2023_dec-Q16",
-   "S11_2026_may-Q9"
+   "S11_2026_may-Q9",
+   "S24_2026_sep-Q4"
   ],
   "id": "W10-A5",
   "week": 10,
@@ -698,7 +705,9 @@
    "S08_2025_apr-Q17",
    "S01_2022_aug-Q4",
    "S04_2023_dec-Q2",
-   "S08_2025_apr-Q18"
+   "S08_2025_apr-Q18",
+   "S24_2026_sep-Q1",
+   "S24_2026_sep-Q10"
   ],
   "id": "W11-A1",
   "week": 11,
@@ -798,7 +807,8 @@
    "S05_2024_apr-Q14",
    "S08_2025_apr-Q15",
    "S09_2025_aug-Q14",
-   "S10_2025_dec-Q2"
+   "S10_2025_dec-Q2",
+   "S24_2026_sep-Q12"
   ],
   "id": "W12-A2",
   "week": 12,
@@ -814,7 +824,8 @@
    "S10_2025_dec-Q1",
    "S05_2024_apr-Q13",
    "S02_2022_dec-Q15",
-   "S04_2023_dec-Q12"
+   "S04_2023_dec-Q12",
+   "S24_2026_sep-Q11"
   ],
   "id": "W12-A3",
   "week": 12,
@@ -845,7 +856,8 @@
    "S11_2026_may-Q4",
    "S09_2025_aug-Q4",
    "S02_2022_dec-Q12",
-   "S05_2024_apr-Q15"
+   "S05_2024_apr-Q15",
+   "S24_2026_sep-Q8"
   ],
   "id": "W12-A5",
   "week": 12,
@@ -858,7 +870,8 @@
   "covers": [
    "S02_2022_dec-Q13",
    "S07_2024_dec-Q6",
-   "S06_2024_sep-Q8"
+   "S06_2024_sep-Q8",
+   "S24_2026_sep-Q9"
   ],
   "id": "W12-A6",
   "week": 12,
@@ -877,5 +890,27 @@
   "id": "W12-A7",
   "week": 12,
   "family": "randomvar"
+ },
+ {
+  "id": "W4-A4",
+  "week": 4,
+  "title": "Covariance from correlation and standard deviations",
+  "trigger": "Use Cov(X,Y) = r × SD(X) × SD(Y). Rearrange for the missing quantity; preserve the sign and units.",
+  "target": "S24_2026_sep-Q3",
+  "covers": [
+   "S24_2026_sep-Q3"
+  ],
+  "family": "correlation"
+ },
+ {
+  "id": "W3-A5",
+  "week": 3,
+  "title": "Compare centre and spread of two datasets",
+  "trigger": "Sort each dataset and compare its median and mean. Range is max − min; IQR is Q3 − Q1. The same median or mean can occur with very different spread.",
+  "target": "S24_2026_sep-Q14",
+  "covers": [
+   "S24_2026_sep-Q14"
+  ],
+  "family": "descriptive"
  }
 ]

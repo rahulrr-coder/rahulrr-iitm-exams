@@ -66,6 +66,7 @@ nav.topnav .brand{font-family:Spectral,Georgia,serif;font-weight:700;font-size:1
 nav.topnav a.tab{font-size:14px;color:var(--ink-3);text-decoration:none;padding:6px 10px;border-radius:5px;font-weight:500}
 nav.topnav a.tab:hover{color:var(--ink);background:var(--panel-2)}
 nav.topnav a.tab.active{color:var(--ink);background:var(--accent-soft);border:1px solid var(--accent-line)}
+nav.topnav a.tab.active{color:var(--accent)}
 nav.topnav .spacer{flex:1}
 /* the tab row is wider than a narrow window (a popped-out reference sheet, a
    phone). Scroll it inside the bar rather than letting it widen the page and
@@ -100,7 +101,7 @@ h1.pagetitle{font-weight:700;font-size:clamp(28px,4.2vw,42px);line-height:1.08;m
 .subjcard h2{font-size:18px;margin:0;flex:1}
 .subjcard .pct{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--ink-3)}
 .ring-track{height:8px;border-radius:5px;background:var(--panel-2);overflow:hidden;margin-bottom:10px}
-.ring-fill{height:100%;background:var(--accent);border-radius:5px;transition:width .3s}
+.ring-fill{height:100%;background:var(--accent);border-radius:5px}
 .subjcard .meta{font-size:13.5px;color:var(--ink-3);display:flex;gap:14px;flex-wrap:wrap}
 .subjcard .meta b{color:var(--ink-2);font-weight:600}
 
@@ -142,7 +143,7 @@ section.week{padding-top:34px;scroll-margin-top:110px}
 .wk-meta{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--ink-3);font-variant-numeric:tabular-nums;display:flex;gap:14px;flex-wrap:wrap}
 .wk-meta b{color:var(--ink-2);font-weight:500}
 .wk-prog{height:3px;background:var(--line-soft);border-radius:2px;margin:12px 0 18px;overflow:hidden}
-.wk-prog i{display:block;height:100%;background:var(--done);width:0;transition:width .2s}
+.wk-prog i{display:block;height:100%;background:var(--done);width:0}
 
 /* archetype cards */
 .archgrid{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:22px}
@@ -247,7 +248,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--line);font-si
 .note p{font-size:13.5px;color:var(--ink-2);margin:6px 0}
 
 /* week brief -- what's tested, before the archetype cards */
-.wk-brief{border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);
+.wk-brief{border:1px solid var(--line);border-radius:var(--radius);
   background:var(--panel);padding:16px 20px;margin:16px 0 4px}
 .wk-brief h3{margin:0 0 10px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;
   color:var(--ink-3);font-weight:600}
@@ -298,6 +299,7 @@ a.dslink:hover{border-bottom-color:var(--accent)}
 
 /* ---- usability pass ---- */
 .badges:empty{display:none}
+.streakbar:empty{display:none}
 .chip .cp{margin-left:6px;font-size:11px;opacity:.65;font-weight:400}
 .chip[aria-pressed="true"] .cp{opacity:.85}
 .chip.done-all{background:var(--done-soft)}
@@ -321,3 +323,45 @@ details.howto[open] summary{margin-bottom:8px}
   .qactions .reveal{flex:1 1 140px;text-align:center}
   .qnav .qpos{order:5;flex-basis:100%}
 }
+
+/* End Term study tracker */
+header.mast{padding:30px 0 20px}
+.pagetitle{font-family:"IBM Plex Sans",sans-serif;letter-spacing:-.045em;font-weight:600}
+.subjcard{box-shadow:none;padding:22px;transition:border-color .15s}
+.subjcard:hover{transform:none;border-color:var(--accent-line)}
+.subjcard h2{font:600 22px/1.3 "IBM Plex Sans",sans-serif}
+.week-tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin:20px 0}
+.week-tile{display:flex;flex-direction:column;align-items:center;gap:1px;padding:8px 2px;border:1px solid var(--line);border-radius:5px;text-decoration:none;font-size:13px;background:var(--ground)}
+.week-tile span{font:12px "IBM Plex Mono",monospace;color:var(--ink-3)}
+.week-tile:hover{border-color:var(--accent);background:var(--accent-soft)}
+.week-tile.complete{background:var(--done-soft);color:var(--done);border-color:var(--done)}
+.resume-week{display:inline-flex;align-items:center;padding:8px 14px;color:var(--panel);background:var(--ink);font-weight:600;border-radius:5px;text-decoration:none;font-size:14px}
+.resume-week:hover{opacity:.85}
+.week-actions{display:flex;justify-content:flex-end;margin:12px 0 18px}
+.progress-settings{margin-top:32px;color:var(--ink-2);font-size:14px}
+.progress-settings summary{cursor:pointer;font-weight:500}
+.wk-brief{display:none}
+.empty-week{padding:20px;border:1px solid var(--line);border-radius:6px;color:var(--ink-2)}
+@media(max-width:420px){.week-tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.plan-entry{margin:18px 0 8px}
+.plan-link{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 18px;border:1px solid var(--accent-line);border-radius:6px;background:var(--accent-soft);text-decoration:none}
+.plan-link span{font-size:13px;font-weight:600;color:var(--ink-2)}
+.plan-link b{font-size:14px;font-weight:600;color:var(--accent)}
+.plan-link:hover{border-color:var(--accent)}
+.sync-summary{margin:8px 0 0;color:var(--ink-3);font-size:12px}
+@media(max-width:520px){.plan-link{align-items:flex-start;flex-direction:column;gap:3px}}
+
+.reference-links{font-size:13px;color:var(--ink-2);margin:20px 0 0}
+.reference-links a{text-underline-offset:3px}
+.week-notes-link{color:var(--accent);font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.week-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.week-tiles-label{color:var(--ink-2);font-size:13px;margin:12px 0 5px}
+:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark}}
+.nav-theme{flex:0 0 auto;white-space:nowrap;padding:6px 10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:500 13px "IBM Plex Sans",sans-serif;border-radius:6px;cursor:pointer}
+.nav-theme:hover{border-color:var(--accent);color:var(--accent)}
+.nav-theme:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:640px){.nav-theme{position:sticky;right:0;box-shadow:-6px 0 8px var(--ground);font-size:12px}}
+@media(max-width:640px){nav.topnav .daysleft{display:none}}

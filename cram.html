@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/style.css?v=12">
+<link rel="stylesheet" href="assets/css/style.css?v=18">
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <style>
 
@@ -207,16 +207,19 @@ body.gapsonly .lesson>:not(.recap){display:none}
 }
 @media print{.toc{display:none}.cramgrid{display:block}.dq details{display:block}}
 </style>
+<style>
+.cram-week-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}.cram-week-nav section{padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:8px}.cram-week-nav h2{font:600 16px "IBM Plex Sans",sans-serif;margin:0 0 8px}.cram-week-nav section div{display:flex;flex-wrap:wrap;gap:6px}.cram-week-nav a{padding:5px 9px;border:1px solid var(--line);border-radius:5px;font-size:14px;text-decoration:none}.cram-week-nav a[aria-current]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}.cramgrid main{min-width:0}.lesson p,.lesson li{line-height:1.7}@media(max-width:650px){.cram-week-nav{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <nav class="topnav"><div class="inner">
 <a class="brand" href="index.html">IITM Exams</a>
-<a class="tab" href="index.html">Dashboard</a>
-<a class="tab" href="core.html">Core</a>
-<a class="tab active" href="cram.html">Cram</a>
-<a class="tab" href="stat1.html">Stat 1</a>
+<a class="tab" href="index.html">Home</a>
+<a class="tab" href="plan.html">Plan</a>
 <a class="tab" href="python.html">Python</a>
+<a class="tab" href="stat1.html">Stat 1</a>
 <a class="tab" href="notes.html">Notes</a>
+<a class="tab active" href="cram.html">Cram</a>
 <div class="daysleft" id="navDays">&mdash; days to End Term</div>
 </div></nav>
 
@@ -226,12 +229,13 @@ body.gapsonly .lesson>:not(.recap){display:none}
 <p class="lede">Lessons for <b>Stat 1 weeks 1&ndash;9</b> and <b>Python weeks 1&ndash;4</b>, written for Quiz 2 and still the quickest way to relearn those weeks. There are no lessons yet for Stat 1 W10&ndash;12 or Python W5&ndash;12 &mdash; use the <b>Notes</b> tab (End Term guide, daily sheets) and the roadmap pages for those. Each week opens with an overview, teaches each concept with a worked example, then gives a recap, the traps, practice problems, and the past-paper patterns from every End Term PYQ since 2022.</p>
 <div class="howto"><b>How to use it (1&ndash;2 hours).</b> Per week: read the overview, then each numbered concept and its worked example. Do the practice problems <b>on paper</b> before opening the answers. Night before the exam, read only the recaps and traps. In the past-paper rows, <b>&check;</b> is a pattern you have ticked and <b>&times;</b> is a gap; <b>Gaps only</b> strips the sheet down to recaps and unticked patterns.</div>
 </header>
+<div id="cramWeekNav" class="cram-week-nav" aria-label="Choose week"></div>
 <div class="cramctl">
+<a href="notes.html">All week notes</a>
 <button id="tGaps" type="button">Gaps only</button>
 <a href="#s-stat1">📊 Stat 1</a>
 <a href="#s-python">🐍 Python</a>
 <span class="sp"></span>
-<button id="tTheme" class="themebtn" type="button" aria-label="Toggle light or dark mode">Theme</button>
 <button id="tPrint" type="button">Print</button>
 </div>
 <div class="cramgrid">
@@ -1017,7 +1021,7 @@ return None</pre></div><details><summary>Show answer</summary><div class="ans"><
 </main>
 </div>
 </div>
-<script src="assets/js/app.js"></script>
+<script src="assets/js/app.js?v=18"></script>
 <script>
 (function(){
   var g=document.getElementById("tGaps");
@@ -1103,15 +1107,7 @@ return None</pre></div><details><summary>Show answer</summary><div class="ans"><
   }).catch(function () { /* static sheet still reads fine without state */ });
 })();
 </script>
-<script>
-(function(){
-  var b=document.getElementById("tTheme"),r=document.documentElement;
-  function cur(){return r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")}
-  function label(){b.textContent=cur()==="dark"?"\u2600 Light":"\u263E Dark"}
-  b.onclick=function(){var n=cur()==="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}label()};
-  label();
-})();
-</script>
+
 <script>
 (function(){
   var toc=document.getElementById("toc"); if(!toc) return;
@@ -1128,11 +1124,41 @@ return None</pre></div><details><summary>Show answer</summary><div class="ans"><
   toc.innerHTML=h;
   var as=[].slice.call(toc.querySelectorAll("a")), targets=as.map(function(a){return document.getElementById(a.getAttribute("href").slice(1));});
   function spy(){
-    var on=0; for(var i=0;i<targets.length;i++){ if(targets[i].getBoundingClientRect().top<140) on=i; }
+    var on=0; for(var i=0;i<targets.length;i++){ if(targets[i].getClientRects().length && targets[i].getBoundingClientRect().top<140) on=i; }
     as.forEach(function(a,i){ a.classList.toggle("on",i===on); });
     var a=as[on]; if(a&&(a.offsetTop<toc.scrollTop||a.offsetTop>toc.scrollTop+toc.clientHeight-40)) toc.scrollTop=a.offsetTop-80;
   }
   addEventListener("scroll",spy,{passive:true}); spy();
+})();
+</script>
+<script>
+(function(){
+  const nav = document.getElementById("cramWeekNav");
+  const weeks = [...document.querySelectorAll(".wk")];
+  nav.innerHTML = ["stat1","python"].map(subject => {
+    const name = subject === "stat1" ? "Statistics 1" : "Python";
+    return `<section class="s-${subject}"><h2>${name}</h2><div>${Array.from({length:12},(_,i)=>{
+      const w = i+1, id = "w-"+subject+"-"+w;
+      const href = document.getElementById(id) ? "#"+id : "notes.html#"+subject+"-w"+w;
+      return `<a href="${href}">W${w}</a>`;
+    }).join("")}</div></section>`;
+  }).join("");
+  function selectWeek(){
+    const match = /^#(w-(?:python|stat1)-\d+)/.exec(location.hash);
+    const chosen = match && document.getElementById(match[1]);
+    weeks.forEach(w => { w.hidden = !!chosen && w !== chosen; });
+    document.querySelectorAll("section.sub").forEach(s => { s.hidden = !!chosen && !s.contains(chosen); });
+    document.querySelectorAll("#toc a").forEach(a => {
+      a.hidden = !!chosen && !a.hash.startsWith("#"+chosen.id+"-") && a.hash !== "#"+chosen.id;
+    });
+    nav.querySelectorAll("a").forEach(a => {
+      if(chosen && a.getAttribute("href") === "#"+chosen.id) a.setAttribute("aria-current","page");
+      else a.removeAttribute("aria-current");
+    });
+    if(chosen) requestAnimationFrame(() => (document.getElementById(location.hash.slice(1)) || chosen).scrollIntoView({block:"start"}));
+  }
+  selectWeek();
+  window.addEventListener("hashchange",selectWeek);
 })();
 </script>
 </body>

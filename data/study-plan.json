@@ -1,0 +1,785 @@
+{
+  "days": [
+    {
+      "date": "2026-12-23",
+      "subject": "python",
+      "tier": "must",
+      "title": "Weeks 3, 4, 5, 6",
+      "archetypes": [
+        "W3-A1",
+        "W3-A2",
+        "W3-A3",
+        "W3-A4",
+        "W3-A5",
+        "W4-A1",
+        "W4-A3",
+        "W4-A4",
+        "W5-A2",
+        "W5-A3",
+        "W5-A4",
+        "W5-A6",
+        "W6-A2",
+        "W6-A3",
+        "W6-A4",
+        "W6-A5",
+        "W6-A6",
+        "W6-A7"
+      ],
+      "weeks": [
+        {
+          "week": 3,
+          "archetypes": [
+            "W3-A1",
+            "W3-A2",
+            "W3-A3",
+            "W3-A4",
+            "W3-A5"
+          ]
+        },
+        {
+          "week": 4,
+          "archetypes": [
+            "W4-A1",
+            "W4-A3",
+            "W4-A4"
+          ]
+        },
+        {
+          "week": 5,
+          "archetypes": [
+            "W5-A2",
+            "W5-A3",
+            "W5-A4",
+            "W5-A6"
+          ]
+        },
+        {
+          "week": 6,
+          "archetypes": [
+            "W6-A2",
+            "W6-A3",
+            "W6-A4",
+            "W6-A5",
+            "W6-A6",
+            "W6-A7"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "subject": "python",
+      "tier": "must",
+      "title": "Weeks 6, 7, 8",
+      "archetypes": [
+        "W6-A8",
+        "W6-A9",
+        "W7-A1",
+        "W7-A2",
+        "W7-A3",
+        "W7-A4",
+        "W8-A1",
+        "W8-A2"
+      ],
+      "weeks": [
+        {
+          "week": 6,
+          "archetypes": [
+            "W6-A8",
+            "W6-A9"
+          ]
+        },
+        {
+          "week": 7,
+          "archetypes": [
+            "W7-A1",
+            "W7-A2",
+            "W7-A3",
+            "W7-A4"
+          ]
+        },
+        {
+          "week": 8,
+          "archetypes": [
+            "W8-A1",
+            "W8-A2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "subject": "python",
+      "tier": "must",
+      "title": "Weeks 8, 9, 10, 11",
+      "archetypes": [
+        "W8-A3",
+        "W8-A4",
+        "W8-A5",
+        "W9-A1",
+        "W9-A2",
+        "W9-A3",
+        "W9-A4",
+        "W10-A1",
+        "W11-A1",
+        "W11-A2",
+        "W11-A3",
+        "W11-A4"
+      ],
+      "weeks": [
+        {
+          "week": 8,
+          "archetypes": [
+            "W8-A3",
+            "W8-A4",
+            "W8-A5"
+          ]
+        },
+        {
+          "week": 9,
+          "archetypes": [
+            "W9-A1",
+            "W9-A2",
+            "W9-A3",
+            "W9-A4"
+          ]
+        },
+        {
+          "week": 10,
+          "archetypes": [
+            "W10-A1"
+          ]
+        },
+        {
+          "week": 11,
+          "archetypes": [
+            "W11-A1",
+            "W11-A2",
+            "W11-A3",
+            "W11-A4"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "subject": "stat1",
+      "tier": "must",
+      "title": "Weeks 1, 2, 3, 4, 5, 6",
+      "archetypes": [
+        "W1-A1",
+        "W1-A2",
+        "W1-A3",
+        "W2-A1",
+        "W2-A2",
+        "W2-A3",
+        "W2-A4",
+        "W3-A1",
+        "W3-A2",
+        "W3-A3",
+        "W3-A4",
+        "W3-A5",
+        "W4-A1",
+        "W4-A2",
+        "W4-A3",
+        "W4-A4",
+        "W5-A1",
+        "W6-A1",
+        "W6-A2"
+      ],
+      "weeks": [
+        {
+          "week": 1,
+          "archetypes": [
+            "W1-A1",
+            "W1-A2",
+            "W1-A3"
+          ]
+        },
+        {
+          "week": 2,
+          "archetypes": [
+            "W2-A1",
+            "W2-A2",
+            "W2-A3",
+            "W2-A4"
+          ]
+        },
+        {
+          "week": 3,
+          "archetypes": [
+            "W3-A1",
+            "W3-A2",
+            "W3-A3",
+            "W3-A4",
+            "W3-A5"
+          ]
+        },
+        {
+          "week": 4,
+          "archetypes": [
+            "W4-A1",
+            "W4-A2",
+            "W4-A3",
+            "W4-A4"
+          ]
+        },
+        {
+          "week": 5,
+          "archetypes": [
+            "W5-A1"
+          ]
+        },
+        {
+          "week": 6,
+          "archetypes": [
+            "W6-A1",
+            "W6-A2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "subject": "stat1",
+      "tier": "must",
+      "title": "Weeks 6, 7, 8, 9",
+      "archetypes": [
+        "W6-A3",
+        "W6-A4",
+        "W6-A5",
+        "W7-A1",
+        "W7-A2",
+        "W7-A3",
+        "W7-A4",
+        "W7-A5",
+        "W7-A6",
+        "W8-A1",
+        "W8-A2",
+        "W8-A3",
+        "W8-A4",
+        "W8-A5",
+        "W9-A1",
+        "W9-A2",
+        "W9-A3",
+        "W9-A4",
+        "W9-A5"
+      ],
+      "weeks": [
+        {
+          "week": 6,
+          "archetypes": [
+            "W6-A3",
+            "W6-A4",
+            "W6-A5"
+          ]
+        },
+        {
+          "week": 7,
+          "archetypes": [
+            "W7-A1",
+            "W7-A2",
+            "W7-A3",
+            "W7-A4",
+            "W7-A5",
+            "W7-A6"
+          ]
+        },
+        {
+          "week": 8,
+          "archetypes": [
+            "W8-A1",
+            "W8-A2",
+            "W8-A3",
+            "W8-A4",
+            "W8-A5"
+          ]
+        },
+        {
+          "week": 9,
+          "archetypes": [
+            "W9-A1",
+            "W9-A2",
+            "W9-A3",
+            "W9-A4",
+            "W9-A5"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "subject": "stat1",
+      "tier": "must",
+      "title": "Weeks 9, 10, 11",
+      "archetypes": [
+        "W9-A6",
+        "W9-A7",
+        "W9-A8",
+        "W9-A9",
+        "W10-A1",
+        "W10-A2",
+        "W10-A3",
+        "W10-A4",
+        "W10-A5",
+        "W11-A1",
+        "W11-A2"
+      ],
+      "weeks": [
+        {
+          "week": 9,
+          "archetypes": [
+            "W9-A6",
+            "W9-A7",
+            "W9-A8",
+            "W9-A9"
+          ]
+        },
+        {
+          "week": 10,
+          "archetypes": [
+            "W10-A1",
+            "W10-A2",
+            "W10-A3",
+            "W10-A4",
+            "W10-A5"
+          ]
+        },
+        {
+          "week": 11,
+          "archetypes": [
+            "W11-A1",
+            "W11-A2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "subject": "stat1",
+      "tier": "must",
+      "title": "Weeks 11, 12",
+      "archetypes": [
+        "W11-A3",
+        "W11-A4",
+        "W11-A5",
+        "W11-A6",
+        "W12-A1",
+        "W12-A2",
+        "W12-A3",
+        "W12-A4",
+        "W12-A5",
+        "W12-A6",
+        "W12-A7"
+      ],
+      "weeks": [
+        {
+          "week": 11,
+          "archetypes": [
+            "W11-A3",
+            "W11-A4",
+            "W11-A5",
+            "W11-A6"
+          ]
+        },
+        {
+          "week": 12,
+          "archetypes": [
+            "W12-A1",
+            "W12-A2",
+            "W12-A3",
+            "W12-A4",
+            "W12-A5",
+            "W12-A6",
+            "W12-A7"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "subject": "python",
+      "tier": "good",
+      "title": "Weeks 3, 4, 5, 6",
+      "archetypes": [
+        "W3-A1",
+        "W3-A2",
+        "W3-A3",
+        "W3-A4",
+        "W3-A5",
+        "W4-A1",
+        "W4-A3",
+        "W4-A4",
+        "W5-A2",
+        "W5-A4",
+        "W5-A6",
+        "W6-A2",
+        "W6-A3"
+      ],
+      "weeks": [
+        {
+          "week": 3,
+          "archetypes": [
+            "W3-A1",
+            "W3-A2",
+            "W3-A3",
+            "W3-A4",
+            "W3-A5"
+          ]
+        },
+        {
+          "week": 4,
+          "archetypes": [
+            "W4-A1",
+            "W4-A3",
+            "W4-A4"
+          ]
+        },
+        {
+          "week": 5,
+          "archetypes": [
+            "W5-A2",
+            "W5-A4",
+            "W5-A6"
+          ]
+        },
+        {
+          "week": 6,
+          "archetypes": [
+            "W6-A2",
+            "W6-A3"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "subject": "python",
+      "tier": "good",
+      "title": "Weeks 6, 7",
+      "archetypes": [
+        "W6-A4",
+        "W6-A6",
+        "W6-A7",
+        "W6-A8",
+        "W6-A9",
+        "W7-A1",
+        "W7-A2"
+      ],
+      "weeks": [
+        {
+          "week": 6,
+          "archetypes": [
+            "W6-A4",
+            "W6-A6",
+            "W6-A7",
+            "W6-A8",
+            "W6-A9"
+          ]
+        },
+        {
+          "week": 7,
+          "archetypes": [
+            "W7-A1",
+            "W7-A2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "subject": "python",
+      "tier": "good",
+      "title": "Weeks 7, 8",
+      "archetypes": [
+        "W7-A3",
+        "W7-A4",
+        "W8-A1",
+        "W8-A2",
+        "W8-A3",
+        "W8-A4"
+      ],
+      "weeks": [
+        {
+          "week": 7,
+          "archetypes": [
+            "W7-A3",
+            "W7-A4"
+          ]
+        },
+        {
+          "week": 8,
+          "archetypes": [
+            "W8-A1",
+            "W8-A2",
+            "W8-A3",
+            "W8-A4"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "subject": "python",
+      "tier": "good",
+      "title": "Weeks 8, 9, 10, 11",
+      "archetypes": [
+        "W8-A5",
+        "W9-A1",
+        "W9-A2",
+        "W9-A3",
+        "W9-A4",
+        "W10-A1",
+        "W11-A1",
+        "W11-A2",
+        "W11-A3",
+        "W11-A4"
+      ],
+      "weeks": [
+        {
+          "week": 8,
+          "archetypes": [
+            "W8-A5"
+          ]
+        },
+        {
+          "week": 9,
+          "archetypes": [
+            "W9-A1",
+            "W9-A2",
+            "W9-A3",
+            "W9-A4"
+          ]
+        },
+        {
+          "week": 10,
+          "archetypes": [
+            "W10-A1"
+          ]
+        },
+        {
+          "week": 11,
+          "archetypes": [
+            "W11-A1",
+            "W11-A2",
+            "W11-A3",
+            "W11-A4"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "subject": "stat1",
+      "tier": "good",
+      "title": "Weeks 1, 2, 3, 4, 5, 6",
+      "archetypes": [
+        "W1-A1",
+        "W1-A2",
+        "W1-A3",
+        "W2-A2",
+        "W3-A2",
+        "W3-A3",
+        "W3-A4",
+        "W4-A1",
+        "W4-A3",
+        "W5-A1",
+        "W6-A1",
+        "W6-A2"
+      ],
+      "weeks": [
+        {
+          "week": 1,
+          "archetypes": [
+            "W1-A1",
+            "W1-A2",
+            "W1-A3"
+          ]
+        },
+        {
+          "week": 2,
+          "archetypes": [
+            "W2-A2"
+          ]
+        },
+        {
+          "week": 3,
+          "archetypes": [
+            "W3-A2",
+            "W3-A3",
+            "W3-A4"
+          ]
+        },
+        {
+          "week": 4,
+          "archetypes": [
+            "W4-A1",
+            "W4-A3"
+          ]
+        },
+        {
+          "week": 5,
+          "archetypes": [
+            "W5-A1"
+          ]
+        },
+        {
+          "week": 6,
+          "archetypes": [
+            "W6-A1",
+            "W6-A2"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "subject": "stat1",
+      "tier": "good",
+      "title": "Weeks 6, 7, 8, 9",
+      "archetypes": [
+        "W6-A3",
+        "W6-A5",
+        "W7-A2",
+        "W7-A3",
+        "W8-A1",
+        "W8-A2",
+        "W8-A3",
+        "W8-A4",
+        "W8-A5",
+        "W9-A1",
+        "W9-A2",
+        "W9-A4",
+        "W9-A5",
+        "W9-A6",
+        "W9-A7",
+        "W9-A9"
+      ],
+      "weeks": [
+        {
+          "week": 6,
+          "archetypes": [
+            "W6-A3",
+            "W6-A5"
+          ]
+        },
+        {
+          "week": 7,
+          "archetypes": [
+            "W7-A2",
+            "W7-A3"
+          ]
+        },
+        {
+          "week": 8,
+          "archetypes": [
+            "W8-A1",
+            "W8-A2",
+            "W8-A3",
+            "W8-A4",
+            "W8-A5"
+          ]
+        },
+        {
+          "week": 9,
+          "archetypes": [
+            "W9-A1",
+            "W9-A2",
+            "W9-A4",
+            "W9-A5",
+            "W9-A6",
+            "W9-A7",
+            "W9-A9"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "subject": "stat1",
+      "tier": "good",
+      "title": "Weeks 10, 11",
+      "archetypes": [
+        "W10-A1",
+        "W10-A2",
+        "W10-A3",
+        "W10-A4",
+        "W10-A5",
+        "W11-A1",
+        "W11-A2",
+        "W11-A4",
+        "W11-A5",
+        "W11-A6"
+      ],
+      "weeks": [
+        {
+          "week": 10,
+          "archetypes": [
+            "W10-A1",
+            "W10-A2",
+            "W10-A3",
+            "W10-A4",
+            "W10-A5"
+          ]
+        },
+        {
+          "week": 11,
+          "archetypes": [
+            "W11-A1",
+            "W11-A2",
+            "W11-A4",
+            "W11-A5",
+            "W11-A6"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "subject": "stat1",
+      "tier": "good",
+      "title": "Week 12",
+      "archetypes": [
+        "W12-A1",
+        "W12-A2",
+        "W12-A3",
+        "W12-A4",
+        "W12-A5",
+        "W12-A6",
+        "W12-A7"
+      ],
+      "weeks": [
+        {
+          "week": 12,
+          "archetypes": [
+            "W12-A1",
+            "W12-A2",
+            "W12-A3",
+            "W12-A4",
+            "W12-A5",
+            "W12-A6",
+            "W12-A7"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "subject": "review",
+      "title": "Python full paper",
+      "note": "Attempt a timed Python End Term paper in your testing app. Review incorrect outputs and trace each missed question again."
+    },
+    {
+      "date": "2027-01-08",
+      "subject": "review",
+      "title": "Statistics full paper",
+      "note": "Attempt a timed Statistics End Term paper. Review errors by pattern, especially Weeks 9–12."
+    },
+    {
+      "date": "2027-01-09",
+      "subject": "review",
+      "title": "Final mixed review",
+      "note": "Revisit all missed or unfinished PYQs from both subjects, review formulas and common tracing mistakes, and use the testing app for any remaining timed practice."
+    }
+  ]
+}
