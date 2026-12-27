@@ -102,18 +102,25 @@
   });
   document.getElementById("subjectGrid").innerHTML = gridHtml;
   var planCard = document.getElementById("planCard");
-  planCard.innerHTML = '<a class="plan-link" href="plan.html"><span>Study plan · 18 days</span><b>Open plan →</b></a>';
-  fetch("data/study-plan.json").then(function (r) { return r.json(); }).then(function (plan) {
-    var today = E.todayStr();
-    var day = plan.days.find(function (d) { return d.date >= today; });
-    if (!day) return;
-    var subject = day.subject === "python" ? "Python" : day.subject === "stat1" ? "Statistics 1" : "Review";
-    var prefix = day.date === today ? "Today" : "Next study day";
-    var n = day.archetypes ? E.assignmentQuestions(day, allData[day.subject]).length : 0;
-    var link = planCard.querySelector("a");
-    link.href = "plan.html#date-" + day.date;
-    link.querySelector("span").textContent = prefix + " · " + (day.tier ? (day.tier === "must" ? "Pass 1 · " : "Pass 2 · ") : "") + subject + (n ? " · " + n + " PYQs" : "");
-    link.querySelector("b").textContent = day.title + " →";
+  planCard.innerHTML = '<a class="plan-link" href="plan.html"><span>Self-paced study plan</span><b>Open plan →</b></a>';
+  fetch("data/study-plan.json?v=4").then(function (r) { return r.json(); }).then(function (plan) {
+    function renderPlanCard(progress) {
+      var day = plan.blocks.find(function (d) {
+        return d.subject !== "review" && E.assignmentQuestions(d, allData[d.subject]).some(function (q) {
+          return !(progress.doneQids[d.subject] || {})[q];
+        });
+      }) || plan.blocks.find(function (d) { return d.subject === "review"; });
+      if (!day) return;
+      var subject = day.subject === "python" ? "Python" : day.subject === "stat1" ? "Statistics 1" : "Review";
+      var qids = day.archetypes ? E.assignmentQuestions(day, allData[day.subject]) : [];
+      var remaining = qids.filter(function(q) { return !(progress.doneQids[day.subject] || {})[q]; }).length;
+      var link = planCard.querySelector("a");
+      link.href = "plan.html#block-" + day.id;
+      link.querySelector("span").textContent = "Next up · " + (day.tier ? (day.tier === "must" ? "Pass 1 · " : "Pass 2 · ") : "") + subject + (remaining ? " · " + remaining + " PYQs left" : "");
+      link.querySelector("b").textContent = day.title + " →";
+    }
+    renderPlanCard(E.loadState());
+    E.onExternalChange(renderPlanCard);
   }).catch(function () {});
   document.getElementById("streakBar").hidden = true;
 

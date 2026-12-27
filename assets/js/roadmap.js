@@ -15,12 +15,12 @@
     if (!sub) return;
     var state = E.loadState();
     var data = await E.loadSubjectData(sub);
-    var planDate = new URLSearchParams(location.search).get("day");
+    var planBlock = new URLSearchParams(location.search).get("block");
     var plannedQueue = [];
-    if (planDate) {
+    if (planBlock) {
       try {
-        var plan = await fetch("data/study-plan.json").then(function (r) { return r.json(); });
-        var assignment = plan.days.find(function (day) { return day.date === planDate && day.subject === subKey; });
+        var plan = await fetch("data/study-plan.json?v=4").then(function (r) { return r.json(); });
+        var assignment = plan.blocks.find(function (day) { return day.id === planBlock && day.subject === subKey; });
         if (assignment) plannedQueue = E.assignmentQuestions(assignment, data);
       } catch (e) { /* Normal weekly practice remains available if the plan cannot load. */ }
     }
@@ -381,7 +381,7 @@
       });
       var inPlan = plannedQueue.includes(qid);
       if (inPlan) queue = plannedQueue;
-      var backHref = inPlan ? "plan.html#date-" + planDate : "#w" + r.w;
+      var backHref = inPlan ? "plan.html#block-" + planBlock : "#w" + r.w;
       var i = queue.indexOf(qid);
       var prev = i > 0 ? queue[i - 1] : null;
       var next = null;
@@ -399,7 +399,7 @@
       qview.innerHTML =
         '<div class="qpage">' +
           '<div class="qnav">' +
-            '<a class="back" href="' + esc(backHref) + '">&larr; ' + (inPlan ? 'Daily plan' : 'Week ' + r.w) + '</a>' +
+            '<a class="back" href="' + esc(backHref) + '">&larr; ' + (inPlan ? 'Study plan' : 'Week ' + r.w) + '</a>' +
             '<a class="back" href="notes.html#' + subKey + '-w' + r.w + '">Week notes</a>' +
             '<span class="spacer"></span>' +
             '<span class="qpos">' + (i + 1) + ' of ' + queue.length + ' &middot; ' + left + ' unsolved left</span>' +

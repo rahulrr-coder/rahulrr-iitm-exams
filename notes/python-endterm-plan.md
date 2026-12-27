@@ -36,17 +36,17 @@ W6 to W9 carry 75% of the marks. No past End Term question was tagged W12 (panda
 - W9: try/except/finally output order, file write formatting, file seek then read.
 - W11: class variable vs instance variable, super() calls.
 
-## Two-pass End Term schedule
+## Two-pass End Term plan
 
-Use the [daily study plan](plan.html) for the exact assigned patterns.
+Use the [self-paced study plan](plan.html) for the exact assigned patterns.
 
-| Dates | Assignment |
+| Phase | Assignment |
 |---|---|
-| Dec 23–25 | Pass 1: 77 must-solve questions across the available weeks. Learn each solving method and move on. |
-| Dec 30–Jan 2 | Pass 2: 136 similar questions. Trace variations using the same methods. |
-| Jan 7 | Timed Python full paper and error review. |
-| Jan 9 | Mixed review and unfinished patterns. |
-| Jan 10 | End Term. Trace each snippet on paper. |
+| Pass 1 | Pass 1: 77 must-solve questions across the available weeks. Learn each solving method and move on. |
+| Pass 2 | Pass 2: 136 similar questions. Trace variations using the same methods. |
+| Review | Timed Python full paper and error review. |
+| Mixed review | Mixed review and unfinished patterns. |
+| Exam | End Term. Trace each snippet on paper. |
 
 Reference solutions to the OPPE sets unlock on the portal on Dec 31.
 

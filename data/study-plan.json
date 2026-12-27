@@ -1,7 +1,7 @@
 {
-  "days": [
+  "blocks": [
     {
-      "date": "2026-12-23",
+      "id": "1",
       "subject": "python",
       "tier": "must",
       "title": "Weeks 3, 4, 5, 6",
@@ -67,7 +67,7 @@
       ]
     },
     {
-      "date": "2026-12-24",
+      "id": "2",
       "subject": "python",
       "tier": "must",
       "title": "Weeks 6, 7, 8",
@@ -108,7 +108,7 @@
       ]
     },
     {
-      "date": "2026-12-25",
+      "id": "3",
       "subject": "python",
       "tier": "must",
       "title": "Weeks 8, 9, 10, 11",
@@ -162,7 +162,7 @@
       ]
     },
     {
-      "date": "2026-12-26",
+      "id": "4",
       "subject": "stat1",
       "tier": "must",
       "title": "Weeks 1, 2, 3, 4, 5, 6",
@@ -240,7 +240,7 @@
       ]
     },
     {
-      "date": "2026-12-27",
+      "id": "5",
       "subject": "stat1",
       "tier": "must",
       "title": "Weeks 6, 7, 8, 9",
@@ -308,7 +308,7 @@
       ]
     },
     {
-      "date": "2026-12-28",
+      "id": "6",
       "subject": "stat1",
       "tier": "must",
       "title": "Weeks 9, 10, 11",
@@ -355,7 +355,7 @@
       ]
     },
     {
-      "date": "2026-12-29",
+      "id": "7",
       "subject": "stat1",
       "tier": "must",
       "title": "Weeks 11, 12",
@@ -397,7 +397,7 @@
       ]
     },
     {
-      "date": "2026-12-30",
+      "id": "8",
       "subject": "python",
       "tier": "good",
       "title": "Weeks 3, 4, 5, 6",
@@ -453,7 +453,7 @@
       ]
     },
     {
-      "date": "2026-12-31",
+      "id": "9",
       "subject": "python",
       "tier": "good",
       "title": "Weeks 6, 7",
@@ -487,7 +487,7 @@
       ]
     },
     {
-      "date": "2027-01-01",
+      "id": "10",
       "subject": "python",
       "tier": "good",
       "title": "Weeks 7, 8",
@@ -519,7 +519,7 @@
       ]
     },
     {
-      "date": "2027-01-02",
+      "id": "11",
       "subject": "python",
       "tier": "good",
       "title": "Weeks 8, 9, 10, 11",
@@ -569,7 +569,7 @@
       ]
     },
     {
-      "date": "2027-01-03",
+      "id": "12",
       "subject": "stat1",
       "tier": "good",
       "title": "Weeks 1, 2, 3, 4, 5, 6",
@@ -633,7 +633,7 @@
       ]
     },
     {
-      "date": "2027-01-04",
+      "id": "13",
       "subject": "stat1",
       "tier": "good",
       "title": "Weeks 6, 7, 8, 9",
@@ -695,7 +695,7 @@
       ]
     },
     {
-      "date": "2027-01-05",
+      "id": "14",
       "subject": "stat1",
       "tier": "good",
       "title": "Weeks 10, 11",
@@ -735,7 +735,7 @@
       ]
     },
     {
-      "date": "2027-01-06",
+      "id": "15",
       "subject": "stat1",
       "tier": "good",
       "title": "Week 12",
@@ -764,19 +764,19 @@
       ]
     },
     {
-      "date": "2027-01-07",
+      "id": "16",
       "subject": "review",
       "title": "Python full paper",
       "note": "Attempt a timed Python End Term paper in your testing app. Review incorrect outputs and trace each missed question again."
     },
     {
-      "date": "2027-01-08",
+      "id": "17",
       "subject": "review",
       "title": "Statistics full paper",
       "note": "Attempt a timed Statistics End Term paper. Review errors by pattern, especially Weeks 9–12."
     },
     {
-      "date": "2027-01-09",
+      "id": "18",
       "subject": "review",
       "title": "Final mixed review",
       "note": "Revisit all missed or unfinished PYQs from both subjects, review formulas and common tracing mistakes, and use the testing app for any remaining timed practice."

@@ -29,17 +29,17 @@ Grade bands are estimates; real cutoffs are set per term. **Realistic goal: C, s
 
 W10 to W12 are 223 marks (47%) and none of it was on Quiz 2, so none of it was tested against you yet. That is the cheapest place to gain.
 
-## Two-pass End Term schedule
+## Two-pass End Term plan
 
-Use the [daily study plan](plan.html) for the exact assigned patterns.
+Use the [self-paced study plan](plan.html) for the exact assigned patterns.
 
-| Dates | Assignment |
+| Phase | Assignment |
 |---|---|
-| Dec 26–29 | Pass 1: 97 must-solve questions across Weeks 1–12. Learn each solving method and move on. |
-| Jan 3–6 | Pass 2: 90 similar questions. Recall the same methods and practice variations. |
-| Jan 8 | Timed Statistics full paper and error review. |
-| Jan 9 | Mixed review and unfinished patterns. |
-| Jan 10 | End Term. Read the useful-data box and obey the rounding rule. |
+| Pass 1 | Pass 1: 97 must-solve questions across Weeks 1–12. Learn each solving method and move on. |
+| Pass 2 | Pass 2: 90 similar questions. Recall the same methods and practice variations. |
+| Review | Timed Statistics full paper and error review. |
+| Mixed review | Mixed review and unfinished patterns. |
+| Exam | End Term. Read the useful-data box and obey the rounding rule. |
 
 ## Rules that save marks
 1. Over half the paper is exact-number short answer: write the arithmetic down.
