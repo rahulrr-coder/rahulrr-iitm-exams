@@ -16,13 +16,15 @@
     const { blocks } = await response.json();
     const subjects = Object.fromEntries(await Promise.all(E.SUBJECTS.map(async sub => {
       const data = await E.loadSubjectData(sub);
-      return [sub.key, { ...data, byId: new Map(data.arch.map(a => [a.id, a])) }];
+      return [sub.key, { ...data, byId: new Map(data.arch.map(a => [a.id, a])), byQid: new Map(data.rows.map(q => [q.qid, q])) }];
     })));
     const requestedBlock = location.hash.startsWith("#block-") ? location.hash.slice(7) : null;
+    const requestedWeek = new URLSearchParams(location.search).get("week");
     document.getElementById("navDays").textContent = Math.max(0, E.daysLeft()) + " days to End Term";
 
     function render(state) {
       const previouslyOpen = new Set(Array.from(daysRoot.querySelectorAll(".plan-day[open]")).map(d => d.dataset.block));
+      const previouslyOpenWeeks = new Set(Array.from(daysRoot.querySelectorAll(".week-assignment[open]")).map(d => d.dataset.weekKey));
       const firstRender = !daysRoot.querySelector("details");
       const passes = { must: {total: 0, done: 0}, good: {total: 0, done: 0} };
       const current = blocks.find(block => block.subject !== "review" &&
@@ -48,11 +50,17 @@
             const groupPatterns = group.archetypes.map(id => subjects[day.subject].byId.get(id));
             const groupQuestions = E.assignmentQuestions({ ...group, tier: day.tier }, subjects[day.subject]);
             const groupDone = groupQuestions.filter(q => done[q]).length;
-            return `<details class="week-assignment"><summary><span><a class="week-notes-link" href="notes.html#${day.subject}-w${group.week}">Week ${group.week} notes</a></span><span class="plan-pattern-progress${groupDone === groupQuestions.length ? " done" : ""}">${groupDone}/${groupQuestions.length} PYQs</span></summary><div class="week-patterns">${groupPatterns.map(a => {
+            const weekKey = day.id + "-" + group.week;
+            const weekOpen = firstRender ? day.id === requestedBlock && String(group.week) === requestedWeek : previouslyOpenWeeks.has(weekKey);
+            return `<details class="week-assignment" data-week-key="${weekKey}"${weekOpen ? " open" : ""}><summary><span><a class="week-notes-link" href="notes.html#${day.subject}-w${group.week}">Week ${group.week} notes</a></span><span class="plan-pattern-progress${groupDone === groupQuestions.length ? " done" : ""}">${groupDone}/${groupQuestions.length} PYQs</span></summary><div class="week-patterns">${groupPatterns.map(a => {
               const assigned = E.assignmentQuestions({ archetypes: [a.id], tier: day.tier }, subjects[day.subject]);
               const n = assigned.filter(q => done[q]).length;
-              const pending = assigned.find(q => !done[q]) || assigned[0];
-              return `<div class="plan-pattern"><div class="plan-pattern-title"><span>${escapeHtml(a.id)}</span><a href="${day.subject}.html?block=${day.id}#q/${encodeURIComponent(pending)}">${escapeHtml(a.title)}</a></div><span class="plan-pattern-progress${n === assigned.length ? " done" : ""}">${n}/${assigned.length}</span></div>`;
+              const links = assigned.map(qid => {
+                const q = subjects[day.subject].byQid.get(qid);
+                const label = q ? q.p.replace(/^ET\s+/, "") + " · " + q.q : qid;
+                return `<a class="plan-question${done[qid] ? " done" : ""}" href="${day.subject}.html?block=${day.id}&amp;week=${group.week}#q/${encodeURIComponent(qid)}"${done[qid] ? ' aria-label="' + escapeHtml(label + ", solved") + '"' : ""}>${done[qid] ? "✓ " : ""}${escapeHtml(label)}</a>`;
+              }).join("");
+              return `<div class="plan-pattern"><div class="plan-pattern-title"><span>${escapeHtml(a.id)}</span><b>${escapeHtml(a.title)}</b></div><span class="plan-pattern-progress${n === assigned.length ? " done" : ""}">${n}/${assigned.length}</span><div class="plan-questions">${links}</div></div>`;
             }).join("")}</div></details>`;
           }).join("")}
 `;

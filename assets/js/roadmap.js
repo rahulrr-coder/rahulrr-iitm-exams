@@ -16,6 +16,7 @@
     var state = E.loadState();
     var data = await E.loadSubjectData(sub);
     var planBlock = new URLSearchParams(location.search).get("block");
+    var planWeek = new URLSearchParams(location.search).get("week");
     var plannedQueue = [];
     if (planBlock) {
       try {
@@ -381,7 +382,7 @@
       });
       var inPlan = plannedQueue.includes(qid);
       if (inPlan) queue = plannedQueue;
-      var backHref = inPlan ? "plan.html#block-" + planBlock : "#w" + r.w;
+      var backHref = inPlan ? "plan.html?week=" + encodeURIComponent(planWeek || r.w) + "#block-" + planBlock : "#w" + r.w;
       var i = queue.indexOf(qid);
       var prev = i > 0 ? queue[i - 1] : null;
       var next = null;

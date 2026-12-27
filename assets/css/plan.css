@@ -47,3 +47,10 @@
 .plan-day-body .week-notes-link{display:inline-block;margin:8px 0;color:var(--accent);font-weight:600}
 .plan-start{margin:8px 0 10px}
 .plan-day .week-assignment summary{padding:9px 0}
+
+/* Each assigned PYQ has its own link; break long sets into readable rows. */
+.plan-pattern-title b{font-weight:500;min-width:0}
+.plan-questions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+.plan-question{display:inline-flex;align-items:center;max-width:100%;padding:6px 9px;border:1px solid var(--line);border-radius:5px;font:500 12px/1.4 "IBM Plex Mono",monospace;color:var(--ink-2);text-decoration:none;background:var(--panel)}
+.plan-question:hover,.plan-question:focus-visible{border-color:var(--accent);color:var(--accent);text-decoration:underline}
+.plan-question.done{color:var(--done)}
